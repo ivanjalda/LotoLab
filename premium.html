@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premium · LotoPulse</title>
+<meta name="description" content="LotoPulse Premium: alertas por Telegram, todas las combinaciones, favoritos y más. Lista de espera abierta.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://lotopulse.com/premium.html">
+<style>
+:root{--green:#177a43;--gold:#c99a1b;--bg:#f5f7f6;--ink:#17231c;--mut:#5c6b62}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;align-items:center;gap:10px;padding:14px 24px;background:#fff;border-bottom:1px solid #e3e9e5}
+header a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:20px}
+header img{width:34px;height:34px;border-radius:9px}
+header .sp{flex:1}
+header button{border:1px solid #cfd8d2;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}
+.hero{background:var(--green);color:#fff;padding:44px 24px;text-align:center}
+.hero h1{margin:0 0 10px;font-size:34px}.hero p{margin:0 auto;max-width:820px;font-size:18px;line-height:1.5;opacity:.95}
+main{width:100%;padding:28px 24px 48px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #e3e9e5;border-radius:14px;padding:26px}
+.card.pro{border:2px solid var(--gold);position:relative}
+.tag{position:absolute;top:-13px;right:20px;background:var(--gold);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px}
+.card h2{margin:0 0 4px;font-size:24px}.price{font-size:32px;font-weight:800;color:var(--green);margin:6px 0 2px}.price small{font-size:15px;color:var(--mut);font-weight:500}
+.sub{color:var(--mut);font-size:14px;margin:0 0 16px}
+ul{list-style:none;padding:0;margin:0 0 18px}li{padding:8px 0 8px 28px;position:relative;line-height:1.4;border-bottom:1px solid #eef2ef}
+li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.btn{display:block;width:100%;text-align:center;padding:14px;border:0;border-radius:10px;background:var(--green);color:#fff;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.gold{background:var(--gold)}.btn[disabled]{opacity:.7;cursor:default}
+.msg{margin-top:12px;font-size:14px;min-height:20px;text-align:center}.ok{color:var(--green)}.err{color:#b3261e}
+.why{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.why div{background:#fff;border:1px solid #e3e9e5;border-radius:12px;padding:18px}.why b{display:block;margin-bottom:6px;color:var(--green)}
+.why span{color:var(--mut);font-size:14px;line-height:1.45}
+.note{margin-top:24px;font-size:13px;color:var(--mut);line-height:1.5;border-top:1px solid #dde4e0;padding-top:14px}
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="/logo.svg" alt="LotoPulse" width="34" height="34"><span>LotoPulse</span></a>
+  <span class="sp"></span>
+  <button id="lang" type="button">EN</button>
+</header>
+<section class="hero">
+  <h1 data-i="h1">LotoPulse Premium</h1>
+  <p data-i="hp">Todo el análisis estadístico, directo a tu móvil. Alertas por Telegram, todas las combinaciones del día y tus números favoritos en un solo sitio.</p>
+</section>
+<main>
+  <div class="plans">
+    <div class="card">
+      <h2 data-i="fn">Gratis</h2>
+      <div class="price">0 €</div>
+      <p class="sub" data-i="fs">Para empezar, sin tarjeta.</p>
+      <ul>
+        <li data-i="f1">Estadísticas de España y EE. UU.</li>
+        <li data-i="f2">Números del día (una combinación por sorteo)</li>
+        <li data-i="f3">Comprobador de números y botes</li>
+        <li data-i="f4">Página «Números de hoy», actualizada cada día</li>
+      </ul>
+      <a class="btn" href="/cuenta.html" data-i="fb">Suscribirme gratis</a>
+    </div>
+    <div class="card pro">
+      <span class="tag" data-i="tag">PRÓXIMAMENTE</span>
+      <h2>Premium</h2>
+      <div class="price">2 € <small data-i="mo">/ mes</small></div>
+      <p class="sub" data-i="ps">Lista de espera abierta: no se cobra nada ahora.</p>
+      <ul>
+        <li data-i="p1">Alertas por Telegram: números del día y botes grandes</li>
+        <li data-i="p2">Todas las combinaciones de cada sorteo, no solo la primera</li>
+        <li data-i="p3">Favoritos: guarda tus números y consúltalos en tu perfil</li>
+        <li data-i="p4">Historial completo de aciertos del análisis, con transparencia</li>
+        <li data-i="p5">Exportar tus datos a una hoja de cálculo</li>
+        <li data-i="p6">Acceso anticipado a las nuevas loterías (México y más)</li>
+      </ul>
+      <button class="btn gold" id="wl" type="button" data-i="wl">Apuntarme a la lista de espera</button>
+      <div class="msg" id="m"></div>
+    </div>
+  </div>
+  <div class="why">
+    <div><b data-i="w1t">Transparencia total</b><span data-i="w1">Mostramos cuánto ha acertado el análisis en el pasado, también cuando no acierta.</span></div>
+    <div><b data-i="w2t">Datos reales</b><span data-i="w2">Resultados oficiales y estadística histórica. Nada inventado.</span></div>
+    <div><b data-i="w3t">Cancela cuando quieras</b><span data-i="w3">Sin permanencia. Cuando abramos, te avisamos primero a ti.</span></div>
+  </div>
+  <p class="note" data-i="n">LotoPulse es información estadística, no una predicción. La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.</p>
+</main>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import {getAuth,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import {getFirestore,doc,updateDoc} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+const cfg={apiKey:"AIzaSyBgkg3PsFgZhSS7hc2kBTomwRT54Ab51lU",authDomain:"lotopulse.firebaseapp.com",projectId:"lotopulse",storageBucket:"lotopulse.firebasestorage.app",messagingSenderId:"362842576324",appId:"1:362842576324:web:532f1bab8b2bd998cd4091"};
+const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
+const T={es:{h1:"LotoPulse Premium",hp:"Todo el análisis estadístico, directo a tu móvil. Alertas por Telegram, todas las combinaciones del día y tus números favoritos en un solo sitio.",fn:"Gratis",fs:"Para empezar, sin tarjeta.",f1:"Estadísticas de España y EE. UU.",f2:"Números del día (una combinación por sorteo)",f3:"Comprobador de números y botes",f4:"Página «Números de hoy», actualizada cada día",fb:"Suscribirme gratis",tag:"PRÓXIMAMENTE",mo:"/ mes",ps:"Lista de espera abierta: no se cobra nada ahora.",p1:"Alertas por Telegram: números del día y botes grandes",p2:"Todas las combinaciones de cada sorteo, no solo la primera",p3:"Favoritos: guarda tus números y consúltalos en tu perfil",p4:"Historial completo de aciertos del análisis, con transparencia",p5:"Exportar tus datos a una hoja de cálculo",p6:"Acceso anticipado a las nuevas loterías (México y más)",wl:"Apuntarme a la lista de espera",w1t:"Transparencia total",w1:"Mostramos cuánto ha acertado el análisis en el pasado, también cuando no acierta.",w2t:"Datos reales",w2:"Resultados oficiales y estadística histórica. Nada inventado.",w3t:"Cancela cuando quieras",w3:"Sin permanencia. Cuando abramos, te avisamos primero a ti.",n:"LotoPulse es información estadística, no una predicción. La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.",ok:"¡Listo! Estás en la lista de espera. Te avisamos al abrir.",already:"Ya estás en la lista de espera.",err:"No se pudo apuntar. Inténtalo de nuevo."},
+en:{h1:"LotoPulse Premium",hp:"All the statistical analysis, straight to your phone. Telegram alerts, every combination of the day and your favorite numbers in one place.",fn:"Free",fs:"To get started, no card needed.",f1:"Spain and US statistics",f2:"Numbers of the day (one combination per draw)",f3:"Number checker and jackpots",f4:"“Today’s numbers” page, updated every day",fb:"Subscribe for free",tag:"COMING SOON",mo:"/ month",ps:"Waitlist open: nothing is charged now.",p1:"Telegram alerts: numbers of the day and big jackpots",p2:"Every combination for each draw, not just the first",p3:"Favorites: save your numbers and see them in your profile",p4:"Full track record of the analysis, with transparency",p5:"Export your data to a spreadsheet",p6:"Early access to new lotteries (Mexico and more)",wl:"Join the waitlist",w1t:"Full transparency",w1:"We show how the analysis performed in the past, including when it misses.",w2t:"Real data",w2:"Official results and historical statistics. Nothing made up.",w3t:"Cancel any time",w3:"No lock-in. When we open, you hear first.",n:"LotoPulse is statistical information, not a prediction. Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly.",ok:"Done! You are on the waitlist. We will let you know when we open.",already:"You are already on the waitlist.",err:"Could not sign you up. Please try again."}};
+let L=(navigator.language||"es").slice(0,2)==="es"?"es":"en";try{L=localStorage.getItem("lp_lang")||L}catch(e){}
+const $=s=>document.querySelector(s);
+function paint(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=T[L][e.dataset.i]});$("#lang").textContent=L==="es"?"EN":"ES";document.title="Premium · LotoPulse"}
+$("#lang").onclick=()=>{L=L==="es"?"en":"es";try{localStorage.setItem("lp_lang",L)}catch(e){}paint()};
+paint();
+let user=null;onAuthStateChanged(auth,u=>{user=u});
+$("#wl").onclick=async()=>{
+  const m=$("#m");m.className="msg";m.textContent="";
+  if(!user){location.href="/cuenta.html";return}
+  try{await updateDoc(doc(db,"users",user.uid),{waitlist:true});m.className="msg ok";m.textContent=T[L].ok;$("#wl").disabled=true}
+  catch(e){m.className="msg err";m.textContent=T[L].err}
+};
+</script>
+</body>
+</html>
