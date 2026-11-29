@@ -23,15 +23,18 @@ jobs:
       - name: Mejora diaria
         run: python scripts/mejora.py
 
+      - name: Pagina de hoy y aviso a buscadores
+        run: python scripts/hoy.py
+
       - name: Guardar cambios
         run: |
           git config user.name "lotolab-bot"
           git config user.email "lotolab-bot@users.noreply.github.com"
-          git add data sitemap.xml
+          git add data sitemap.xml hoy.html
           if git diff --cached --quiet; then
             echo "Sin cambios que guardar"
           else
-            git commit -m "Mejora diaria automatica: resumen, publicaciones y crecimiento"
+            git commit -m "Mejora diaria automatica: resumen, publicaciones, pagina de hoy y crecimiento"
             git pull --rebase
             git push
           fi
