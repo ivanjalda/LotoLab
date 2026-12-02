@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Todas las combinaciones · LotoPulse Premium</title>
+<meta name="description" content="LotoPulse Premium: hasta 25 combinaciones por sorteo, elegidas con filtros del análisis histórico. Información estadística, no una predicción.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://lotopulse.com/combinaciones.html">
+<style>
+:root{--green:#177a43;--gold:#c99a1b;--bg:#f5f7f6;--ink:#17231c;--mut:#5c6b62}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;align-items:center;gap:10px;padding:14px 24px;background:#fff;border-bottom:1px solid #e3e9e5}
+header a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:20px}
+header img{width:34px;height:34px;border-radius:9px}
+header .sp{flex:1}
+header button{border:1px solid #cfd8d2;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}
+.hero{background:var(--green);color:#fff;padding:36px 24px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:30px}.hero p{margin:0 auto;max-width:820px;font-size:17px;line-height:1.5;opacity:.95}
+main{width:100%;padding:26px 24px 48px}
+.box{background:#fff;border:1px solid #e3e9e5;border-radius:14px;padding:22px;margin-bottom:20px}
+.box h2{margin:0 0 4px;font-size:21px}
+.meta{color:var(--mut);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.combo{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:10px 12px;border:1px solid #e3e9e5;border-radius:10px;background:#fafcfb}
+.idx{font-size:12px;color:var(--mut);width:22px}
+.n{display:inline-flex;align-items:center;justify-content:center;min-width:32px;height:32px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:14px}
+.n.b{background:var(--gold)}
+.free{font-size:11px;color:var(--mut);margin-left:auto}
+.lock{border:1px dashed var(--gold);background:#fffaf0;border-radius:14px;padding:26px;text-align:center}
+.lock h2{margin:0 0 8px}.lock p{color:var(--mut);line-height:1.5;margin:0 auto 16px;max-width:640px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;background:var(--gold);color:#fff;font-weight:700;text-decoration:none;margin:4px}
+.btn.g{background:var(--green)}
+.note{margin-top:22px;font-size:13px;color:var(--mut);line-height:1.5;border-top:1px solid #dde4e0;padding-top:14px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+<a href="/"><img src="/logo.svg" alt="LotoPulse" width="34" height="34"><span>LotoPulse</span></a>
+<span class="sp"></span>
+<button id="lang" type="button">EN</button>
+</header>
+<section class="hero">
+<h1 data-i="h1">Todas las combinaciones de cada sorteo</h1>
+<p data-i="hp">Hasta 25 combinaciones por sorteo, elegidas al azar dentro de los filtros del análisis histórico. Función Premium.</p>
+</section>
+<main>
+<div id="lock" class="lock hide">
+<h2 data-i="lt">Función Premium</h2>
+<p id="lp"></p>
+<a class="btn" href="/premium.html" data-i="lg">Ver Premium</a>
+<a class="btn g" id="la" href="/cuenta.html" data-i="la">Mi cuenta</a>
+</div>
+<div id="list" class="hide"></div>
+<p class="note" data-i="n">LotoPulse es información estadística, no una predicción. Los números se eligen al azar dentro de filtros (equilibrio de pares e impares, bajos y altos, suma habitual, sin números seguidos). La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.</p>
+</main>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import {getAuth,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import {getFirestore,doc,getDoc} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+const cfg={apiKey:"AIzaSyBgkg3PsFgZhSS7hc2kBTomwRT54Ab51lU",authDomain:"lotopulse.firebaseapp.com",projectId:"lotopulse",storageBucket:"lotopulse.firebasestorage.app",messagingSenderId:"362842576324",appId:"1:362842576324:web:532f1bab8b2bd998cd4091"};
+const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
+const T={es:{h1:"Todas las combinaciones de cada sorteo",hp:"Hasta 25 combinaciones por sorteo, elegidas al azar dentro de los filtros del análisis histórico. Función Premium.",lt:"Función Premium",lg:"Ver Premium",la:"Mi cuenta",out:"Crea una cuenta gratis para ver tu plan. Las combinaciones completas son parte de Premium (lista de espera abierta, no se cobra nada ahora).",free:"Con la cuenta gratis ves una combinación por sorteo en la portada. Premium incluye todas las de cada sorteo (lista de espera abierta, no se cobra nada ahora).",load:"Cargando…",none:"Aún no hay combinaciones. Vuelve mañana.",draw:"Para el sorteo del",based:"según",hist:"sorteos históricos",first:"gratis",err:"No se pudieron cargar las combinaciones. Inténtalo de nuevo.",n:"LotoPulse es información estadística, no una predicción. Los números se eligen al azar dentro de filtros (equilibrio de pares e impares, bajos y altos, suma habitual, sin números seguidos). La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad."},
+en:{h1:"Every combination for each draw",hp:"Up to 25 combinations per draw, picked at random within the filters of the historical analysis. Premium feature.",lt:"Premium feature",lg:"See Premium",la:"My account",out:"Create a free account to see your plan. The full list of combinations is part of Premium (waitlist open, nothing is charged now).",free:"With the free account you see one combination per draw on the home page. Premium includes every combination for each draw (waitlist open, nothing is charged now).",load:"Loading…",none:"No combinations yet. Come back tomorrow.",draw:"For the draw on",based:"based on",hist:"historical draws",first:"free",err:"Could not load the combinations. Please try again.",n:"LotoPulse is statistical information, not a prediction. Numbers are picked at random within filters (even/odd balance, low and high, usual sum, no consecutive numbers). Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly."}};
+let L=((navigator.language||"es").slice(0,2)==="en")?"en":"es";
+try{const s=localStorage.getItem("lp_lang");if(s==="es"||s==="en")L=s}catch(e){}
+const $=id=>document.getElementById(id);
+let STATE="load",DATA=null;
+function lockMsg(){$("lp").textContent=STATE==="out"?T[L].out:T[L].free}
+function draw(){
+const box=$("list");box.textContent="";
+if(!DATA){const p=document.createElement("p");p.className="meta";p.textContent=STATE==="err"?T[L].err:T[L].load;box.appendChild(p);return}
+const ids=Object.keys(DATA.lotteries||{});
+if(!ids.length){const p=document.createElement("p");p.className="meta";p.textContent=T[L].none;box.appendChild(p);return}
+ids.forEach(id=>{
+const v=DATA.lotteries[id];
+const s=document.createElement("section");s.className="box";
+const h=document.createElement("h2");h.textContent=v.name;s.appendChild(h);
+const m=document.createElement("p");m.className="meta";m.textContent=T[L].draw+" "+v.for_draw+" · "+T[L].based+" "+v.based_on_draws+" "+T[L].hist;s.appendChild(m);
+const g=document.createElement("div");g.className="grid";
+v.combos.forEach((c,i)=>{
+const d=document.createElement("div");d.className="combo";
+const x=document.createElement("span");x.className="idx";x.textContent=String(i+1);d.appendChild(x);
+c.main.forEach(n=>{const b=document.createElement("span");b.className="n";b.textContent=n;d.appendChild(b)});
+if(c.bonus!==null&&c.bonus!==undefined){const b=document.createElement("span");b.className="n b";b.textContent=c.bonus;d.appendChild(b)}
+if(i<5){const f=document.createElement("span");f.className="free";f.textContent=T[L].first;d.appendChild(f)}
+g.appendChild(d)});
+s.appendChild(g);box.appendChild(s)});
+}
+function paint(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>{const k=e.dataset.i;if(T[L][k])e.textContent=T[L][k]});$("lang").textContent=L==="es"?"EN":"ES";lockMsg();draw()}
+$("lang").onclick=()=>{L=L==="es"?"en":"es";try{localStorage.setItem("lp_lang",L)}catch(e){}paint()};
+function show(state){STATE=state;const prem=state==="prem";$("lock").classList.toggle("hide",prem||state==="load");$("list").classList.toggle("hide",!prem);paint()}
+async function load(){try{const r=await fetch("/data/premium_combos.json?v="+Date.now());if(!r.ok)throw 0;DATA=await r.json()}catch(e){DATA=null;STATE="err"}draw()}
+paint();
+onAuthStateChanged(auth,async u=>{
+if(!u){show("out");return}
+try{const s=await getDoc(doc(db,"users",u.uid));const d=s.exists()?s.data():{};
+if(d.plan&&d.plan!=="free"){show("prem");load()}else show("free")}catch(e){show("free")}
+});
+</script>
+</body>
+</html>
