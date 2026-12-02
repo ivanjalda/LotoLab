@@ -26,6 +26,9 @@ jobs:
       - name: Pagina de hoy y aviso a buscadores
         run: python scripts/hoy.py
 
+      - name: Combinaciones Premium (todas las del sorteo)
+        run: python scripts/premium_combos.py
+
       - name: Guardar cambios
         run: |
           git config user.name "lotolab-bot"
