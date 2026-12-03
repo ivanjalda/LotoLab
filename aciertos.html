@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historial de aciertos del análisis | LotoPulse</title>
+<meta name="description" content="Cuántos premios habrían dado las combinaciones de LotoPulse frente a combinaciones al azar en sorteos pasados. Datos reales, sin trucos. Información estadística, +18.">
+<link rel="canonical" href="https://lotopulse.com/aciertos.html">
+<link rel="icon" href="/logo.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f4f6f4;color:#1c2a22}
+header{background:#177a43;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 24px}
+header a.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+header img{height:30px;width:auto}
+.lang button{border:0;background:#fff;color:#177a43;font-weight:700;border-radius:4px;padding:4px 9px;margin-left:6px;cursor:pointer}
+main{width:100%;padding:24px}
+h1{color:#177a43;margin:0 0 6px;font-size:30px}
+.sub{color:#51605a;margin:0 0 18px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:24px}
+.card{background:#fff;border-left:4px solid #c99a1b;border-radius:8px;padding:14px 16px;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.card h2{margin:0 0 8px;color:#177a43;font-size:19px}
+.row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:3px 0;border-bottom:1px solid #eef1ee}
+.row b{color:#177a43}
+.small{font-size:12px;color:#51605a;margin-top:8px}
+h3{color:#177a43;margin:8px 0 10px}
+.tw{overflow-x:auto;background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid #eef1ee;white-space:nowrap}
+th{background:#177a43;color:#fff}
+.ball{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:#177a43;color:#fff;font-size:12px;font-weight:700;margin-right:3px}
+.ball.b{background:#c99a1b}
+.note{background:#fff8e6;border:1px solid #c99a1b;border-radius:8px;padding:12px 14px;margin:20px 0;font-size:14px}
+.cta{display:inline-block;background:#177a43;color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;margin-right:8px}
+footer{padding:16px 24px;font-size:12px;color:#51605a;border-top:1px solid #dfe5df}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/"><img src="/logo.svg" alt="LotoPulse">LotoPulse</a>
+<div class="lang"><button id="bes">ES</button><button id="ben">EN</button></div>
+</header>
+<main>
+<h1 id="t1"></h1>
+<p class="sub" id="t2"></p>
+<div class="grid" id="cards"></div>
+<h3 id="t3"></h3>
+<div class="tw"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+<div class="note" id="note"></div>
+<a class="cta" href="/" id="c1"></a><a class="cta" href="/hoy.html" id="c2"></a>
+</main>
+<footer id="foot"></footer>
+<script>
+var T={es:{
+t1:"Historial de aciertos del análisis",
+t2:"Comprobamos, sorteo a sorteo, si nuestras combinaciones habrían dado más premios que combinaciones al azar. Datos reales, también cuando salen peor.",
+bt:"Sorteos pasados (prueba)",lv:"Desde que publicamos (en vivo)",
+draws:"sorteos",ours:"Nuestras combinaciones",rnd:"Al azar",prizes:"premios",avg:"aciertos medios por combinación",
+none:"Todavía no hay sorteos resueltos en vivo.",
+t3:"Últimos sorteos resueltos",
+th:["Sorteo","Lotería","Resultado","Nuestras: premios / aciertos","Al azar: premios / aciertos"],
+note:"Cómo leerlo: cada sorteo generamos 5 combinaciones del análisis y 5 al azar. Las diferencias son pequeñas y pueden deberse al azar: ninguna combinación aumenta la probabilidad de ganar. Es información estadística, no una predicción.",
+c1:"Ver estadísticas",c2:"Números de hoy",
+foot:"Información estadística; no es una predicción. Ninguna combinación aumenta la probabilidad de ganar. +18. Juega con responsabilidad."},
+en:{
+t1:"Track record of our analysis",
+t2:"Draw by draw, we check whether our combinations would have won more prizes than random ones. Real data, even when it looks worse.",
+bt:"Past draws (backtest)",lv:"Since we started publishing (live)",
+draws:"draws",ours:"Our combinations",rnd:"Random",prizes:"prizes",avg:"average matches per combination",
+none:"No live draws resolved yet.",
+t3:"Latest resolved draws",
+th:["Draw","Lottery","Result","Ours: prizes / matches","Random: prizes / matches"],
+note:"How to read it: for each draw we generate 5 combinations from the analysis and 5 random ones. Differences are small and may be pure chance: no combination increases the probability of winning. This is statistical information, not a prediction.",
+c1:"See statistics",c2:"Today's numbers",
+foot:"Statistical information, not a prediction. No combination increases the probability of winning. 18+. Play responsibly."}};
+var L="es";
+try{var s=localStorage.getItem("lp_lang");if(s)L=s;else if((navigator.language||"").slice(0,2)==="en")L="en"}catch(e){if((navigator.language||"").slice(0,2)==="en")L="en"}
+var D=null;
+function balls(m,b){var h="";for(var i=0;i<m.length;i++)h+='<span class="ball">'+m[i]+"</span>";if(b!==null&&b!==undefined)h+='<span class="ball b">'+b+"</span>";return h}
+function render(){
+var t=T[L];document.documentElement.lang=L;
+["t1","t2","t3","note","c1","c2","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
+document.getElementById("thead").innerHTML="<tr><th>"+t.th.join("</th><th>")+"</th></tr>";
+if(!D){return}
+var c="",k;
+for(k in D.summary){var x=D.summary[k],b=x.backtest,v=x.live;
+c+='<div class="card"><h2>'+x.name+"</h2>";
+c+='<div class="small"><b>'+t.bt+"</b> · "+b.draws+" "+t.draws+"</div>";
+c+='<div class="row"><span>'+t.ours+'</span><b>'+b.suggested.prizes+" "+t.prizes+" · "+b.suggested.avg_main_matches+"</b></div>";
+c+='<div class="row"><span>'+t.rnd+'</span><b>'+b.random.prizes+" "+t.prizes+" · "+b.random.avg_main_matches+"</b></div>";
+c+='<div class="small"><b>'+t.lv+"</b></div>";
+if(v&&v.draws>0){c+='<div class="row"><span>'+t.ours+'</span><b>'+v.suggested_prizes+" "+t.prizes+" / "+v.draws+" "+t.draws+"</b></div>";
+c+='<div class="row"><span>'+t.rnd+'</span><b>'+v.random_prizes+" "+t.prizes+" / "+v.draws+" "+t.draws+"</b></div>"}
+else c+='<div class="row"><span>'+t.none+"</span></div>";
+c+='<div class="small">'+t.avg+"</div></div>"}
+document.getElementById("cards").innerHTML=c;
+var rows=D.live.filter(function(e){return e.result}).sort(function(a,b){return a.for_draw<b.for_draw?1:-1}).slice(0,30),r="";
+rows.forEach(function(e){var re=e.result,n=D.summary[e.lottery]?D.summary[e.lottery].name:e.lottery;
+r+="<tr><td>"+e.for_draw+"</td><td>"+n+"</td><td>"+balls(re.main,re.bonus)+"</td><td>"+re.suggested.prizes+" / "+re.suggested.main_matches+"</td><td>"+re.random.prizes+" / "+re.random.main_matches+"</td></tr>"});
+document.getElementById("tbody").innerHTML=r||'<tr><td colspan="5">'+t.none+"</td></tr>"}
+document.getElementById("bes").onclick=function(){L="es";try{localStorage.setItem("lp_lang","es")}catch(e){}render()};
+document.getElementById("ben").onclick=function(){L="en";try{localStorage.setItem("lp_lang","en")}catch(e){}render()};
+render();
+fetch("data/historial.json?v="+Date.now()).then(function(r){return r.json()}).then(function(j){D=j;render()}).catch(function(){});
+</script>
+</body>
+</html>
