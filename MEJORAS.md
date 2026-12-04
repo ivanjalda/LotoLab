@@ -6,6 +6,7 @@
 - Páginas: cuenta.html, admin.html, premium.html, hoy.html, combinaciones.html, aciertos.html.
 - Firebase Auth + Firestore (colección users).
 - Favoritos Premium en cuenta.html (campo favorites en users, máx. 20; solo plan distinto de free).
+- Exportar a CSV: combinaciones.html muestra a Premium un botón «Descargar CSV» con todas las combinaciones de todos los sorteos (columnas loteria, sorteo, combinacion, n1..nN, extra; con BOM para abrir bien en Excel). Se genera en el navegador, sin servidor. Posible mejora: CSV del historial de aciertos (aciertos.html), pública.
 - Todas las combinaciones Premium: combinaciones.html muestra hasta 25 combinaciones por sorteo (las 5 primeras son las gratuitas de sugerencias.json) leyendo data/premium_combos.json, solo si users/{uid}.plan es distinto de free.
 - Historial de aciertos: aciertos.html (pública, ES/EN, ancho completo) lee data/historial.json y muestra, por lotería, premios de nuestras combinaciones frente al azar (prueba en 150 sorteos pasados + en vivo) y los últimos 30 sorteos resueltos. Con aviso de que las diferencias pueden ser azar.
 
@@ -13,7 +14,7 @@
 - [x] (a) Premium: favoritos en el perfil (cuenta.html) — hecho 2026-11-30
 - [x] (b) Premium: todas las combinaciones por sorteo — hecho 2026-12-02 (combinaciones.html + scripts/premium_combos.py)
 - [x] (c) Historial de aciertos del análisis transparente — hecho 2026-12-03 (aciertos.html)
-- [ ] (d) Exportar a CSV
+- [x] (d) Exportar a CSV — hecho 2026-12-04 (botón Descargar CSV en combinaciones.html)
 - [ ] (e) Loterías de México (Melate, Revancha, Revanchita)
 - [ ] (f) Combinaciones para las loterías de España en sugerencias.json
 - [ ] (g) Enlace a hoy.html, premium.html, combinaciones.html y aciertos.html desde el menú de la portada y sitemap (ahora combinaciones.html y aciertos.html solo se llegan con el enlace directo)
@@ -35,3 +36,4 @@
 - 2026-11-30: creado este archivo. Revisión sin errores. Hecho (a): favoritos Premium en cuenta.html, verificado en vivo (portada y cuenta OK). Siguiente: (b).
 - 2026-12-02: revisión sin errores ni avisos abiertos (solo los 3 avisos de fotos). Hecho (b): todas las combinaciones Premium (combinaciones.html + scripts/premium_combos.py conectado a mejora.yml; flujo lanzado a mano y datos generados). Verificado en vivo: página y portada OK. Siguiente: (c).
 - 2026-12-03: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (c): aciertos.html, verificada en vivo con datos reales. Siguiente: (d) exportar a CSV (o (g) para dar enlaces a las páginas nuevas desde la portada).
+- 2026-12-04: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (d): botón Descargar CSV en combinaciones.html (Premium); verificado en vivo (página y portada OK; CSV probado con los datos reales: 75 filas). Siguiente: (g) enlaces desde la portada y sitemap.
