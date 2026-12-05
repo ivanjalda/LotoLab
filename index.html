@@ -43,6 +43,9 @@
   .lang button.on { background:var(--gold); color:#1d1500; border-color:var(--gold); }
   .menu { padding:0 20px 10px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; width:100%; }
   .menu::-webkit-scrollbar { display:none; }
+  .menu a { color:var(--muted); text-decoration:none; border-bottom:3px solid transparent; padding:8px 12px; white-space:nowrap; font-size:.9rem; font-weight:500; }
+  .menu a:hover { color:var(--green); }
+  .menu a.prem { color:#c99a1b; font-weight:700; }
   .menu button { background:transparent; color:var(--muted); border:none; border-bottom:3px solid transparent; padding:8px 12px; cursor:pointer; white-space:nowrap; font-size:.9rem; font-weight:500; font-family:inherit; }
   .menu button.on { font-weight:600; color:var(--green); border-bottom-color:var(--green); }
 
@@ -220,6 +223,10 @@
     <button data-view="check"   data-i18n="nav_check"></button>
     <button data-view="winners" data-i18n="nav_winners"></button>
     <button data-view="guide"   data-i18n="nav_guide"></button>
+    <a href="/hoy.html" data-i18n="nav_today"></a>
+    <a href="/combinaciones.html" data-i18n="nav_combos"></a>
+    <a href="/aciertos.html" data-i18n="nav_hits"></a>
+    <a href="/premium.html" class="prem" data-i18n="nav_prem"></a>
   </nav>
 </header>
 
@@ -382,7 +389,7 @@ var SITES = [
 
 var T = {
   es: {
-    nav_home:"Inicio", nav_es:"España", nav_us:"EE. UU.", nav_check:"Comprobar número", nav_winners:"Premiados",
+    nav_home:"Inicio", nav_today:"Hoy", nav_combos:"Combinaciones", nav_hits:"Aciertos", nav_prem:"Premium", nav_es:"España", nav_us:"EE. UU.", nav_check:"Comprobar número", nav_winners:"Premiados",
     nav_news:"Noticias", nav_guide:"Guía", nav_legal:"Aviso legal", subs_btn:"Suscripción",
     tg_join:"Telegram", tg_soon:"Telegram · muy pronto", tg_es:"Canal en español", tg_en:"English channel", tg_es_soon:"Canal en español · muy pronto", tg_en_soon:"English channel · muy pronto",
     home_title:'Estadística de loterías con <span class="hl">datos reales</span>',
@@ -452,7 +459,7 @@ var T = {
     stripe_unlocked:"¡Combinaciones desbloqueadas con éxito!"
   },
   en: {
-    nav_home:"Home", nav_es:"Spain", nav_us:"USA", nav_check:"Check your numbers", nav_winners:"Winners",
+    nav_home:"Home", nav_today:"Today", nav_combos:"Combinations", nav_hits:"Track record", nav_prem:"Premium", nav_es:"Spain", nav_us:"USA", nav_check:"Check your numbers", nav_winners:"Winners",
     nav_news:"News", nav_guide:"Guide", nav_legal:"Legal notice", subs_btn:"Subscription",
     tg_join:"Telegram", tg_soon:"Telegram · coming soon", tg_es:"Spanish channel", tg_en:"English channel", tg_es_soon:"Spanish channel · coming soon", tg_en_soon:"English channel · coming soon",
     home_title:'Lottery statistics with <span class="hl">real data</span>',
