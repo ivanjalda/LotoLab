@@ -17,7 +17,7 @@
 - [x] (d) Exportar a CSV — hecho 2026-12-04 (botón Descargar CSV en combinaciones.html)
 - [ ] (e) Loterías de México (Melate, Revancha, Revanchita)
 - [ ] (f) Combinaciones para las loterías de España en sugerencias.json
-- [ ] (g) Enlace a hoy.html, premium.html, combinaciones.html y aciertos.html desde el menú de la portada y sitemap (ahora combinaciones.html y aciertos.html solo se llegan con el enlace directo)
+- [x] (g) Enlaces a Hoy, Combinaciones, Aciertos y Premium en el menú de la portada (ES/EN) y en sitemap.xml — hecho 2026-12-05
 - [ ] (h) Mejorar textos de venta y SEO de cada vista
 - [ ] (i) Alertas por Telegram para Premium
 - [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
@@ -37,3 +37,5 @@
 - 2026-12-02: revisión sin errores ni avisos abiertos (solo los 3 avisos de fotos). Hecho (b): todas las combinaciones Premium (combinaciones.html + scripts/premium_combos.py conectado a mejora.yml; flujo lanzado a mano y datos generados). Verificado en vivo: página y portada OK. Siguiente: (c).
 - 2026-12-03: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (c): aciertos.html, verificada en vivo con datos reales. Siguiente: (d) exportar a CSV (o (g) para dar enlaces a las páginas nuevas desde la portada).
 - 2026-12-04: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (d): botón Descargar CSV en combinaciones.html (Premium); verificado en vivo (página y portada OK; CSV probado con los datos reales: 75 filas). Siguiente: (g) enlaces desde la portada y sitemap.
+
+- 2026-12-05: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (g): el menú de la portada tiene enlaces a Hoy, Combinaciones, Aciertos y Premium (texto ES/EN con claves nav_today, nav_combos, nav_hits, nav_prem; Premium en dorado) y sitemap.xml incluye premium, combinaciones y aciertos; verificado en vivo (menú y vista España OK). Nota: hoy.py solo añade hoy.html al sitemap, las otras tres se añadieron a mano. Siguiente: (e) México necesita antes localizar una fuente de datos real gratuita; si no se encuentra, hacer (f) o (h).
