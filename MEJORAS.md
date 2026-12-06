@@ -22,6 +22,8 @@
 - [ ] (i) Alertas por Telegram personales para Premium (bot por crear con @BotFather; ver noche/autorizaciones.md en YARVIS)
 - [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
 
+- SEO EE. UU.: scripts/seo.py genera cada día 6 páginas (Powerball, Mega Millions y Millionaire for Life, en inglés y español: *-statistics.html y estadisticas-*.html) con datos reales, probabilidad calculada, preguntas frecuentes (datos para Google), hreflang, sitemap y aviso a Bing (IndexNow). Enlazadas desde el pie de la portada.
+
 ## Reglas
 - Todo gratis. No cambiar precios ni enlaces de Stripe. Nunca decir que una combinación aumenta la probabilidad de ganar. Aviso +18 siempre.
 
@@ -85,3 +87,4 @@
 
 - 2026-12-05: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (g): el menú de la portada tiene enlaces a Hoy, Combinaciones, Aciertos y Premium (texto ES/EN con claves nav_today, nav_combos, nav_hits, nav_prem; Premium en dorado) y sitemap.xml incluye premium, combinaciones y aciertos; verificado en vivo (menú y vista España OK). Nota: hoy.py solo añade hoy.html al sitemap, las otras tres se añadieron a mano. Siguiente: (e) México necesita antes localizar una fuente de datos real gratuita; si no se encuentra, hacer (f) o (h).
 - 2026-12-06 (noche): Suscripción de la portada y premium.html reescritas para vender Premium a 3 $/mes con ventajas honestas (ya disponible vs. muy pronto), para quién es y preguntas frecuentes; chat de atención ES/EN; kit de empresa en YARVIS noche/kits/lotopulse.md. Pendiente de Iván: ver noche/autorizaciones.md.
+- 2026-12-06 (noche, vuelta 2): páginas de búsqueda EE. UU. en inglés y español (scripts/seo.py conectado a mejora.yml), título y descripción de la portada orientados a Powerball/Mega Millions, enlaces en el pie. Siguiente: texto de ventas en cuenta.html y avisos de bote (Premium).
