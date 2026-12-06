@@ -330,7 +330,8 @@
     <section id="v-subs" class="view">
       <h1 data-i18n="subs_title"></h1>
       <p class="sub" data-i18n="subs_text"></p>
-      <div class="card"><a class="btn sm" href="/cuenta.html" data-i18n="subs_go"></a></div> <div class="card"><a class="btn sm" href="/premium.html" data-i18n="prem_go"></a></div>
+      <div class="card"><h2 data-i18n="sb_free_t"></h2><p data-i18n="sb_free_p"></p><a class="btn sm" href="/cuenta.html" data-i18n="subs_go"></a></div>
+      <div class="card" style="border:2px solid #c99a1b"><h2 data-i18n="sb_pro_t"></h2><p data-i18n="sb_pro_p"></p><a class="btn sm" href="/premium.html" data-i18n="prem_go"></a><p class="sub" data-i18n="sb_pro_n"></p></div>
     </section>
 
     <section id="v-legal" class="view">
@@ -428,8 +429,8 @@ var T = {
     ago_now:"hace un momento", ago_h:"hace {h} h", ago_d:"hace {d} d",
     guide_title:"Guía de la lotería", guide_sub:"Historia, quién gestiona cada juego, qué hacer si te toca y cómo tributan los premios.",
     g1:"Historia de las loterías", g2:"Quién gestiona cada lotería", g3:"Qué hacer si te toca", g4:"Impuestos sobre los premios", g5:"Curiosidades",
-    subs_title:"Suscripción", subs_go:"Suscribirme gratis →", prem_go:"Premium: lista de espera ★",
-    subs_text:"Suscríbete gratis y recibe cada día por correo los números más repetidos y mejor puntuados en nuestro análisis histórico. Es solo información estadística: ninguna combinación aumenta la probabilidad de ganar.",
+    sb_free_t:"Gratis · 0 $",sb_free_p:"Estadísticas de España y EE. UU., números del día (una combinación por sorteo), comprobador, botes y correo diario. Sin tarjeta.",sb_pro_t:"Premium · 3 $ al mes",sb_pro_p:"Hasta 25 combinaciones por sorteo, favoritos guardados en tu perfil y descarga en CSV para Excel. Muy pronto: Telegram personal con avisos privados y nuevas loterías como México, sin coste extra. Cancelas cuando quieras.",sb_pro_n:"Lista de espera abierta: ahora no se cobra nada. La lotería es azar: ninguna combinación aumenta la probabilidad de ganar. Solo +18.",subs_title:"Suscripción", subs_go:"Suscribirme gratis →", prem_go:"Ver Premium y apuntarme ★",
+    subs_text:"Elige tu plan: gratis para empezar, o Premium por 3 $ al mes para ver todas las combinaciones, guardar favoritos y descargar en CSV. Solo información estadística: ninguna combinación aumenta la probabilidad de ganar.",
     legal_title:"Aviso legal y políticas", legal_sub:"Privacidad, cookies y condiciones de uso.",
     tg_title:"Combinaciones y resultados en tu móvil",
     tg_text:"Canal de Telegram con las combinaciones sugeridas de la semana y los resultados de cada sorteo. Disponible en español y en inglés.",
@@ -498,8 +499,8 @@ var T = {
     ago_now:"just now", ago_h:"{h} h ago", ago_d:"{d} d ago",
     guide_title:"Lottery guide", guide_sub:"History, who runs each game, what to do if you win and how prizes are taxed.",
     g1:"History of lotteries", g2:"Who runs each lottery", g3:"What to do if you win", g4:"Taxes on prizes", g5:"Curiosities",
-    subs_title:"Subscription", subs_go:"Subscribe for free →", prem_go:"Premium: join the waitlist ★",
-    subs_text:"Subscribe for free and get the most repeated and best-scored numbers from our historical analysis by email every day. This is statistical information only: no combination increases the probability of winning.",
+    sb_free_t:"Free · $0",sb_free_p:"Spain and US statistics, numbers of the day (one combination per draw), checker, jackpots and a daily email. No card needed.",sb_pro_t:"Premium · $3 a month",sb_pro_p:"Up to 25 combinations per draw, favorites saved in your profile and CSV download for Excel. Coming soon: personal Telegram with private alerts and new lotteries such as Mexico, at no extra cost. Cancel any time.",sb_pro_n:"Waitlist open: nothing is charged now. Lottery is chance: no combination increases the probability of winning. 18+ only.",subs_title:"Subscription", subs_go:"Subscribe for free →", prem_go:"See Premium and join ★",
+    subs_text:"Pick your plan: free to start, or Premium for $3 a month to see every combination, save favorites and download CSV. Statistical information only: no combination increases the probability of winning.",
     legal_title:"Legal notice and policies", legal_sub:"Privacy, cookies and terms of use.",
     tg_title:"Combinations and results on your phone",
     tg_text:"Telegram channel with the week's suggested combinations and the results of every draw. Available in Spanish and English.",
@@ -2346,5 +2347,6 @@ function loadRev() {
   setInterval(function () { loadNews(); loadBotes(); loadEs(); }, 30 * 60 * 1000);   // si la pagina sigue abierta, refresca noticias y publicidad
 })();
 </script>
+<script src="/chat.js" defer></script>
 </body>
 </html>

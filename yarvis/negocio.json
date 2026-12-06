@@ -16,11 +16,12 @@
   "descripcion": "Ofrece estadísticas, comprobación de resultados y combinaciones optimizadas para loterías de España y EE. UU. a jugadores mayores de edad.",
   "productos": [
     {
-      "nombre": "Combinaciones Estadísticas Pro",
-      "precio": 1.99,
-      "moneda": "EUR",
-      "periodo": "pago_unico",
-      "enlace_pago": ""
+      "nombre": "LotoPulse Premium",
+      "precio": 3.0,
+      "moneda": "USD",
+      "periodo": "mensual",
+      "enlace_pago": "",
+      "nota": "Producto ya creado en Stripe el 29/11/2026 (3,00 $ USD/mes). Falta crear el enlace de pago; ver noche/autorizaciones.md en YARVIS."
     }
   ],
   "enlaces_pago": [],
@@ -33,7 +34,7 @@
     "US"
   ],
   "publico": "Jugadores particulares y aficionados a las loterías de España y Estados Unidos.",
-  "llamada_a_la_accion": "Desbloquear por 1,99 €",
+  "llamada_a_la_accion": "Premium por 3 $ al mes (lista de espera abierta)",
   "objetivo_mensual_eur": null,
   "stripe": {
     "productos": [],

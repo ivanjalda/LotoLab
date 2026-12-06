@@ -161,5 +161,6 @@ if(u.email===ADMIN)$("adm").classList.remove("hide");
 try{const s=await getDoc(doc(db,"users",u.uid));if(s.exists()){const d=s.data();$("mail").checked=!!d.mail;$("plan").textContent=(d.plan==="free")?T[L].free:d.plan;const prem=!!d.plan&&d.plan!=="free";$("favlock").classList.toggle("hide",prem);$("favbox").classList.toggle("hide",!prem);FAV=Array.isArray(d.favorites)?d.favorites.filter(f=>f&&typeof f.n==="string").slice(0,20):[];drawFavs()}}catch(x){}
 });
 </script>
+<script src="/chat.js" defer></script>
 </body>
 </html>

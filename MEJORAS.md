@@ -18,8 +18,8 @@
 - [ ] (e) Loterías de México (Melate, Revancha, Revanchita)
 - [ ] (f) Combinaciones para las loterías de España en sugerencias.json
 - [x] (g) Enlaces a Hoy, Combinaciones, Aciertos y Premium en el menú de la portada (ES/EN) y en sitemap.xml — hecho 2026-12-05
-- [ ] (h) Mejorar textos de venta y SEO de cada vista — EN CURSO: premium.html hecho 2026-12-06; faltan hoy.html (generada por scripts/hoy.py), combinaciones.html, aciertos.html y cuenta.html (Open Graph, JSON-LD, descripción más vendedora)
-- [ ] (i) Alertas por Telegram para Premium
+- [x] (h) Textos de venta: Suscripción de la portada y premium.html reescritas (3 $/mes, ventajas reales vs. «muy pronto», para quién es, preguntas frecuentes) — hecho 2026-12-06. Falta SEO fino en hoy/combinaciones/aciertos/cuenta — EN CURSO: premium.html hecho 2026-12-06; faltan hoy.html (generada por scripts/hoy.py), combinaciones.html, aciertos.html y cuenta.html (Open Graph, JSON-LD, descripción más vendedora)
+- [ ] (i) Alertas por Telegram personales para Premium (bot por crear con @BotFather; ver noche/autorizaciones.md en YARVIS)
 - [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
 
 ## Reglas
@@ -31,6 +31,9 @@
 - premium_combos.py reutiliza las reglas de sugerencias.py y se ejecuta una vez al día; si cambia el sorteo objetivo entre ejecuciones, la lista puede ir hasta un día por detrás de sugerencias.json.
 - aciertos.html no necesita script nuevo: se actualiza sola porque data/historial.json ya lo regenera el motor de datos. Posible mejora: gráfico de evolución y cuenta atrás hasta el próximo sorteo.
 - Avisos pendientes de revision.json: fotos 404 de los anuncios DAZMOND, DAZ Premium Fit y Valmont & Co. (no se muestran); revisar rutas en img/.
+
+- Chat de atención ES/EN: chat.js (preguntas frecuentes reales, logo, aviso +18; lo que no sabe lo deriva a redes@lotopulse.com). Cargado en portada, premium y cuenta.
+- Precio: Premium 3 $/mes (producto ya creado en Stripe, 29/11/2026). Falta el enlace de pago: cuando exista, ponerlo en const PAY de premium.html y en yarvis/negocio.json.
 
 ## Registro diario
 - 2026-11-30: creado este archivo. Revisión sin errores. Hecho (a): favoritos Premium en cuenta.html, verificado en vivo (portada y cuenta OK). Siguiente: (b).
@@ -60,8 +63,8 @@
 - [ ] (e) Loterías de México (Melate, Revancha, Revanchita)
 - [ ] (f) Combinaciones para las loterías de España en sugerencias.json
 - [x] (g) Enlaces a Hoy, Combinaciones, Aciertos y Premium en el menú de la portada (ES/EN) y en sitemap.xml — hecho 2026-12-05
-- [ ] (h) Mejorar textos de venta y SEO de cada vista
-- [ ] (i) Alertas por Telegram para Premium
+- [x] (h) Textos de venta: Suscripción de la portada y premium.html reescritas (3 $/mes, ventajas reales vs. «muy pronto», para quién es, preguntas frecuentes) — hecho 2026-12-06. Falta SEO fino en hoy/combinaciones/aciertos/cuenta
+- [ ] (i) Alertas por Telegram personales para Premium (bot por crear con @BotFather; ver noche/autorizaciones.md en YARVIS)
 - [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
 
 ## Reglas
@@ -81,3 +84,4 @@
 - 2026-12-04: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (d): botón Descargar CSV en combinaciones.html (Premium); verificado en vivo (página y portada OK; CSV probado con los datos reales: 75 filas). Siguiente: (g) enlaces desde la portada y sitemap.
 
 - 2026-12-05: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (g): el menú de la portada tiene enlaces a Hoy, Combinaciones, Aciertos y Premium (texto ES/EN con claves nav_today, nav_combos, nav_hits, nav_prem; Premium en dorado) y sitemap.xml incluye premium, combinaciones y aciertos; verificado en vivo (menú y vista España OK). Nota: hoy.py solo añade hoy.html al sitemap, las otras tres se añadieron a mano. Siguiente: (e) México necesita antes localizar una fuente de datos real gratuita; si no se encuentra, hacer (f) o (h).
+- 2026-12-06 (noche): Suscripción de la portada y premium.html reescritas para vender Premium a 3 $/mes con ventajas honestas (ya disponible vs. muy pronto), para quién es y preguntas frecuentes; chat de atención ES/EN; kit de empresa en YARVIS noche/kits/lotopulse.md. Pendiente de Iván: ver noche/autorizaciones.md.
