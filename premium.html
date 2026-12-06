@@ -3,10 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Premium · LotoPulse</title>
-<meta name="description" content="LotoPulse Premium: alertas por Telegram, todas las combinaciones, favoritos y más. Lista de espera abierta.">
+<title>LotoPulse Premium: todas las combinaciones, favoritos y alertas por Telegram</title>
+<meta name="description" content="LotoPulse Premium: todas las combinaciones de cada sorteo, tus números favoritos, descarga en CSV, historial de aciertos y alertas por Telegram. Estadística real de loterías de España y EE. UU. Lista de espera abierta.">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="canonical" href="https://lotopulse.com/premium.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LotoPulse">
+<meta property="og:url" content="https://lotopulse.com/premium.html">
+<meta property="og:title" content="LotoPulse Premium: todas las combinaciones, favoritos y alertas">
+<meta property="og:description" content="Todo el análisis estadístico de loterías, directo a tu móvil. Lista de espera abierta, sin pagar nada ahora.">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LotoPulse Premium">
+<meta name="twitter:description" content="Todas las combinaciones, favoritos, CSV y alertas por Telegram. Estadística real, sin promesas falsas.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"LotoPulse Premium","url":"https://lotopulse.com/premium.html","inLanguage":["es","en"],"description":"Plan Premium de LotoPulse: todas las combinaciones de cada sorteo, favoritos, exportación a CSV, historial de aciertos y alertas por Telegram.","isPartOf":{"@type":"WebSite","name":"LotoPulse","url":"https://lotopulse.com/"},"publisher":{"@type":"Organization","name":"Community16 LLC","logo":"https://lotopulse.com/logo.svg"}}</script>
 <style>
 :root{--green:#177a43;--gold:#c99a1b;--bg:#f5f7f6;--ink:#17231c;--mut:#5c6b62}
 *{box-sizing:border-box}
@@ -33,56 +44,59 @@ li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:
 .why{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .why div{background:#fff;border:1px solid #e3e9e5;border-radius:12px;padding:18px}.why b{display:block;margin-bottom:6px;color:var(--green)}
 .why span{color:var(--mut);font-size:14px;line-height:1.45}
+.see{margin-top:22px;text-align:center;font-size:15px}.see a{color:var(--green);font-weight:700;margin:0 10px;text-decoration:none}.see a:hover{text-decoration:underline}
 .note{margin-top:24px;font-size:13px;color:var(--mut);line-height:1.5;border-top:1px solid #dde4e0;padding-top:14px}
 </style>
 </head>
 <body>
 <header>
-  <a href="/"><img src="/logo.svg" alt="LotoPulse" width="34" height="34"><span>LotoPulse</span></a>
-  <span class="sp"></span>
-  <button id="lang" type="button">EN</button>
+<a href="/"><img src="/logo.svg" alt="LotoPulse" width="34" height="34"><span>LotoPulse</span></a>
+<span class="sp"></span>
+<button id="lang" type="button">EN</button>
 </header>
 <section class="hero">
-  <h1 data-i="h1">LotoPulse Premium</h1>
-  <p data-i="hp">Todo el análisis estadístico, directo a tu móvil. Alertas por Telegram, todas las combinaciones del día y tus números favoritos en un solo sitio.</p>
+<h1 data-i="h1">LotoPulse Premium</h1>
+<p data-i="hp">Todo el análisis estadístico de loterías, directo a tu móvil: todas las combinaciones de cada sorteo, tus números favoritos, descarga en CSV y alertas por Telegram. Datos reales y transparencia total.</p>
 </section>
 <main>
-  <div class="plans">
-    <div class="card">
-      <h2 data-i="fn">Gratis</h2>
-      <div class="price">0 €</div>
-      <p class="sub" data-i="fs">Para empezar, sin tarjeta.</p>
-      <ul>
-        <li data-i="f1">Estadísticas de España y EE. UU.</li>
-        <li data-i="f2">Números del día (una combinación por sorteo)</li>
-        <li data-i="f3">Comprobador de números y botes</li>
-        <li data-i="f4">Página «Números de hoy», actualizada cada día</li>
-      </ul>
-      <a class="btn" href="/cuenta.html" data-i="fb">Suscribirme gratis</a>
-    </div>
-    <div class="card pro">
-      <span class="tag" data-i="tag">PRÓXIMAMENTE</span>
-      <h2>Premium</h2>
-      <div class="price">2 € <small data-i="mo">/ mes</small></div>
-      <p class="sub" data-i="ps">Lista de espera abierta: no se cobra nada ahora.</p>
-      <ul>
-        <li data-i="p1">Alertas por Telegram: números del día y botes grandes</li>
-        <li data-i="p2">Todas las combinaciones de cada sorteo, no solo la primera</li>
-        <li data-i="p3">Favoritos: guarda tus números y consúltalos en tu perfil</li>
-        <li data-i="p4">Historial completo de aciertos del análisis, con transparencia</li>
-        <li data-i="p5">Exportar tus datos a una hoja de cálculo</li>
-        <li data-i="p6">Acceso anticipado a las nuevas loterías (México y más)</li>
-      </ul>
-      <button class="btn gold" id="wl" type="button" data-i="wl">Apuntarme a la lista de espera</button>
-      <div class="msg" id="m"></div>
-    </div>
-  </div>
-  <div class="why">
-    <div><b data-i="w1t">Transparencia total</b><span data-i="w1">Mostramos cuánto ha acertado el análisis en el pasado, también cuando no acierta.</span></div>
-    <div><b data-i="w2t">Datos reales</b><span data-i="w2">Resultados oficiales y estadística histórica. Nada inventado.</span></div>
-    <div><b data-i="w3t">Cancela cuando quieras</b><span data-i="w3">Sin permanencia. Cuando abramos, te avisamos primero a ti.</span></div>
-  </div>
-  <p class="note" data-i="n">LotoPulse es información estadística, no una predicción. La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.</p>
+<div class="plans">
+<div class="card">
+<h2 data-i="fn">Gratis</h2>
+<div class="price">0 €</div>
+<p class="sub" data-i="fs">Para empezar, sin tarjeta.</p>
+<ul>
+<li data-i="f1">Estadísticas de España y EE. UU.</li>
+<li data-i="f2">Números del día (una combinación por sorteo)</li>
+<li data-i="f3">Comprobador de números y botes</li>
+<li data-i="f4">Página «Números de hoy», actualizada cada día</li>
+</ul>
+<a class="btn" href="/cuenta.html" data-i="fb">Suscribirme gratis</a>
+</div>
+<div class="card pro">
+<span class="tag" data-i="tag">PRÓXIMAMENTE</span>
+<h2>Premium</h2>
+<div class="price">2 € <small data-i="mo">/ mes</small></div>
+<p class="sub" data-i="ps">Lista de espera abierta: no se cobra nada ahora.</p>
+<ul>
+<li data-i="p1">Alertas por Telegram: números del día y botes grandes</li>
+<li data-i="p2">Todas las combinaciones de cada sorteo, no solo la primera</li>
+<li data-i="p3">Favoritos: guarda tus números y consúltalos en tu perfil</li>
+<li data-i="p4">Historial completo de aciertos del análisis, con transparencia</li>
+<li data-i="p5">Exportar tus datos a una hoja de cálculo</li>
+<li data-i="p6">Acceso anticipado a las nuevas loterías (México y más)</li>
+</ul>
+<button class="btn gold" id="wl" type="button" data-i="wl">Apuntarme a la lista de espera</button>
+<div class="msg" id="m"></div>
+</div>
+</div>
+<div class="why">
+<div><b data-i="w1t">Transparencia total</b><span data-i="w1">Mostramos cuánto ha acertado el análisis en el pasado, también cuando no acierta.</span></div>
+<div><b data-i="w2t">Datos reales</b><span data-i="w2">Resultados oficiales y estadística histórica. Nada inventado.</span></div>
+<div><b data-i="w4t">Sin promesas falsas</b><span data-i="w4">Ninguna combinación aumenta la probabilidad de ganar. Te damos información para jugar con criterio.</span></div>
+<div><b data-i="w3t">Cancela cuando quieras</b><span data-i="w3">Sin permanencia. Cuando abramos, te avisamos primero a ti.</span></div>
+</div>
+<p class="see"><span data-i="sl">Míralo tú mismo:</span> <a href="/hoy.html" data-i="s1">Números de hoy</a> <a href="/combinaciones.html" data-i="s2">Combinaciones</a> <a href="/aciertos.html" data-i="s3">Historial de aciertos</a></p>
+<p class="note" data-i="n">LotoPulse es información estadística, no una predicción. La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.</p>
 </main>
 <script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -90,19 +104,19 @@ import {getAuth,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.
 import {getFirestore,doc,updateDoc} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 const cfg={apiKey:"AIzaSyBgkg3PsFgZhSS7hc2kBTomwRT54Ab51lU",authDomain:"lotopulse.firebaseapp.com",projectId:"lotopulse",storageBucket:"lotopulse.firebasestorage.app",messagingSenderId:"362842576324",appId:"1:362842576324:web:532f1bab8b2bd998cd4091"};
 const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
-const T={es:{h1:"LotoPulse Premium",hp:"Todo el análisis estadístico, directo a tu móvil. Alertas por Telegram, todas las combinaciones del día y tus números favoritos en un solo sitio.",fn:"Gratis",fs:"Para empezar, sin tarjeta.",f1:"Estadísticas de España y EE. UU.",f2:"Números del día (una combinación por sorteo)",f3:"Comprobador de números y botes",f4:"Página «Números de hoy», actualizada cada día",fb:"Suscribirme gratis",tag:"PRÓXIMAMENTE",mo:"/ mes",ps:"Lista de espera abierta: no se cobra nada ahora.",p1:"Alertas por Telegram: números del día y botes grandes",p2:"Todas las combinaciones de cada sorteo, no solo la primera",p3:"Favoritos: guarda tus números y consúltalos en tu perfil",p4:"Historial completo de aciertos del análisis, con transparencia",p5:"Exportar tus datos a una hoja de cálculo",p6:"Acceso anticipado a las nuevas loterías (México y más)",wl:"Apuntarme a la lista de espera",w1t:"Transparencia total",w1:"Mostramos cuánto ha acertado el análisis en el pasado, también cuando no acierta.",w2t:"Datos reales",w2:"Resultados oficiales y estadística histórica. Nada inventado.",w3t:"Cancela cuando quieras",w3:"Sin permanencia. Cuando abramos, te avisamos primero a ti.",n:"LotoPulse es información estadística, no una predicción. La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.",ok:"¡Listo! Estás en la lista de espera. Te avisamos al abrir.",already:"Ya estás en la lista de espera.",err:"No se pudo apuntar. Inténtalo de nuevo."},
-en:{h1:"LotoPulse Premium",hp:"All the statistical analysis, straight to your phone. Telegram alerts, every combination of the day and your favorite numbers in one place.",fn:"Free",fs:"To get started, no card needed.",f1:"Spain and US statistics",f2:"Numbers of the day (one combination per draw)",f3:"Number checker and jackpots",f4:"“Today’s numbers” page, updated every day",fb:"Subscribe for free",tag:"COMING SOON",mo:"/ month",ps:"Waitlist open: nothing is charged now.",p1:"Telegram alerts: numbers of the day and big jackpots",p2:"Every combination for each draw, not just the first",p3:"Favorites: save your numbers and see them in your profile",p4:"Full track record of the analysis, with transparency",p5:"Export your data to a spreadsheet",p6:"Early access to new lotteries (Mexico and more)",wl:"Join the waitlist",w1t:"Full transparency",w1:"We show how the analysis performed in the past, including when it misses.",w2t:"Real data",w2:"Official results and historical statistics. Nothing made up.",w3t:"Cancel any time",w3:"No lock-in. When we open, you hear first.",n:"LotoPulse is statistical information, not a prediction. Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly.",ok:"Done! You are on the waitlist. We will let you know when we open.",already:"You are already on the waitlist.",err:"Could not sign you up. Please try again."}};
+const T={es:{title:"LotoPulse Premium: todas las combinaciones, favoritos y alertas por Telegram",h1:"LotoPulse Premium",hp:"Todo el análisis estadístico de loterías, directo a tu móvil: todas las combinaciones de cada sorteo, tus números favoritos, descarga en CSV y alertas por Telegram. Datos reales y transparencia total.",fn:"Gratis",fs:"Para empezar, sin tarjeta.",f1:"Estadísticas de España y EE. UU.",f2:"Números del día (una combinación por sorteo)",f3:"Comprobador de números y botes",f4:"Página «Números de hoy», actualizada cada día",fb:"Suscribirme gratis",tag:"PRÓXIMAMENTE",mo:"/ mes",ps:"Lista de espera abierta: no se cobra nada ahora.",p1:"Alertas por Telegram: números del día y botes grandes",p2:"Todas las combinaciones de cada sorteo, no solo la primera",p3:"Favoritos: guarda tus números y consúltalos en tu perfil",p4:"Historial completo de aciertos del análisis, con transparencia",p5:"Exportar tus datos a una hoja de cálculo",p6:"Acceso anticipado a las nuevas loterías (México y más)",wl:"Apuntarme a la lista de espera",w1t:"Transparencia total",w1:"Mostramos cuánto ha acertado el análisis en el pasado, también cuando no acierta.",w2t:"Datos reales",w2:"Resultados oficiales y estadística histórica. Nada inventado.",w4t:"Sin promesas falsas",w4:"Ninguna combinación aumenta la probabilidad de ganar. Te damos información para jugar con criterio.",w3t:"Cancela cuando quieras",w3:"Sin permanencia. Cuando abramos, te avisamos primero a ti.",sl:"Míralo tú mismo:",s1:"Números de hoy",s2:"Combinaciones",s3:"Historial de aciertos",n:"LotoPulse es información estadística, no una predicción. La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad.",ok:"¡Listo! Estás en la lista de espera. Te avisamos al abrir.",already:"Ya estás en la lista de espera.",err:"No se pudo apuntar. Inténtalo de nuevo."},
+en:{title:"LotoPulse Premium: every combination, favorites and Telegram alerts",h1:"LotoPulse Premium",hp:"All the lottery statistics, straight to your phone: every combination of each draw, your favorite numbers, CSV download and Telegram alerts. Real data and full transparency.",fn:"Free",fs:"To get started, no card needed.",f1:"Spain and US statistics",f2:"Numbers of the day (one combination per draw)",f3:"Number checker and jackpots",f4:"“Today’s numbers” page, updated every day",fb:"Subscribe for free",tag:"COMING SOON",mo:"/ month",ps:"Waitlist open: nothing is charged now.",p1:"Telegram alerts: numbers of the day and big jackpots",p2:"Every combination for each draw, not just the first",p3:"Favorites: save your numbers and see them in your profile",p4:"Full track record of the analysis, with transparency",p5:"Export your data to a spreadsheet",p6:"Early access to new lotteries (Mexico and more)",wl:"Join the waitlist",w1t:"Full transparency",w1:"We show how the analysis performed in the past, including when it misses.",w2t:"Real data",w2:"Official results and historical statistics. Nothing made up.",w4t:"No false promises",w4:"No combination increases the probability of winning. We give you information to play with judgment.",w3t:"Cancel any time",w3:"No lock-in. When we open, you hear first.",sl:"See it for yourself:",s1:"Today’s numbers",s2:"Combinations",s3:"Track record",n:"LotoPulse is statistical information, not a prediction. Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly.",ok:"Done! You are on the waitlist. We will let you know when we open.",already:"You are already on the waitlist.",err:"Could not sign you up. Please try again."}};
 let L=(navigator.language||"es").slice(0,2)==="es"?"es":"en";try{L=localStorage.getItem("lp_lang")||L}catch(e){}
 const $=s=>document.querySelector(s);
-function paint(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=T[L][e.dataset.i]});$("#lang").textContent=L==="es"?"EN":"ES";document.title="Premium · LotoPulse"}
+function paint(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=T[L][e.dataset.i]});$("#lang").textContent=L==="es"?"EN":"ES";document.title=T[L].title}
 $("#lang").onclick=()=>{L=L==="es"?"en":"es";try{localStorage.setItem("lp_lang",L)}catch(e){}paint()};
 paint();
 let user=null;onAuthStateChanged(auth,u=>{user=u});
 $("#wl").onclick=async()=>{
-  const m=$("#m");m.className="msg";m.textContent="";
-  if(!user){location.href="/cuenta.html";return}
-  try{await updateDoc(doc(db,"users",user.uid),{waitlist:true});m.className="msg ok";m.textContent=T[L].ok;$("#wl").disabled=true}
-  catch(e){m.className="msg err";m.textContent=T[L].err}
+const m=$("#m");m.className="msg";m.textContent="";
+if(!user){location.href="/cuenta.html";return}
+try{await updateDoc(doc(db,"users",user.uid),{waitlist:true});m.className="msg ok";m.textContent=T[L].ok;$("#wl").disabled=true}
+catch(e){m.className="msg err";m.textContent=T[L].err}
 };
 </script>
 </body>
