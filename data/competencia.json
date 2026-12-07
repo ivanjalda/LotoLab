@@ -1,0 +1,87 @@
+{
+  "fecha": "2026-12-07",
+  "competidores_leidos": 3,
+  "nuestro": {
+    "parejas": true,
+    "atrasados": true,
+    "calientes_frios": true,
+    "probabilidad_exacta": true,
+    "preguntas_frecuentes": true,
+    "datos_google_faq": true,
+    "datos_google": true,
+    "version_espanol": true,
+    "oferta_de_pago": true,
+    "aviso_de_azar": true,
+    "ultimos_20": true
+  },
+  "competidores": [
+    {
+      "nombre": "Powerball.net",
+      "url": "https://www.powerball.net/statistics",
+      "estado": 200,
+      "funciones": {
+        "parejas": true,
+        "atrasados": true,
+        "calientes_frios": true,
+        "probabilidad_exacta": false,
+        "preguntas_frecuentes": false,
+        "datos_google_faq": false,
+        "datos_google": false,
+        "version_espanol": true,
+        "oferta_de_pago": false,
+        "aviso_de_azar": true,
+        "ultimos_20": true
+      }
+    },
+    {
+      "nombre": "Lottery.co.uk (Powerball)",
+      "url": "https://www.lottery.co.uk/powerball/statistics",
+      "estado": 200,
+      "funciones": {
+        "parejas": true,
+        "atrasados": true,
+        "calientes_frios": false,
+        "probabilidad_exacta": false,
+        "preguntas_frecuentes": true,
+        "datos_google_faq": false,
+        "datos_google": false,
+        "version_espanol": false,
+        "oferta_de_pago": false,
+        "aviso_de_azar": true,
+        "ultimos_20": false
+      }
+    },
+    {
+      "nombre": "LotteryUSA",
+      "url": "https://www.lotteryusa.com/powerball/",
+      "estado": 200,
+      "funciones": {
+        "parejas": false,
+        "atrasados": false,
+        "calientes_frios": true,
+        "probabilidad_exacta": true,
+        "preguntas_frecuentes": true,
+        "datos_google_faq": false,
+        "datos_google": true,
+        "version_espanol": false,
+        "oferta_de_pago": false,
+        "aviso_de_azar": true,
+        "ultimos_20": false
+      }
+    }
+  ],
+  "huecos": [],
+  "ventajas_nuestras": [
+    "datos_google_faq",
+    "oferta_de_pago"
+  ],
+  "mejora_del_dia": null,
+  "nota": "Compara funciones medibles en el HTML publico; no copia textos ni disenos. Tarda en reflejarse lo que cambia en seo.py.",
+  "historial": [
+    {
+      "fecha": "2026-12-07",
+      "leidos": 3,
+      "huecos": []
+    }
+  ]
+}
