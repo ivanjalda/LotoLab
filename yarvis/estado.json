@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:13+00:00",
+ "actualizado": "2026-12-07T02:28:38+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -51,18 +51,23 @@
  "ejecuciones": {
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T17:59:22Z",
+   "fecha": "2026-12-07T00:22:50Z",
+   "fallos_recientes": 0
+  },
+  "loteria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T21:19:32Z",
+   "fallos_recientes": 1
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:19Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
    "fecha": "2026-12-06T15:56:58Z",
    "fallos_recientes": 0
-  },
-  "loteria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T08:54:14Z",
-   "fallos_recientes": 1
   }
  },
  "problemas": [],
