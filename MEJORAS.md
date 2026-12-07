@@ -19,6 +19,7 @@
 - [ ] (f) Combinaciones para las loterías de España en sugerencias.json
 - [x] (g) Enlaces a Hoy, Combinaciones, Aciertos y Premium en el menú de la portada (ES/EN) y en sitemap.xml — hecho 2026-12-05
 - [x] (h) Textos de venta: Suscripción de la portada y premium.html reescritas (3 $/mes, ventajas reales vs. «muy pronto», para quién es, preguntas frecuentes) — hecho 2026-12-06. Falta SEO fino en hoy/combinaciones/aciertos/cuenta — EN CURSO: premium.html hecho 2026-12-06; faltan hoy.html (generada por scripts/hoy.py), combinaciones.html, aciertos.html y cuenta.html (Open Graph, JSON-LD, descripción más vendedora)
+  - 2026-12-07 (turno de noche): (h) TERMINADO. hoy.html (scripts/hoy.py) con descripción que vende, Open Graph, datos para Google y caja «Crear cuenta gratis / Ver Premium» ES/EN; recuerda el idioma elegido (lp_lang). combinaciones, aciertos y cuenta con Open Graph, Twitter y JSON-LD; imagen para compartir img/og-lotopulse.png en todas (también en las 6 páginas de scripts/seo.py); cuenta.html en sitemap.xml.
 - [ ] (i) Alertas por Telegram personales para Premium (bot por crear con @BotFather; ver noche/autorizaciones.md en YARVIS)
 - [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
 

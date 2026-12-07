@@ -42,10 +42,33 @@ def pagina_hoy(res):
     sub = {"es": "Los más repetidos y mejor puntuados en nuestro análisis histórico",
            "en": "The most repeated and best-scored in our historical analysis"}
     ir = {"es": "Ver todas las estadísticas", "en": "See all statistics"}
-    desc = "%s - LotoPulse. %s." % (res["fecha_es"], sub["es"])
+    nombres = ", ".join(x["nombre"] for x in res["sorteos"]) or "Powerball, Mega Millions"
+    desc = ("Números de hoy (%s) para %s: los más repetidos y mejor puntuados en sorteos reales. "
+            "Gratis, sin tarjeta. Información estadística, +18." % (res["fecha_es"], nombres))
+    desc_en = ("Today's numbers (%s) for %s: the most repeated and best-scored in real past draws. "
+               "Free, no card. Statistical information, 18+." % (res["fecha_en"], nombres))
+    cta = {"es": ("¿Los quieres cada día sin entrar a buscarlos?", "Recibe gratis los números del día, sin tarjeta.",
+                  "Crear cuenta gratis", "Ver Premium: todas las combinaciones"),
+           "en": ("Want these every day without looking them up?", "Get the daily numbers free, no card needed.",
+                  "Create a free account", "See Premium: every combination")}
+
+    def caja(lang):
+        c = cta[lang]
+        return ('<div class="cta"><h2>%s</h2><p>%s</p><a class="btn" href="/cuenta.html">%s</a> '
+                '<a class="btn o" href="/premium.html">%s</a></div>' % c)
+    ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "%s %s" % (tit["en"], res["fecha_en"]),
+                     "url": SITE + "/hoy.html", "inLanguage": ["es", "en"], "description": desc_en,
+                     "isPartOf": {"@type": "WebSite", "name": "LotoPulse", "url": SITE + "/"},
+                     "publisher": {"@type": "Organization", "name": "LotoPulse", "url": SITE + "/", "logo": SITE + "/logo.svg"}},
+                    ensure_ascii=False).replace("%", "%%")
     return """<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(t_es)s %(f_es)s | LotoPulse</title><meta name="description" content="%(desc)s">
 <link rel="canonical" href="%(site)s/hoy.html"><link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LotoPulse"><meta property="og:url" content="%(site)s/hoy.html">
+<meta property="og:title" content="%(t_es)s %(f_es)s | LotoPulse"><meta property="og:description" content="%(desc)s">
+<meta property="og:locale" content="es_ES"><meta property="og:locale:alternate" content="en_US"><meta property="og:image" content="%(site)s/img/og-lotopulse.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="%(t_en)s | LotoPulse"><meta name="twitter:description" content="%(desc_en)s"><meta name="twitter:image" content="%(site)s/img/og-lotopulse.png">
+<script type="application/ld+json">%(ld)s</script>
 <style>*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f6f8f7;color:#1c2b24}
 header{background:#177a43;color:#fff;padding:18px 24px;display:flex;align-items:center;gap:12px;justify-content:space-between}
 header a{color:#fff;text-decoration:none;font-weight:bold;font-size:22px;display:flex;align-items:center;gap:10px}header img{width:36px;height:36px}
@@ -56,18 +79,19 @@ main{width:100%%;padding:28px 24px}h1{color:#177a43;margin:0 0 6px}.sub{margin:0
 .card h2{margin:0 0 12px;color:#177a43;font-size:20px}.n{margin:0 0 8px}
 .b{display:inline-block;width:42px;height:42px;line-height:42px;border-radius:21px;background:#177a43;color:#fff;font-weight:bold;text-align:center;margin:0 6px 6px 0}.b.g{background:#c99a1b}
 .s{margin:0;font-size:13px;color:#5a6b63}.btn{display:inline-block;margin-top:24px;background:#177a43;color:#fff;padding:14px 24px;border-radius:8px;text-decoration:none;font-weight:bold}
+.cta{margin-top:26px;background:#fff;border:2px solid #c99a1b;border-radius:10px;padding:20px 22px}.cta h2{margin:0 0 6px;color:#177a43;font-size:21px}.cta p{margin:0 0 4px;color:#44554d}.cta .btn{margin:12px 8px 0 0}.btn.o{background:#c99a1b}
 .av{margin-top:28px;font-size:13px;color:#5a6b63;border-top:1px solid #dde4e0;padding-top:14px}</style></head><body>
 <header><a href="/"><img src="/logo.svg" alt="LotoPulse">LotoPulse</a><div class="l"><button onclick="L('es')">ES</button><button onclick="L('en')">EN</button></div></header>
-<main><div lang="es" id="es"><h1>%(t_es)s</h1><p class="sub">%(f_es)s · %(s_es)s</p><div class="g2">%(c_es)s</div><a class="btn" href="/">%(i_es)s</a>
+<main><div lang="es" id="es"><h1>%(t_es)s</h1><p class="sub">%(f_es)s · %(s_es)s</p><div class="g2">%(c_es)s</div>%(cta_es)s<a class="btn" href="/">%(i_es)s</a>
 <p class="av">%(a_es)s</p></div>
-<div lang="en" id="en" style="display:none"><h1>%(t_en)s</h1><p class="sub">%(f_en)s · %(s_en)s</p><div class="g2">%(c_en)s</div><a class="btn" href="/">%(i_en)s</a>
+<div lang="en" id="en" style="display:none"><h1>%(t_en)s</h1><p class="sub">%(f_en)s · %(s_en)s</p><div class="g2">%(c_en)s</div>%(cta_en)s<a class="btn" href="/">%(i_en)s</a>
 <p class="av">%(a_en)s</p></div></main>
-<script>function L(l){document.getElementById('es').style.display=l=='es'?'':'none';document.getElementById('en').style.display=l=='en'?'':'none';document.documentElement.lang=l}
-if((navigator.language||'').slice(0,2)!='es'){L('en')}</script></body></html>""" % {
+<script>function L(l){document.getElementById('es').style.display=l=='es'?'':'none';document.getElementById('en').style.display=l=='en'?'':'none';document.documentElement.lang=l;try{localStorage.setItem('lp_lang',l)}catch(e){}}
+var _s=null;try{_s=localStorage.getItem('lp_lang')}catch(e){}if(_s=='en'||_s=='es'){L(_s)}else if((navigator.language||'').slice(0,2)!='es'){L('en')}</script></body></html>""" % {
         "t_es": tit["es"], "t_en": tit["en"], "f_es": res["fecha_es"], "f_en": res["fecha_en"],
         "s_es": sub["es"], "s_en": sub["en"], "c_es": tarjetas("es"), "c_en": tarjetas("en"),
         "i_es": ir["es"], "i_en": ir["en"], "a_es": AVISO["es"], "a_en": AVISO["en"],
-        "desc": desc, "site": SITE}
+        "desc": desc, "desc_en": desc_en, "site": SITE, "ld": ld, "cta_es": caja("es"), "cta_en": caja("en")}
 
 
 def escribir_hoy(res):

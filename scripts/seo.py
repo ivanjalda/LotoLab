@@ -162,7 +162,7 @@ def pagina(lot, d, botes, lang):
 <link rel="alternate" hreflang="en" href="%(site)s/%(pen)s"><link rel="alternate" hreflang="es" href="%(site)s/%(pes)s"><link rel="alternate" hreflang="x-default" href="%(site)s/%(pen)s">
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <meta property="og:type" content="article"><meta property="og:site_name" content="LotoPulse"><meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s"><meta property="og:url" content="%(url)s">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="%(site)s/img/og-lotopulse.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(site)s/img/og-lotopulse.png">
 <script type="application/ld+json">%(ld)s</script>
 <style>:root{--green:#177a43;--gold:#c99a1b;--bg:#f5f7f6;--ink:#17231c;--mut:#5c6b62}*{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
