@@ -45,6 +45,11 @@ th{background:#177a43;color:#fff}
 .ball.b{background:#c99a1b}
 .note{background:#fff8e6;border:1px solid #c99a1b;border-radius:8px;padding:12px 14px;margin:20px 0;font-size:14px}
 .cta{display:inline-block;background:#177a43;color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;margin-right:8px}
+main .box{background:#fff;border:2px solid #c99a1b;border-radius:10px;padding:20px 22px;margin:0 0 22px}
+main .box h2{margin:0 0 6px;color:#177a43;font-size:21px}
+main .box p{margin:0 0 4px;color:#44554d}
+main .box .cta{margin-top:12px}
+main .cta.o{background:#c99a1b}
 footer{padding:16px 24px;font-size:12px;color:#51605a;border-top:1px solid #dfe5df}
 </style>
 </head>
@@ -57,6 +62,7 @@ footer{padding:16px 24px;font-size:12px;color:#51605a;border-top:1px solid #dfe5
 <h1 id="t1"></h1>
 <p class="sub" id="t2"></p>
 <div class="grid" id="cards"></div>
+<div class="box"><h2 id="b1"></h2><p id="b2"></p><a class="cta" href="/cuenta.html" id="b3"></a><a class="cta o" href="/premium.html" id="b4"></a></div>
 <h3 id="t3"></h3>
 <div class="tw"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
 <div class="note" id="note"></div>
@@ -74,6 +80,7 @@ t3:"Últimos sorteos resueltos",
 th:["Sorteo","Lotería","Resultado","Nuestras: premios / aciertos","Al azar: premios / aciertos"],
 note:"Cómo leerlo: cada sorteo generamos 5 combinaciones del análisis y 5 al azar. Las diferencias son pequeñas y pueden deberse al azar: ninguna combinación aumenta la probabilidad de ganar. Es información estadística, no una predicción.",
 c1:"Ver estadísticas",c2:"Números de hoy",
+b1:"¿Quieres seguir estas cifras sin entrar a buscarlas?",b2:"Crea tu cuenta gratis, sin tarjeta: recibe los números del día. Con Premium ves las 25 combinaciones de cada sorteo y las descargas en CSV.",b3:"Crear cuenta gratis",b4:"Ver Premium",
 foot:"Información estadística; no es una predicción. Ninguna combinación aumenta la probabilidad de ganar. +18. Juega con responsabilidad."},
 en:{
 t1:"Track record of our analysis",
@@ -85,14 +92,16 @@ t3:"Latest resolved draws",
 th:["Draw","Lottery","Result","Ours: prizes / matches","Random: prizes / matches"],
 note:"How to read it: for each draw we generate 5 combinations from the analysis and 5 random ones. Differences are small and may be pure chance: no combination increases the probability of winning. This is statistical information, not a prediction.",
 c1:"See statistics",c2:"Today's numbers",
+b1:"Want to follow these numbers without looking them up?",b2:"Create your free account, no card needed: get the daily numbers. With Premium you see all 25 combinations for every draw and download them as CSV.",b3:"Create a free account",b4:"See Premium",
 foot:"Statistical information, not a prediction. No combination increases the probability of winning. 18+. Play responsibly."}};
 var L="es";
-try{var s=localStorage.getItem("lp_lang");if(s)L=s;else if((navigator.language||"").slice(0,2)==="en")L="en"}catch(e){if((navigator.language||"").slice(0,2)==="en")L="en"}
+var _nl=(navigator.language||"").slice(0,2)!=="es";
+try{var s=localStorage.getItem("lp_lang");if(s==="es"||s==="en")L=s;else if(_nl)L="en"}catch(e){if(_nl)L="en"}
 var D=null;
 function balls(m,b){var h="";for(var i=0;i<m.length;i++)h+='<span class="ball">'+m[i]+"</span>";if(b!==null&&b!==undefined)h+='<span class="ball b">'+b+"</span>";return h}
 function render(){
 var t=T[L];document.documentElement.lang=L;
-["t1","t2","t3","note","c1","c2","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
+["t1","t2","t3","note","c1","c2","b1","b2","b3","b4","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
 document.getElementById("thead").innerHTML="<tr><th>"+t.th.join("</th><th>")+"</th></tr>";
 if(!D){return}
 var c="",k;
@@ -116,5 +125,6 @@ document.getElementById("ben").onclick=function(){L="en";try{localStorage.setIte
 render();
 fetch("data/historial.json?v="+Date.now()).then(function(r){return r.json()}).then(function(j){D=j;render()}).catch(function(){});
 </script>
+<script src="/chat.js" defer></script>
 </body>
 </html>
