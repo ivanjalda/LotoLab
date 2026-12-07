@@ -43,6 +43,7 @@ TX = {
         "h_hot": "Most frequent main numbers", "h_over": "Most overdue main numbers", "h_bonus": "Most frequent %(bn)s numbers",
         "th_n": "Number", "th_c": "Times drawn", "th_p": "% of draws", "th_e": "Expected %", "th_d": "Draws since last seen", "th_m": "Longest gap",
         "h_last": "Latest results", "h_pat": "Patterns in past draws",
+        "h_pairs": "Most common pairs of main numbers", "th_pair": "Pair", "th_times": "Times together", "h_recent": "Last 20 draws: hot and cold numbers", "recent_hot": "Appeared most", "recent_cold": "Did not appear in the last 20 draws",
         "pat1": "Most common odd/even split of the main numbers: %(oe)s odd (%(oep)s%% of draws).",
         "pat2": "Most common low/high split: %(lh)s low (%(lhp)s%% of draws).",
         "pat3": "The sum of the main numbers fell between %(p10)s and %(p90)s in 80%% of draws (average %(mean)s).",
@@ -68,6 +69,7 @@ TX = {
         "h_hot": "Números principales más repetidos", "h_over": "Números principales más atrasados", "h_bonus": "Números de %(bn)s más repetidos",
         "th_n": "Número", "th_c": "Veces", "th_p": "% de sorteos", "th_e": "% esperado", "th_d": "Sorteos sin salir", "th_m": "Mayor racha sin salir",
         "h_last": "Últimos resultados", "h_pat": "Patrones en los sorteos pasados",
+        "h_pairs": "Parejas de números principales más repetidas", "th_pair": "Pareja", "th_times": "Veces juntos", "h_recent": "Últimos 20 sorteos: números calientes y fríos", "recent_hot": "Los que más salieron", "recent_cold": "No salieron en los últimos 20 sorteos",
         "pat1": "Reparto par/impar más habitual de los números principales: %(oe)s impares (%(oep)s %% de los sorteos).",
         "pat2": "Reparto bajos/altos más habitual: %(lh)s bajos (%(lhp)s %% de los sorteos).",
         "pat3": "La suma de los números principales estuvo entre %(p10)s y %(p90)s en el 80 %% de los sorteos (media %(mean)s).",
@@ -137,6 +139,24 @@ def pagina(lot, d, botes, lang):
                           (t["th_m"], lambda x: str(x["max_delay"]))])
     t_bonus = tabla(bhot, [(t["th_n"], lambda x: bola(x["n"], True)), (t["th_c"], lambda x: str(x["count"])),
                            (t["th_p"], lambda x: "%s %%" % x["pct_draws"])])
+    desde = r.get("main_from") or "0000-00-00"
+    usados = [x for x in d.get("draws", []) if x[0] >= desde]
+    pares = {}
+    for _f, main, _b in usados:
+        m = sorted(main)
+        for i in range(len(m)):
+            for j in range(i + 1, len(m)):
+                pares[(m[i], m[j])] = pares.get((m[i], m[j]), 0) + 1
+    top_pares = sorted(pares.items(), key=lambda kv: (-kv[1], kv[0]))[:10]
+    rec = {}
+    for _f, main, _b in usados[-20:]:
+        for n in main:
+            rec[n] = rec.get(n, 0) + 1
+    rec_hot = sorted(rec.items(), key=lambda kv: (-kv[1], kv[0]))[:10]
+    rec_cold = [n for n in range(1, mm + 1) if n not in rec]
+    t_pairs = tabla(top_pares, [(t["th_pair"], lambda x: bola(x[0][0]) + bola(x[0][1])), (t["th_times"], lambda x: str(x[1]))])
+    t_recent = tabla(rec_hot, [(t["th_n"], lambda x: bola(x[0])), (t["th_c"], lambda x: str(x[1]))])
+    cold_html = "".join(bola(n) for n in rec_cold) or "—"
     ult = d["last_draws"][:10]
     t_last = tabla(ult, [("Date" if lang == "en" else "Fecha", lambda x: x["date"]),
                          ("Numbers" if lang == "en" else "Números", lambda x: "".join(bola(n) for n in x["main"]) + bola(x["bonus"], True))])
@@ -187,6 +207,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
 <div class="cards"><div class="card"><small>%(c1)s</small><b>%(k)s</b></div><div class="card"><small>%(c2)s</small><b>1 / %(o)s</b></div><div class="card"><small>%(c3)s</small><b>%(lastd)s</b> %(lastn)s</div><div class="card"><small>%(c4)s</small><b>%(jack)s</b></div></div>
 <div class="cols"><section><h2>%(h_hot)s</h2>%(t_hot)s</section><section><h2>%(h_over)s</h2>%(t_over)s</section></div>
 <div class="cols"><section><h2>%(h_bonus)s</h2>%(t_bonus)s</section><section><h2>%(h_last)s</h2>%(t_last)s</section></div>
+<div class="cols"><section><h2>%(h_pairs)s</h2>%(t_pairs)s</section><section><h2>%(h_recent)s</h2><p><b>%(recent_hot)s</b></p>%(t_recent)s<p><b>%(recent_cold)s</b></p><p>%(cold_html)s</p></section></div>
 <h2>%(h_pat)s</h2><ul class="p"><li>%(pat1)s</li><li>%(pat2)s</li><li>%(pat3)s</li></ul>
 <h2>%(h_odds)s</h2><p>%(odds_p)s</p>
 <h2>%(h_faq)s</h2>%(faq)s
@@ -203,7 +224,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
         "h1": escape(tt("h1")), "lead": escape(tt("lead")), "c1": t["c1"], "c2": t["c2"], "c3": t["c3"], "c4": t["c4"],
         "k": fmt(k), "o": fmt(odds), "lastd": ult0["date"], "lastn": "".join(bola(n) for n in ult0["main"]) + bola(ult0["bonus"], True),
         "jack": jack, "h_hot": tt("h_hot"), "h_over": tt("h_over"), "h_bonus": tt("h_bonus"), "h_last": t["h_last"],
-        "t_hot": t_hot, "t_over": t_over, "t_bonus": t_bonus, "t_last": t_last, "h_pat": t["h_pat"],
+        "t_pairs": t_pairs, "t_recent": t_recent, "cold_html": cold_html, "h_pairs": t["h_pairs"], "h_recent": t["h_recent"], "recent_hot": t["recent_hot"], "recent_cold": t["recent_cold"], "t_hot": t_hot, "t_over": t_over, "t_bonus": t_bonus, "t_last": t_last, "h_pat": t["h_pat"],
         "pat1": tt("pat1"), "pat2": tt("pat2"), "pat3": tt("pat3"), "h_odds": tt("h_odds"), "odds_p": tt("odds_p"),
         "h_faq": t["h_faq"], "faq": "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in faq),
         "cta_t": t["cta_t"], "cta_p": t["cta_p"], "cta1": t["cta1"], "cta2": t["cta2"], "other": t["other"],

@@ -9,8 +9,20 @@
       ph: "Escribe tu pregunta…", send: "Enviar", open: "Ayuda", close: "Cerrar",
       none: "No tengo esa respuesta con seguridad. Escríbenos a " + MAIL + " y te contestamos.",
       disc: "La lotería es azar: ninguna combinación aumenta la probabilidad de ganar. Solo +18.",
-      chips: ["¿Qué incluye Premium?", "¿Cuánto cuesta?", "¿Cómo cancelo?", "¿Sube mis probabilidades?"],
+      chips: ["Ayúdame a elegir plan", "¿Qué incluye Premium?", "¿Cómo empiezo?", "¿Sube mis probabilidades?"],
+      choose: "Ayúdame a elegir plan", start: "¿Cómo empiezo?",
+      q: "¿Cuántas veces a la semana juegas?", opts: ["Alguna vez", "1 a 3 veces", "Casi todos los días"],
+      rec: ["Con el plan GRATIS tienes lo esencial: estadísticas, números del día y comprobador. Empieza por ahí.", "El plan gratis te sirve, y Premium (3 $/mes, lista de espera) te da hasta 25 combinaciones por sorteo y favoritos si quieres comparar más opciones.", "Premium te encaja: hasta 25 combinaciones por sorteo, favoritos y CSV, y pronto Telegram personal. Apúntate a la lista de espera en Premium."],
+      startA: "1) Mira las estadísticas de tu lotería (Powerball, Mega Millions…). 2) Crea tu cuenta gratis en «Mi cuenta» para el correo diario. 3) Si juegas a menudo, apúntate a la lista de espera de Premium. Recuerda: es azar, +18.",
+      human: "Hablar con una persona", mailSub: "Consulta desde LotoPulse",
       faq: [
+        { k: ["comprobar", "boleto", "mi billete", "ticket", "he ganado", "check"], a: "En la portada tienes el comprobador: eliges la lotería, pones tus números y ves al instante cuántos aciertos tendrías en el último sorteo. Es gratis." },
+        { k: ["bote", "jackpot", "premio mayor", "cuanto hay"], a: "Los botes estimados se ven en la portada, en la sección de botes de cada lotería, con la fuente oficial. Se actualizan varias veces al día." },
+        { k: ["fuente", "oficial", "de donde", "de dónde", "real", "fiable", "confianza"], a: "Los resultados vienen de fuentes oficiales y abiertas (por ejemplo datos públicos de loterías estatales) y cada página indica su fuente. No inventamos números ni opiniones de clientes." },
+        { k: ["actualiza", "cada dia", "cada día", "frecuencia"], a: "Las estadísticas y los números del día se recalculan cada día de forma automática, y los resultados nuevos entran después de cada sorteo." },
+        { k: ["caliente", "frio", "frío", "atrasad", "pareja"], a: "Caliente = salió mucho en los últimos 20 sorteos; frío = no salió; atrasado = lleva muchos sorteos sin salir. Son datos del pasado: no cambian la probabilidad del próximo sorteo. Los tienes en las páginas «Estadísticas de Powerball» y de las otras loterías." },
+        { k: ["contraseña", "password", "no puedo entrar", "acceder", "login", "cuenta"], a: "Entra en «Mi cuenta» y usa «Ya tengo cuenta: entrar». Si olvidaste la contraseña, escríbenos a " + MAIL + " desde el correo de tu cuenta." },
+        { k: ["borrar", "eliminar", "mis datos", "darme de baja de la cuenta"], a: "Puedes pedir que borremos tu cuenta y tus datos escribiendo a " + MAIL + " desde el correo de tu cuenta." },
         { k: ["premium", "incluye", "ventaja", "diferencia", "gratis"], a: "Gratis: estadísticas de España y EE. UU., números del día (una combinación por sorteo), comprobador, botes y correo diario. Premium (3 $ al mes): hasta 25 combinaciones por sorteo, favoritos en tu perfil y descarga en CSV. Muy pronto: Telegram personal y nuevas loterías como México." },
         { k: ["precio", "cuesta", "cuanto", "cuánto", "coste", "3 $", "dolar", "dólar"], a: "El precio previsto de Premium es 3 $ al mes. Ahora la lista de espera está abierta y no se cobra nada: te avisamos antes de abrir el pago." },
         { k: ["cancel", "baja", "darme de baja", "permanencia"], a: "Cancelas cuando quieras y no hay permanencia. El correo gratis también tiene enlace de baja en cada mensaje." },
@@ -30,8 +42,20 @@
       ph: "Type your question…", send: "Send", open: "Help", close: "Close",
       none: "I am not sure about that one. Email us at " + MAIL + " and we will reply.",
       disc: "Lottery is chance: no combination increases the probability of winning. 18+ only.",
-      chips: ["What does Premium include?", "How much is it?", "How do I cancel?", "Does it raise my odds?"],
+      chips: ["Help me choose a plan", "What does Premium include?", "How do I start?", "Does it raise my odds?"],
+      choose: "Help me choose a plan", start: "How do I start?",
+      q: "How many times a week do you play?", opts: ["Once in a while", "1 to 3 times", "Almost every day"],
+      rec: ["The FREE plan covers the essentials: statistics, numbers of the day and the checker. Start there.", "The free plan works for you, and Premium ($3/month, waitlist) adds up to 25 combinations per draw and favorites if you want to compare more options.", "Premium fits you: up to 25 combinations per draw, favorites and CSV, and personal Telegram soon. Join the Premium waitlist."],
+      startA: "1) Check the statistics for your lottery (Powerball, Mega Millions…). 2) Create your free account in “My account” for the daily email. 3) If you play often, join the Premium waitlist. Remember: it is chance, 18+.",
+      human: "Talk to a person", mailSub: "Question from LotoPulse",
       faq: [
+        { k: ["check", "ticket", "did i win", "my numbers"], a: "On the home page you will find the checker: pick the lottery, enter your numbers and see instantly how many matches you would have had in the latest draw. It is free." },
+        { k: ["jackpot", "how much", "prize pool"], a: "Estimated jackpots are on the home page, in each lottery's jackpot section, with the official source. They are refreshed several times a day." },
+        { k: ["source", "official", "where", "real", "trust", "reliable"], a: "Results come from official and open sources (for example public state lottery data) and each page names its source. We never invent numbers or customer reviews." },
+        { k: ["update", "daily", "often", "refresh"], a: "Statistics and the numbers of the day are recalculated automatically every day, and new results arrive after each draw." },
+        { k: ["hot", "cold", "overdue", "pair"], a: "Hot = drawn often in the last 20 draws; cold = not drawn; overdue = many draws without appearing. They describe the past: they do not change the probability of the next draw. See the “Powerball statistics” page and the other lotteries’ pages." },
+        { k: ["password", "login", "log in", "sign in", "account"], a: "Go to “My account” and use “I already have an account: sign in”. If you forgot your password, email " + MAIL + " from your account email." },
+        { k: ["delete", "remove my", "my data"], a: "You can ask us to delete your account and data by emailing " + MAIL + " from your account email." },
         { k: ["premium", "include", "benefit", "difference", "free"], a: "Free: Spain and US statistics, numbers of the day (one combination per draw), checker, jackpots and a daily email. Premium ($3 a month): up to 25 combinations per draw, favorites in your profile and CSV download. Coming soon: personal Telegram and new lotteries such as Mexico." },
         { k: ["price", "cost", "much", "$3", "dollar", "pricing"], a: "The planned price of Premium is $3 a month. The waitlist is open and nothing is charged now: we will tell you before payments open." },
         { k: ["cancel", "unsubscribe", "lock"], a: "You can cancel any time with no lock-in. The free email also has an unsubscribe link in every message." },
@@ -62,7 +86,18 @@
     return best ? best.a : L.none;
   }
   function add(cls, txt) { var m = document.getElementById("lpc-m"), d = document.createElement("div"); d.className = cls; d.textContent = txt; m.appendChild(d); m.scrollTop = m.scrollHeight; }
-  function ask(q) { if (!q.trim()) return; add("lpc-u", q); add("lpc-a", answer(q)); }
+  function buttons(opts, fn) {
+    var m = document.getElementById("lpc-m"), w = document.createElement("div"); w.style.cssText = "display:flex;flex-wrap:wrap;gap:6px";
+    opts.forEach(function (t, i) { var x = document.createElement("button"); x.type = "button"; x.textContent = t; x.style.cssText = "border:1px solid #c99a1b;color:#8a6a0f;background:#fff;border-radius:16px;padding:5px 10px;font-size:13px;cursor:pointer"; x.onclick = function () { w.remove(); add("lpc-u", t); fn(i); }; w.appendChild(x); });
+    m.appendChild(w); m.scrollTop = m.scrollHeight;
+  }
+  function human() { var L = D[lang()], m = document.getElementById("lpc-m"), a = document.createElement("a"); a.className = "lpc-a"; a.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(L.mailSub); a.textContent = "✉ " + L.human + ": " + MAIL; a.style.cssText = "align-self:flex-start;color:#177a43;font-weight:700"; m.appendChild(a); m.scrollTop = m.scrollHeight; }
+  function ask(q) {
+    if (!q.trim()) return; var L = D[lang()]; add("lpc-u", q);
+    if (q === L.choose) { add("lpc-a", L.q); buttons(L.opts, function (i) { add("lpc-a", L.rec[i]); }); return; }
+    if (q === L.start) { add("lpc-a", L.startA); return; }
+    var r = answer(q); add("lpc-a", r); if (r === L.none) human();
+  }
   function render() {
     var L = D[lang()];
     b.innerHTML = '<img src="/logo.svg" alt="LotoPulse"><span>' + L.open + "</span>";

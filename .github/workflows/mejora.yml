@@ -32,6 +32,9 @@ jobs:
       - name: Paginas de busqueda EE. UU. (ingles y espanol)
         run: python scripts/seo.py
 
+      - name: Estudio de la competencia (3 paginas reales)
+        run: python scripts/competencia.py
+
       - name: Guardar cambios
         run: |
           git config user.name "lotolab-bot"
