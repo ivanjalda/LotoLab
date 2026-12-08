@@ -177,7 +177,7 @@ if(!j){document.getElementById("lb").innerHTML="";document.getElementById("pb").
 var ds=current(j).slice(-10).reverse(),h="";ds.forEach(function(d){h+="<tr><td>"+fdate(d[0])+"</td><td>"+balls(d,[],false)+"</td></tr>"});document.getElementById("lb").innerHTML=h;
 var r=j.rules,p="",k=r.main_count;p+="<tr><td>"+k+" + "+esc(r.bonus_name)+"</td><td>"+(r.prizes[k+"-1"]?money(r.prizes[k+"-1"]):t.jackRow)+"</td></tr>";
 Object.keys(r.prizes).filter(function(x){return x!==k+"-1"}).sort(function(a,b){var A=a.split("-"),B=b.split("-");return (B[0]-A[0])||(B[1]-A[1])}).forEach(function(x){var q=x.split("-");p+="<tr><td>"+q[0]+(q[1]==="1"?" + "+esc(r.bonus_name):"")+"</td><td>"+money(r.prizes[x])+"</td></tr>"});
-document.getElementById("pb").innerHTML=p;var extra=CUR==="us_megamillions"?t.mm+" ":CUR==="us_millionaire"?t.mfl+" ":"";document.getElementById("pnote").textContent=extra+f(t.psrc,{s:r.prize_source||""})}
+document.getElementById("pb").innerHTML=p;var extra=CUR==="us_megamillions"?t.mm+" ":CUR==="us_millionaire"?t.mfl+" ":"";document.getElementById("pnote").textContent=extra+f(t.psrc,{s:L==="en"?(r.prize_source||"").replace("tabla de premios","prize table"):(r.prize_source||"").replace(" and "," y ")})}
 function check(){var t=T[L],j=DATA[CUR],er=document.getElementById("err");er.textContent="";if(!j)return;var r=j.rules,v=[],seen={},i;
 var ins=document.querySelectorAll("#nums .n");for(i=0;i<ins.length;i++){var x=ins[i].value.trim();if(x===""){er.textContent=t.eEmpty;return}v.push(Number(x))}
 var bx=document.getElementById("bn").value.trim();if(bx===""){er.textContent=t.eEmpty;return}var b=Number(bx);
