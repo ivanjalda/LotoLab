@@ -1,0 +1,9 @@
+{
+ "actualizado": "2026-12-08T16:55:02Z",
+ "modo": "seco",
+ "motivo": "Falta META_TOKEN o IG_USER_ID en los secretos del repo: en seco, sin datos.",
+ "publicaciones_medidas": 0,
+ "clics": null,
+ "nota_clics": "Los clics se medirán con la analítica propia con consentimiento cuando esté activa.",
+ "recomendacion": null
+}
