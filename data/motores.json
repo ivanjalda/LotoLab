@@ -1,0 +1,23 @@
+{
+ "fecha": "2026-12-08",
+ "total": 1,
+ "ok": 1,
+ "areas": {
+  "investigacion": {
+   "motores": 1,
+   "ok": 1
+  }
+ },
+ "motores": [
+  {
+   "id": "base_loterias",
+   "area": "investigacion",
+   "nombre": "Loterias con datos cargados",
+   "ok": true,
+   "valor": 9,
+   "unidad": "loterias con datos",
+   "detalle": "es_bonoloto, es_elgordo, es_eurodreams, es_euromillones, es_lototurf, es_primitiva, us_megamillions, us_millionaire, us_powerball",
+   "ms": 0
+  }
+ ]
+}
