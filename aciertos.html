@@ -66,7 +66,7 @@ footer{padding:16px 24px;font-size:12px;color:#51605a;border-top:1px solid #dfe5
 <h3 id="t3"></h3>
 <div class="tw"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
 <div class="note" id="note"></div>
-<a class="cta" href="/" id="c1"></a><a class="cta" href="/hoy.html" id="c2"></a>
+<a class="cta" href="/" id="c1"></a><a class="cta" href="/hoy.html" id="c2"></a><a class="cta" href="/lottery-number-checker.html" id="c3"></a>
 </main>
 <footer id="foot"></footer>
 <script>
@@ -79,7 +79,7 @@ none:"Todavía no hay sorteos resueltos en vivo.",
 t3:"Últimos sorteos resueltos",
 th:["Sorteo","Lotería","Resultado","Nuestras: premios / aciertos","Al azar: premios / aciertos"],
 note:"Cómo leerlo: cada sorteo generamos 5 combinaciones del análisis y 5 al azar. Las diferencias son pequeñas y pueden deberse al azar: ninguna combinación aumenta la probabilidad de ganar. Es información estadística, no una predicción.",
-c1:"Ver estadísticas",c2:"Números de hoy",
+c1:"Ver estadísticas",c2:"Números de hoy",c3:"¿He ganado? Comprobar boleto",
 b1:"¿Quieres seguir estas cifras sin entrar a buscarlas?",b2:"Crea tu cuenta gratis, sin tarjeta: recibe los números del día. Con Premium ves las 25 combinaciones de cada sorteo y las descargas en CSV.",b3:"Crear cuenta gratis",b4:"Ver Premium",
 foot:"Información estadística; no es una predicción. Ninguna combinación aumenta la probabilidad de ganar. +18. Juega con responsabilidad."},
 en:{
@@ -91,7 +91,7 @@ none:"No live draws resolved yet.",
 t3:"Latest resolved draws",
 th:["Draw","Lottery","Result","Ours: prizes / matches","Random: prizes / matches"],
 note:"How to read it: for each draw we generate 5 combinations from the analysis and 5 random ones. Differences are small and may be pure chance: no combination increases the probability of winning. This is statistical information, not a prediction.",
-c1:"See statistics",c2:"Today's numbers",
+c1:"See statistics",c2:"Today's numbers",c3:"Did I win? Check your ticket",
 b1:"Want to follow these numbers without looking them up?",b2:"Create your free account, no card needed: get the daily numbers. With Premium you see all 25 combinations for every draw and download them as CSV.",b3:"Create a free account",b4:"See Premium",
 foot:"Statistical information, not a prediction. No combination increases the probability of winning. 18+. Play responsibly."}};
 var L="es";
@@ -101,7 +101,7 @@ var D=null;
 function balls(m,b){var h="";for(var i=0;i<m.length;i++)h+='<span class="ball">'+m[i]+"</span>";if(b!==null&&b!==undefined)h+='<span class="ball b">'+b+"</span>";return h}
 function render(){
 var t=T[L];document.documentElement.lang=L;
-["t1","t2","t3","note","c1","c2","b1","b2","b3","b4","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
+["t1","t2","t3","note","c1","c2","c3","b1","b2","b3","b4","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
 document.getElementById("thead").innerHTML="<tr><th>"+t.th.join("</th><th>")+"</th></tr>";
 if(!D){return}
 var c="",k;
