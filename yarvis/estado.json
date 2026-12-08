@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T13:06:57+00:00",
+ "actualizado": "2026-12-08T04:17:20+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -21,7 +21,7 @@
  },
  "canales": {
   "stripe": false,
-  "meta": false,
+  "meta": true,
   "threads": false,
   "tiktok": false,
   "youtube": false,
@@ -30,7 +30,7 @@
   "amazon": false,
   "google_merchant": false,
   "correo": false,
-  "telegram": false
+  "telegram": true
  },
  "automatizaciones": {
   "director-yarvis.yml": [
@@ -46,27 +46,39 @@
   "mejora.yml": [
    "40 6 * * *"
   ],
-  "probar_fuentes.yml": []
+  "prediccion-semanal.yml": [
+   "11 8 * * 1"
+  ],
+  "probar_fuentes.yml": [],
+  "publicar-redes.yml": [
+   "17 6-22 * * *"
+  ],
+  "suscriptores.yml": [
+   "41 7 * * *"
+  ],
+  "viralidad.yml": [
+   "23 5 * * *"
+  ]
  },
  "ejecuciones": {
   "loteria.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T09:53:40Z",
+   "fecha": "2026-12-08T03:01:22Z",
    "fallos_recientes": 1
   },
-  "director-yarvis.yml": {
+  "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T02:28:46Z",
+   "fecha": "2026-12-07T20:11:20Z",
    "fallos_recientes": 0
   },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-07T00:22:50Z",
+   "fecha": "2026-12-07T18:50:25Z",
    "fallos_recientes": 0
   },
-  "mejora.yml": {
+  "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T15:56:58Z",
+   "fecha": "2026-12-07T13:07:06Z",
    "fallos_recientes": 0
   }
  },
@@ -75,10 +87,6 @@
   {
    "codigo": "cobro",
    "texto": "Falta un sistema de cobro"
-  },
-  {
-   "codigo": "meta",
-   "texto": "Falta publicación automática en Instagram y Facebook"
   },
   {
    "codigo": "tiktok",
