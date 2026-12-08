@@ -112,11 +112,18 @@ def red_aviso18(ctx):
 
 
 def red_longitud(ctx):
-    textos = [p["texto"] for _, p in _todos_textos(ctx)]
+    pubs = [p for _, p in _todos_textos(ctx)]
+    textos = [p["texto"] for p in pubs]
     if not textos:
         return _res(False, 0, "caracteres max", "sin textos")
     mx = max(len(t) for t in textos)
-    exc = {r: sum(1 for t in textos if len(t) > lim) for r, lim in LIMITES.items()}
+    # para X se mide el texto corto propio (texto_x) si existe
+    exc = {}
+    for r, lim in LIMITES.items():
+        if r == "X":
+            exc[r] = sum(1 for p in pubs if len(p.get("texto_x") or p["texto"]) > lim)
+        else:
+            exc[r] = sum(1 for t in textos if len(t) > lim)
     fallan = {r: c for r, c in exc.items() if c}
     return _res(not fallan, mx, "caracteres max",
                 "%d textos; pasan del limite: %s" % (len(textos), fallan or "ninguno") + " (X 280, Threads 500)")

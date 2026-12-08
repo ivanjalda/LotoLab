@@ -92,7 +92,13 @@ def publicaciones(res):
                 texto = ("%s · %s\nMost repeated and best-scored numbers in our historical analysis "
                          "(%d draws): %s\n%s\nlotopulse.com #lottery #statistics") % (
                     s["nombre"], res["fecha_en"], s["basado_en"], nums, AVISO["en"])
-            pubs.append({"lang": lang, "loteria": s["id"], "texto": texto})
+            if lang == "es":
+                x = "%s · %s\nMás repetidos en %d sorteos: %s\nEstadística, no predicción. +18.\nlotopulse.com #lotería" % (
+                    s["nombre"], res["fecha_es"], s["basado_en"], nums)
+            else:
+                x = "%s · %s\nMost repeated over %d draws: %s\nStatistics, not a prediction. 18+.\nlotopulse.com #lottery" % (
+                    s["nombre"], res["fecha_en"], s["basado_en"], nums)
+            pubs.append({"lang": lang, "loteria": s["id"], "texto": texto, "texto_x": x[:280]})
     return pubs
 
 
