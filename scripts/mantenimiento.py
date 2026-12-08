@@ -548,7 +548,10 @@ def check_script(add):
     try:
         with open(os.path.join(BASE_DIR, "index.html"), "r", encoding="utf-8") as f:
             html = f.read()
-        js = html.split("<script>", 1)[1].rsplit("</script>", 1)[0]
+        import re
+        # solo los scripts en linea sin src ni tipo (ignora JSON-LD y <script src=...>)
+        bloques = re.findall(r"<script>(.*?)</script>", html, re.S)
+        js = max(bloques, key=len)
         with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as t:
             t.write(js)
         r = subprocess.run([node, "--check", t.name], capture_output=True, text=True)
