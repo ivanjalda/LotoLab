@@ -42,11 +42,11 @@ def pagina_hoy(res):
     sub = {"es": "Los más repetidos y mejor puntuados en nuestro análisis histórico",
            "en": "The most repeated and best-scored in our historical analysis"}
     ir = {"es": "Ver todas las estadísticas", "en": "See all statistics"}
-    nombres = ", ".join(x["nombre"] for x in res["sorteos"]) or "Powerball, Mega Millions"
+    nombres = ", ".join(x["nombre"] for x in res["sorteos"][:2]) or "Powerball, Mega Millions"
     desc = ("Números de hoy (%s) para %s: los más repetidos y mejor puntuados en sorteos reales. "
-            "Gratis, sin tarjeta. Información estadística, +18." % (res["fecha_es"], nombres))
+            "Gratis, sin tarjeta. +18." % (res["fecha_es"], nombres))
     desc_en = ("Today's numbers (%s) for %s: the most repeated and best-scored in real past draws. "
-               "Free, no card. Statistical information, 18+." % (res["fecha_en"], nombres))
+               "Free, no card. 18+." % (res["fecha_en"], nombres))
     cta = {"es": ("¿Los quieres cada día sin entrar a buscarlos?", "Recibe gratis los números del día, sin tarjeta.",
                   "Crear cuenta gratis", "Ver Premium: todas las combinaciones"),
            "en": ("Want these every day without looking them up?", "Get the daily numbers free, no card needed.",

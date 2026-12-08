@@ -35,8 +35,8 @@ LOT = [
 
 TX = {
     "en": {
-        "title": "%(n)s Statistics: Most Common & Overdue Numbers (%(d)s)",
-        "desc": "%(n)s statistics from %(k)s real draws: most frequent numbers, most overdue numbers, exact odds (1 in %(o)s) and the latest results. Updated %(d)s. Lottery is chance.",
+        "title": "%(n)s Statistics: Hot and Overdue Numbers",
+        "desc": "%(n)s statistics from %(k)s real draws: frequent and overdue numbers, exact odds (1 in %(o)s). Updated %(d)s.",
         "h1": "%(n)s statistics: most common and overdue numbers",
         "lead": "Real data from %(k)s official draws (%(a)s to %(b)s). Updated %(d)s. These numbers describe the past: every draw is independent.",
         "c1": "Draws analyzed", "c2": "Odds of the jackpot", "c3": "Last draw", "c4": "Next jackpot (estimate)",
@@ -61,8 +61,8 @@ TX = {
         "disc": "LotoPulse is statistical information, not a prediction. Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly. Source: %(src)s.",
     },
     "es": {
-        "title": "Estadísticas de %(n)s: números más repetidos y más atrasados (%(d)s)",
-        "desc": "Estadísticas de %(n)s con %(k)s sorteos reales: números más frecuentes, más atrasados, probabilidad exacta (1 entre %(o)s) y últimos resultados. Actualizado %(d)s. La lotería es azar.",
+        "title": "Estadísticas de %(n)s: atrasados",
+        "desc": "Estadísticas de %(n)s con %(k)s sorteos reales: números frecuentes y atrasados, probabilidad exacta (1 entre %(o)s). Actualizado %(d)s.",
         "h1": "Estadísticas de %(n)s: números más repetidos y más atrasados",
         "lead": "Datos reales de %(k)s sorteos oficiales (de %(a)s a %(b)s). Actualizado %(d)s. Estas cifras describen el pasado: cada sorteo es independiente.",
         "c1": "Sorteos analizados", "c2": "Probabilidad del bote", "c3": "Último sorteo", "c4": "Próximo bote (estimado)",

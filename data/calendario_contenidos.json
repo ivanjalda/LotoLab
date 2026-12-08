@@ -1,0 +1,113 @@
+{
+ "generado": "2026-12-08T15:56:49Z",
+ "dias": [
+  {
+   "fecha": "2026-12-08",
+   "dia_semana": "Tuesday",
+   "publicaciones": [
+    {
+     "loteria": "es_euromillones",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de Euromillones",
+     "ultimo_sorteo_conocido": "2026-12-04"
+    },
+    {
+     "loteria": "us_megamillions",
+     "tipo": "previa/bote",
+     "tema": "Bote Mega Millions: 781,000,000",
+     "ultimo_sorteo_conocido": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "dia_semana": "Wednesday",
+   "publicaciones": [
+    {
+     "loteria": null,
+     "tipo": "educativo",
+     "tema": "Estadistica explicada: frecuencia y azar (sin promesas)",
+     "ultimo_sorteo_conocido": null
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "dia_semana": "Thursday",
+   "publicaciones": [
+    {
+     "loteria": "es_eurodreams",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de EuroDreams",
+     "ultimo_sorteo_conocido": "2026-12-07"
+    },
+    {
+     "loteria": "es_primitiva",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de La Primitiva",
+     "ultimo_sorteo_conocido": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "dia_semana": "Friday",
+   "publicaciones": [
+    {
+     "loteria": "es_euromillones",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de Euromillones",
+     "ultimo_sorteo_conocido": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "dia_semana": "Saturday",
+   "publicaciones": [
+    {
+     "loteria": "es_primitiva",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de La Primitiva",
+     "ultimo_sorteo_conocido": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "dia_semana": "Sunday",
+   "publicaciones": [
+    {
+     "loteria": "es_elgordo",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de El Gordo de la Primitiva",
+     "ultimo_sorteo_conocido": "2026-12-06"
+    },
+    {
+     "loteria": "es_lototurf",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de Lototurf",
+     "ultimo_sorteo_conocido": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "dia_semana": "Monday",
+   "publicaciones": [
+    {
+     "loteria": "es_eurodreams",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de EuroDreams",
+     "ultimo_sorteo_conocido": "2026-12-07"
+    },
+    {
+     "loteria": "es_primitiva",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de La Primitiva",
+     "ultimo_sorteo_conocido": "2026-12-07"
+    }
+   ]
+  }
+ ]
+}
