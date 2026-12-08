@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "competidores_leidos": 3,
   "nuestro": {
     "parejas": true,
@@ -80,6 +80,11 @@
   "historial": [
     {
       "fecha": "2026-12-07",
+      "leidos": 3,
+      "huecos": []
+    },
+    {
+      "fecha": "2026-12-08",
       "leidos": 3,
       "huecos": []
     }
