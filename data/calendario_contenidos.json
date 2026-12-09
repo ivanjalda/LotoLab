@@ -1,24 +1,6 @@
 {
- "generado": "2026-12-08T20:49:33Z",
+ "generado": "2026-12-09T19:04:47Z",
  "dias": [
-  {
-   "fecha": "2026-12-08",
-   "dia_semana": "Tuesday",
-   "publicaciones": [
-    {
-     "loteria": "es_euromillones",
-     "tipo": "previa/bote",
-     "tema": "Previa del sorteo de Euromillones",
-     "ultimo_sorteo_conocido": "2026-12-04"
-    },
-    {
-     "loteria": "us_megamillions",
-     "tipo": "previa/bote",
-     "tema": "Bote Mega Millions: 781,000,000",
-     "ultimo_sorteo_conocido": "2026-12-04"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-09",
    "dia_semana": "Wednesday",
@@ -57,7 +39,13 @@
      "loteria": "es_euromillones",
      "tipo": "previa/bote",
      "tema": "Previa del sorteo de Euromillones",
-     "ultimo_sorteo_conocido": "2026-12-04"
+     "ultimo_sorteo_conocido": "2026-12-08"
+    },
+    {
+     "loteria": "us_megamillions",
+     "tipo": "previa/bote",
+     "tema": "Bote Mega Millions: 50,000,000",
+     "ultimo_sorteo_conocido": "2026-12-08"
     }
    ]
   },
@@ -87,7 +75,7 @@
      "loteria": "es_lototurf",
      "tipo": "previa/bote",
      "tema": "Previa del sorteo de Lototurf",
-     "ultimo_sorteo_conocido": "2026-12-06"
+     "ultimo_sorteo_conocido": "2026-12-08"
     }
    ]
   },
@@ -106,6 +94,18 @@
      "tipo": "previa/bote",
      "tema": "Previa del sorteo de La Primitiva",
      "ultimo_sorteo_conocido": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "dia_semana": "Tuesday",
+   "publicaciones": [
+    {
+     "loteria": "es_euromillones",
+     "tipo": "previa/bote",
+     "tema": "Previa del sorteo de Euromillones",
+     "ultimo_sorteo_conocido": "2026-12-08"
     }
    ]
   }
