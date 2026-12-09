@@ -210,24 +210,24 @@
   <div class="top">
     <a class="logo" href="#" onclick="show('home');return false;"><i><img src="/logo.svg" alt="" width="34" height="34" style="display:block;border-radius:9px"></i><div>Loto<span>Pulse</span></div></a>
     <div class="actions">
-      <a class="btn sm" id="tg-top" data-tg="auto"></a>
-      <button class="btn alt sm" data-view="subs" data-i18n="subs_btn"></button>
+      <a class="btn sm disabled" id="tg-top" data-tg="auto">✈ Telegram</a>
+      <button class="btn alt sm" data-view="subs" data-i18n="subs_btn">Suscripción</button>
       <button class="iconbtn" id="theme-btn" title="Modo día / noche" aria-label="Modo día / noche"></button>
       <div class="lang"><button id="btn-es" onclick="setLang('es')">ES</button><button id="btn-en" onclick="setLang('en')">EN</button></div>
     </div>
   </div>
   <nav class="menu">
-    <button data-view="home"    data-i18n="nav_home"></button>
-    <button data-view="es"      data-i18n="nav_es"></button>
-    <button data-view="us"      data-i18n="nav_us"></button>
-    <button data-view="calc"    data-i18n="nav_calc"></button>
-    <button data-view="check"   data-i18n="nav_check"></button>
-    <button data-view="winners" data-i18n="nav_winners"></button>
-    <button data-view="guide"   data-i18n="nav_guide"></button>
-    <a href="/hoy.html" data-i18n="nav_today"></a>
-    <a href="/combinaciones.html" data-i18n="nav_combos"></a>
-    <a href="/aciertos.html" data-i18n="nav_hits"></a>
-    <a href="/premium.html" class="prem" data-i18n="nav_prem"></a>
+    <button data-view="home"    data-i18n="nav_home">Inicio</button>
+    <button data-view="es"      data-i18n="nav_es">España</button>
+    <button data-view="us"      data-i18n="nav_us">EE. UU.</button>
+    <button data-view="calc"    data-i18n="nav_calc">¿Cuánto me llevo?</button>
+    <button data-view="check"   data-i18n="nav_check">Comprobar número</button>
+    <button data-view="winners" data-i18n="nav_winners">Premiados</button>
+    <button data-view="guide"   data-i18n="nav_guide">Guía</button>
+    <a href="/hoy.html" data-i18n="nav_today">Hoy</a>
+    <a href="/combinaciones.html" data-i18n="nav_combos">Combinaciones</a>
+    <a href="/aciertos.html" data-i18n="nav_hits">Aciertos</a>
+    <a href="/premium.html" class="prem" data-i18n="nav_prem">Premium</a>
   </nav>
 </header>
 
@@ -236,110 +236,111 @@
 
   <main>
     <section id="v-home" class="view">
-      <h1 data-i18n="home_title"></h1>
-      <p class="sub" data-i18n="home_sub"></p>
-      <p style="margin:4px 0 18px"><a class="btn" style="width:auto;font-size:1.05rem" href="/lottery-number-checker.html" data-i18n="home_check_cta"></a></p>
-      <h2 data-i18n="latest_title"></h2>
+      <h1 data-i18n="home_title">Estadística de loterías con <span class="hl">datos reales</span></h1>
+      <p class="sub" data-i18n="home_sub">Analizamos el histórico oficial de las loterías de España y EE. UU., publicamos los resultados con transparencia y no prometemos premios que nadie puede prometer.</p>
+      <p style="margin:4px 0 18px"><a class="btn" style="width:auto;font-size:1.05rem" href="/lottery-number-checker.html" data-i18n="home_check_cta">🎟️ ¿He ganado? Comprueba tu boleto</a> <a class="btn alt" style="width:auto;font-size:1.05rem;margin-top:6px" href="/cuenta.html" data-i18n="home_join_cta">Crear cuenta gratis</a></p>
+      <p class="note" style="margin:-8px 0 18px" data-i18n="home_join_note">Gratis y sin tarjeta: números del día en tu correo. <a href="/premium.html">Premium</a> opcional. Solo mayores de 18 años.</p>
+      <h2 data-i18n="latest_title">Últimos resultados</h2>
       <div id="home-latest" class="grid"></div>
-<h2 data-i18n="map_t"></h2>
+<h2 data-i18n="map_t">Qué hay en cada sección</h2>
       <div class="map3">
-        <button class="card" data-view="es" style="--ec:#d2382c;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">ES</span><h3 data-i18n="map_es_t"></h3><span class="when" data-i18n="map_es_tag"></span><p data-i18n="map_es_p"></p><p class="soon" data-i18n="map_go"></p></button>
-        <button class="card" data-view="us" style="--ec:#2458c9;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">US</span><h3 data-i18n="map_us_t"></h3><span class="when" data-i18n="map_us_tag"></span><p data-i18n="map_us_p"></p><p class="soon" data-i18n="map_go"></p></button>
-        <button class="card" data-view="winners" style="--ec:#177a43;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">★</span><h3 data-i18n="map_win_t"></h3><span class="when" data-i18n="map_win_tag"></span><p data-i18n="map_win_p"></p><p class="soon" data-i18n="map_go"></p></button>
+        <button class="card" data-view="es" style="--ec:#d2382c;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">ES</span><h3 data-i18n="map_es_t">España</h3><span class="when" data-i18n="map_es_tag">Sorteos ya celebrados</span><p data-i18n="map_es_p">Todo de cada lotería en un solo sitio: resultados, bote, premios, probabilidades, estadísticas y las combinaciones del motor. Incluye Navidad y El Niño.</p><p class="soon" data-i18n="map_go">Entrar →</p></button>
+        <button class="card" data-view="us" style="--ec:#2458c9;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">US</span><h3 data-i18n="map_us_t">EE. UU.</h3><span class="when" data-i18n="map_us_tag">Sorteos ya celebrados</span><p data-i18n="map_us_p">Todo de cada lotería en un solo sitio: resultados, bote, premios, estadísticas y las combinaciones del motor.</p><p class="soon" data-i18n="map_go">Entrar →</p></button>
+        <button class="card" data-view="winners" style="--ec:#177a43;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">★</span><h3 data-i18n="map_win_t">Premiados</h3><span class="when" data-i18n="map_win_tag">Noticias y ganadores</span><p data-i18n="map_win_p">Ganadores del último sorteo y noticias reales de premios de cada lotería.</p><p class="soon" data-i18n="map_go">Entrar →</p></button>
       </div>
-      <h2 data-i18n="clocks_title"></h2>
+      <h2 data-i18n="clocks_title">Hora actual en el mundo</h2>
       <div id="home-clocks" class="clocks"></div>
-      <h2 data-i18n="next_title"></h2>
+      <h2 data-i18n="next_title">Próximos sorteos (a tu hora)</h2>
       <div id="home-next" class="clocks"></div>
       <div id="home-stats" class="stats"></div>
-      <div id="home-news-wrap"><h2 data-i18n="news_latest"></h2>
+      <div id="home-news-wrap"><h2 data-i18n="news_latest">Últimas noticias</h2>
       <div id="home-news" class="mix feat"></div></div>
-      <h2 data-i18n="what_title"></h2>
+      <h2 data-i18n="what_title">Qué encontrarás en LotoPulse</h2>
       <div class="grid">
-        <div class="card"><h3 data-i18n="home_c1_t"></h3><p data-i18n="home_c1_p"></p></div>
-        <div class="card"><h3 data-i18n="home_c2_t"></h3><p data-i18n="home_c2_p"></p></div>
-        <div class="card"><h3 data-i18n="home_c3_t"></h3><p data-i18n="home_c3_p"></p></div>
-        <button class="card" data-view="check"><h3 data-i18n="home_c4_t"></h3><p data-i18n="home_c4_p"></p><p class="soon" data-i18n="home_c4_go"></p></button>
+        <div class="card"><h3 data-i18n="home_c1_t">Números más frecuentes</h3><p data-i18n="home_c1_p">Qué números han salido más veces en el histórico oficial de cada lotería.</p></div>
+        <div class="card"><h3 data-i18n="home_c2_t">Retrasos históricos</h3><p data-i18n="home_c2_p">Cuánto tiempo lleva cada número sin salir.</p></div>
+        <div class="card"><h3 data-i18n="home_c3_t">Combinaciones sugeridas</h3><p data-i18n="home_c3_p">Combinaciones equilibradas según criterios estadísticos. Son una ayuda, no una predicción.</p></div>
+        <button class="card" data-view="check"><h3 data-i18n="home_c4_t">Comprueba tu número</h3><p data-i18n="home_c4_p">Escribe tus números y te decimos si hay premio.</p><p class="soon" data-i18n="home_c4_go">Probar ahora →</p></button>
       </div>
-      <div class="notice" data-i18n="disclaimer"></div>
+      <div class="notice" data-i18n="disclaimer">Importante: cada sorteo es independiente y ningún método puede predecir el resultado. LotoPulse ofrece estadística informativa y no garantiza premios. Juega con responsabilidad y solo si eres mayor de edad.</div>
     </section>
 
     <section id="v-es" class="view">
-      <h1 data-i18n="es_title"></h1>
-      <p class="sub" data-i18n="es_sub"></p>
-      <h2 data-i18n="es_h_regular"></h2>
+      <h1 data-i18n="es_title">Loterías de España</h1>
+      <p class="sub" data-i18n="es_sub">Entra en cada lotería: resultados, bote, premios, probabilidades, estadísticas y las combinaciones que sugiere nuestro motor para el próximo sorteo.</p>
+      <h2 data-i18n="es_h_regular">Sorteos habituales</h2>
       <div id="list-es" class="grid"></div>
-      <h2 data-i18n="es_h_special"></h2>
+      <h2 data-i18n="es_h_special">Sorteos especiales: Navidad y El Niño</h2>
       <div id="special-es" class="grid"></div>
       <div id="special-cmp"></div>
-      <h2 data-i18n="qn_h"></h2>
+      <h2 data-i18n="qn_h">Apuestas de fútbol</h2>
       <div class="card">
         <div class="banner">⚽</div>
-        <h3 data-i18n="qn_title"></h3>
-        <p data-i18n="qn_text"></p>
-        <p><a class="btn sm" href="https://sportevlab.com/" target="_blank" rel="noopener" data-i18n="qn_btn"></a></p>
+        <h3 data-i18n="qn_title">Quiniela y Quinigol</h3>
+        <p data-i18n="qn_text">Para las apuestas de fútbol, visita nuestra web SportEVLab.</p>
+        <p><a class="btn sm" href="https://sportevlab.com/" target="_blank" rel="noopener" data-i18n="qn_btn">Ir a SportEVLab →</a></p>
       </div>
     </section>
 
     <section id="v-us" class="view">
-      <h1 data-i18n="us_title"></h1>
-      <p class="sub" data-i18n="us_sub"></p>
-      <h2 data-i18n="us_h_regular"></h2>
+      <h1 data-i18n="us_title">Loterías de EE. UU.</h1>
+      <p class="sub" data-i18n="us_sub">Entra en cada lotería: resultados, bote, premios, estadísticas y las combinaciones que sugiere nuestro motor para el próximo sorteo.</p>
+      <h2 data-i18n="us_h_regular">Sorteos y botes</h2>
       <div id="list-us" class="grid"></div>
-      <div class="notice" data-i18n="us_note"></div>
+      <div class="notice" data-i18n="us_note">Cash4Life se retiró en 2026 y lo sustituyó Millionaire for Life.</div>
     </section>
 
     <section id="v-lot" class="view">
-      <button class="back" id="lot-back" data-i18n="back"></button>
+      <button class="back" id="lot-back" data-i18n="back">← Volver</button>
       <div id="lot-body"></div>
     </section>
 
     <section id="v-check" class="view">
-      <h1 data-i18n="check_title"></h1>
-      <p class="sub" data-i18n="check_sub"></p>
+      <h1 data-i18n="check_title">Comprueba tu número</h1>
+      <p class="sub" data-i18n="check_sub">Elige la lotería y el sorteo, escribe tus números y te decimos si hay premio. Todo se calcula en tu navegador: no guardamos nada.</p>
       <div class="card form" id="ck-form"></div>
       <div id="ck-result"></div>
     </section>
 
     <section id="v-winners" class="view">
-      <h1 data-i18n="winners_title"></h1>
-      <p class="sub" data-i18n="winners_sub"></p>
+      <h1 data-i18n="winners_title">Premiados</h1>
+      <p class="sub" data-i18n="winners_sub">Qué ha pasado con los premios de cada lotería: ganadores del último sorteo (datos oficiales cuando la fuente los trae) y noticias reales de personas premiadas, con enlace a la noticia original.</p>
       <div id="winners-list"></div>
     </section>
 
     <section id="v-sug" class="view">
-      <h1 data-i18n="sug_title"></h1>
-      <p class="sub" data-i18n="sug_sub"></p>
-      <div class="warn" data-i18n="sug_honest"></div>
+      <h1 data-i18n="sug_title">Combinaciones sugeridas</h1>
+      <p class="sub" data-i18n="sug_sub">Para el próximo sorteo: 5 combinaciones por lotería. Cada una se guarda antes del sorteo y después se compara con el resultado real y con combinaciones hechas al azar. Los resultados de sorteos pasados están en España y EE. UU.</p>
+      <div class="warn" data-i18n="sug_honest">Aviso claro: ninguna combinación tiene más probabilidad de ganar que otra. Estas están equilibradas (mezcla de pares e impares, bajos y altos, suma habitual) y evitan lo que mucha gente juega (todo fechas, números seguidos), por si hay que compartir el premio. Los números se eligen al azar dentro de esos filtros.</div>
       <div id="sug-list" class="grid"></div>
-      <h2 data-i18n="hist_title"></h2>
+      <h2 data-i18n="hist_title">Historial de aciertos</h2>
       <div id="hist-body"></div>
     </section>
 
     <section id="v-calc" class="view">
-      <h1 data-i18n="tax_title"></h1>
-      <p class="sub" data-i18n="tax_sub"></p>
+      <h1 data-i18n="tax_title">¿Cuánto me llevo?</h1>
+      <p class="sub" data-i18n="tax_sub">Calcula cuánto dinero te queda después de la retención que aplica Hacienda al cobrar un premio. Los porcentajes son los publicados por las fuentes oficiales (en la Guía).</p>
       <div class="card form" id="tax-form"></div>
       <div id="tax-result"></div>
     </section>
 
     <section id="v-guide" class="view">
-      <h1 data-i18n="guide_title"></h1>
-      <p class="sub" data-i18n="guide_sub"></p>
+      <h1 data-i18n="guide_title">Guía de la lotería</h1>
+      <p class="sub" data-i18n="guide_sub">Historia, quién gestiona cada juego, qué hacer si te toca y cómo tributan los premios.</p>
       <div id="guide-body" class="grid"></div>
     </section>
 
     <section id="v-subs" class="view">
-      <h1 data-i18n="subs_title"></h1>
-      <p class="sub" data-i18n="subs_text"></p>
-      <div class="card"><h2 data-i18n="sb_free_t"></h2><p data-i18n="sb_free_p"></p><a class="btn sm" href="/cuenta.html" data-i18n="subs_go"></a></div>
-      <div class="card" style="border:2px solid #c99a1b"><h2 data-i18n="sb_pro_t"></h2><p data-i18n="sb_pro_p"></p><a class="btn sm" href="/premium.html" data-i18n="prem_go"></a><p class="sub" data-i18n="sb_pro_n"></p></div>
+      <h1 data-i18n="subs_title">Suscripción</h1>
+      <p class="sub" data-i18n="subs_text">Elige tu plan: gratis para empezar, o Premium por 3 $ al mes para ver todas las combinaciones, guardar favoritos y descargar en CSV. Solo información estadística: ninguna combinación aumenta la probabilidad de ganar.</p>
+      <div class="card"><h2 data-i18n="sb_free_t">Gratis · 0 $</h2><p data-i18n="sb_free_p">Estadísticas de España y EE. UU., números del día (una combinación por sorteo), comprobador, botes y correo diario. Sin tarjeta.</p><a class="btn sm" href="/cuenta.html" data-i18n="subs_go">Suscribirme gratis →</a></div>
+      <div class="card" style="border:2px solid #c99a1b"><h2 data-i18n="sb_pro_t">Premium · 3 $ al mes</h2><p data-i18n="sb_pro_p">Hasta 25 combinaciones por sorteo, favoritos guardados en tu perfil y descarga en CSV para Excel. Muy pronto: Telegram personal con avisos privados y nuevas loterías como México, sin coste extra. Cancelas cuando quieras.</p><a class="btn sm" href="/premium.html" data-i18n="prem_go">Ver Premium y apuntarme ★</a><p class="sub" data-i18n="sb_pro_n">Lista de espera abierta: ahora no se cobra nada. La lotería es azar: ninguna combinación aumenta la probabilidad de ganar. Solo +18.</p></div>
     </section>
 
     <section id="v-legal" class="view">
-      <h1 data-i18n="legal_title"></h1>
-      <p class="sub" data-i18n="legal_sub"></p>
-      <div class="card" id="legal-body" data-i18n="legal_body"></div>
+      <h1 data-i18n="legal_title">Aviso legal y políticas</h1>
+      <p class="sub" data-i18n="legal_sub">Privacidad, cookies y condiciones de uso.</p>
+      <div class="card" id="legal-body" data-i18n="legal_body"><h3>Aviso legal</h3><p><b>Titular:</b> Community16 LLC, sociedad de responsabilidad limitada de Nuevo México (EE. UU.).<br><b>Domicilio:</b> 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA.<br><b>Sitio web:</b> lotopulse.com<br><b>Correo electrónico:</b> <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a>.</p><h3>Qué es LotoPulse</h3><p>LotoPulse es una web informativa de estadística de loterías. No vende ni gestiona boletos, no es operador de ninguna lotería y no tiene relación con Loterías y Apuestas del Estado, Powerball, Mega Millions ni Millionaire for Life. Los resultados proceden de fuentes públicas y pueden tener errores o retrasos: comprueba siempre tu boleto en la fuente oficial.</p><h3>Sin garantía de premios</h3><p>Cada sorteo es independiente y ningún método, estadística o combinación puede predecir el resultado ni aumentar la probabilidad de ganar. Las combinaciones sugeridas son una ayuda informativa, no una promesa de premio.</p><h3>Juego responsable</h3><p>Juega solo si eres mayor de edad y con dinero que puedas permitirte perder. Si el juego deja de ser un entretenimiento, busca ayuda profesional.</p><h3>Privacidad</h3><p>Leer la web no requiere registro ni datos personales, y no usamos analítica ni publicidad de terceros. Si creas una cuenta gratis, guardamos tu correo, plan y preferencias (ver la <a href="/privacidad.html">política de privacidad</a>). La web se aloja en GitHub Pages, que puede registrar datos técnicos de la visita (por ejemplo, la dirección IP) según su propia política. Las imágenes y enlaces de las noticias se cargan desde los sitios de los medios, que también pueden recibir tu dirección IP. Los números que escribes en “Comprueba tu número” se procesan en tu navegador y no se envían a nadie. Para cualquier duda sobre tus datos, escribe a <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a> o a la dirección postal del titular.</p><h3>Cookies y almacenamiento</h3><p>No usamos cookies. Solo guardamos en tu navegador, en el almacenamiento local, tu idioma y tu tema claro u oscuro. No se envía a nadie y puedes borrarlo desde los ajustes de tu navegador.</p><h3>Condiciones de uso</h3><p>El contenido se ofrece “tal cual”, con fines informativos, y no es asesoramiento legal, fiscal ni financiero. No nos hacemos responsables de las decisiones que tomes con esta información. El diseño y los textos son de Community16 LLC; los resultados de los sorteos pertenecen a sus organizadores. Los enlaces a otras webs son responsabilidad de sus titulares.</p><h3>Publicidad</h3><p>Los bloques de publicidad promocionan otras webs y negocios del mismo titular y están marcados como “Publicidad”.</p><p class="note">Última actualización: 22 de noviembre de 2026.</p></div>
     </section>
   </main>
 
@@ -349,12 +350,12 @@
 <section class="tgband">
   <div class="tgbox">
     <div>
-      <h3 data-i18n="tg_title"></h3>
-      <p data-i18n="tg_text"></p>
+      <h3 data-i18n="tg_title">Combinaciones y resultados en tu móvil</h3>
+      <p data-i18n="tg_text">Canal de Telegram con las combinaciones sugeridas de la semana y los resultados de cada sorteo. Disponible en español y en inglés.</p>
     </div>
     <div class="btns">
-      <a class="btn sm" data-tg="es" id="tg-es"></a>
-      <a class="btn sm" data-tg="en" id="tg-en"></a>
+      <a class="btn sm disabled" data-tg="es" id="tg-es">✈ Telegram</a>
+      <a class="btn sm disabled" data-tg="en" id="tg-en">✈ Telegram</a>
     </div>
   </div>
 </section>
@@ -365,9 +366,9 @@
 
 <footer>
   <div>© <span id="year"></span> Community16 LLC · LotoPulse</div>
-  <div class="flinks"><a href="#" data-view="legal" data-i18n="foot_legal"></a></div>
+  <div class="flinks"><a href="#" data-view="legal" data-i18n="foot_legal">Aviso legal y políticas</a></div>
   <div class="flinks"><a href="/powerball-statistics.html">Powerball statistics</a> · <a href="/mega-millions-statistics.html">Mega Millions statistics</a> · <a href="/millionaire-for-life-statistics.html">Millionaire for Life statistics</a> · <a href="/estadisticas-powerball.html">Estadísticas Powerball</a> · <a href="/estadisticas-mega-millions.html">Estadísticas Mega Millions</a> · <a href="/estadisticas-millionaire-for-life.html">Estadísticas Millionaire for Life</a> · <a href="/lottery-number-checker.html">Lottery number checker</a> · <a href="/premium.html">Premium</a></div>
-  <div data-i18n="foot_play"></div>
+  <div data-i18n="foot_play">Juega con responsabilidad. Solo mayores de edad.</div>
   <div id="rev"></div>
 </footer>
 
@@ -398,6 +399,8 @@ var T = {
     tg_join:"Telegram", tg_soon:"Telegram · muy pronto", tg_es:"Canal en español", tg_en:"English channel", tg_es_soon:"Canal en español · muy pronto", tg_en_soon:"English channel · muy pronto",
     home_title:'Estadística de loterías con <span class="hl">datos reales</span>',
     home_check_cta:"🎟️ ¿He ganado? Comprueba tu boleto",
+    home_join_cta:"Crear cuenta gratis",
+    home_join_note:"Gratis y sin tarjeta: números del día en tu correo. <a href=\"/premium.html\">Premium</a> opcional. Solo mayores de 18 años.",
     home_sub:"Analizamos el histórico oficial de las loterías de España y EE. UU., publicamos los resultados con transparencia y no prometemos premios que nadie puede prometer.",
     st_lot:"loterías analizadas", st_draws:"sorteos oficiales analizados", st_last:"último sorteo cargado",
     latest_title:"Últimos resultados", news_latest:"Últimas noticias", what_title:"Qué encontrarás en LotoPulse",
@@ -469,6 +472,8 @@ var T = {
     tg_join:"Telegram", tg_soon:"Telegram · coming soon", tg_es:"Spanish channel", tg_en:"English channel", tg_es_soon:"Spanish channel · coming soon", tg_en_soon:"English channel · coming soon",
     home_title:'Lottery statistics with <span class="hl">real data</span>',
     home_check_cta:"🎟️ Did I win? Check your ticket",
+    home_join_cta:"Create a free account",
+    home_join_note:"Free, no card needed: today's numbers in your inbox. <a href=\"/premium.html\">Premium</a> is optional. 18+ only.",
     home_sub:"We analyze the official history of Spanish and US lotteries, publish results transparently and never promise prizes nobody can promise.",
     st_lot:"lotteries analyzed", st_draws:"official draws analyzed", st_last:"latest draw loaded",
     latest_title:"Latest results", news_latest:"Latest news", what_title:"What you will find on LotoPulse",
