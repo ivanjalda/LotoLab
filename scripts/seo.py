@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-LotoPulse - paginas de busqueda (SEO) en ingles y espanol para loterias de EE. UU.
+LotoPulse - paginas de busqueda (SEO) en ingles y espanol para loterias de EE. UU. y de Espana
+(Euromillones, La Primitiva, Bonoloto, El Gordo, EuroDreams y Lototurf desde data/es_*.json).
 Solo libreria estandar de Python. Se ejecuta cada dia despues de scripts/mejora.py.
 
 Genera, a partir de data/us_*.json y data/botes.json (datos reales):
@@ -32,6 +33,55 @@ LOT = [
     {"id": "us_megamillions", "en": "mega-millions-statistics.html", "es": "estadisticas-mega-millions.html", "name": "Mega Millions"},
     {"id": "us_millionaire", "en": "millionaire-for-life-statistics.html", "es": "estadisticas-millionaire-for-life.html", "name": "Millionaire for Life"},
 ]
+
+# Loterias de Espana (data/es_*.json). "g" = indice del grupo que elige el jugador para la 1a categoria
+# (None si la 1a categoria es solo acertar los numeros principales). Probabilidades calculadas con combinatoria.
+LOT_ES = [
+    {"id": "es_euromillones", "en": "euromillions-statistics.html", "es": "estadisticas-euromillones.html", "name": "Euromillones", "name_en": "EuroMillions", "g": 0},
+    {"id": "es_primitiva", "en": "la-primitiva-statistics.html", "es": "estadisticas-primitiva.html", "name": "La Primitiva", "name_en": "La Primitiva", "g": None,
+     "nota": {"es": " Acertar además el reintegro (categoría especial): 1 entre 139.838.160.", "en": " Also matching the refund number (special category): 1 in 139,838,160."}},
+    {"id": "es_bonoloto", "en": "bonoloto-statistics.html", "es": "estadisticas-bonoloto.html", "name": "Bonoloto", "name_en": "Bonoloto", "g": None,
+     "cuando": {"es": "De lunes a sábado", "en": "Monday to Saturday"}},
+    {"id": "es_elgordo", "en": "el-gordo-statistics.html", "es": "estadisticas-el-gordo.html", "name": "El Gordo de la Primitiva", "name_en": "El Gordo de la Primitiva", "g": 0},
+    {"id": "es_eurodreams", "en": "eurodreams-statistics.html", "es": "estadisticas-eurodreams.html", "name": "EuroDreams", "name_en": "EuroDreams", "g": 0},
+    {"id": "es_lototurf", "en": "lototurf-statistics.html", "es": "estadisticas-lototurf.html", "name": "Lototurf", "name_en": "Lototurf", "g": 0},
+]
+
+ODDS_ES = {
+    "en": "To win first prize you must match %(mc)s main numbers (from 1 to %(mm)s)%(extra)s. That is 1 in %(o)s. Every combination has exactly the same chance.",
+    "es": "Para ganar la primera categoría hay que acertar %(mc)s números principales (del 1 al %(mm)s)%(extra)s. Es 1 entre %(o)s. Todas las combinaciones tienen exactamente la misma probabilidad.",
+}
+SRC_ES = {
+    "en": "%s (unofficial copy of the results of Loterías y Apuestas del Estado; always check them on the official website)",
+    "es": "%s (copia no oficial de los resultados de Loterías y Apuestas del Estado; compruébalos siempre en la web oficial)",
+}
+
+
+def normalizar_es(lot, d, lang):
+    """Convierte data/es_*.json al formato de las loterias de EE. UU. que usa pagina()."""
+    r = d["rules"]
+    gi = lot["g"] if lot["g"] is not None else 0
+    g = d["groups"][gi]
+    picks = g.get("picks") or len(g.get("idx") or [0])
+    tam = g["hi"] - g["lo"] + 1
+    odds = comb(r["main_max"], r["main_count"]) * (comb(tam, picks) if lot["g"] is not None else 1)
+    if lot["g"] is None:
+        extra = ""
+    elif lang == "es":
+        extra = " y %s %s (del %s al %s)" % ("las " + str(picks) if picks > 1 else "el", g["es"].lower() if picks > 1 else g["es"], g["lo"], g["hi"])
+    else:
+        extra = " and %s %s (from %s to %s)" % ("the " + str(picks) if picks > 1 else "the", g["en"].lower() if picks > 1 else g["en"], g["lo"], g["hi"])
+    idx = (r.get("groups") or [{}] * (gi + 1))[gi].get("idx") or [0]
+    n = dict(d)
+    n["rules"] = dict(r, bonus_max=tam, bonus_name=g[lang], main_from=r.get("era_from"))
+    n["bonus"] = g["stats"]
+    n["draws_used_main"] = d.get("draws_used") or d.get("total_draws")
+    n["last_draws"] = [{"date": x["date"], "main": x["main"], "bonus": [x["extras"][i] for i in idx if i < len(x["extras"])]} for x in d["last_draws"]]
+    n["source"] = {"name": SRC_ES[lang] % d["source"]["name"]}
+    n["proximo"] = d.get("next_draw") or lot.get("cuando", {}).get(lang) or "—"
+    texto = ODDS_ES[lang] % {"mc": r["main_count"], "mm": r["main_max"], "extra": extra, "o": "%(o)s"}
+    texto += lot.get("nota", {}).get(lang, "")
+    return n, odds, texto
 
 TX = {
     "en": {
@@ -104,13 +154,15 @@ def cargar(fn):
         return json.load(f)
 
 
-def pagina(lot, d, botes, lang):
+def pagina(lot, d, botes, lang, grupo=None, odds=None, odds_p=None):
     global LANG
     LANG = lang
     t = TX[lang]
+    grupo = grupo or LOT
     r = d["rules"]
     mc, mm, bm = r["main_count"], r["main_max"], r["bonus_max"]
-    odds = comb(mm, mc) * bm
+    odds = odds or comb(mm, mc) * bm
+    nombre = lot.get("name_en", lot["name"]) if lang == "en" else lot["name"]
     nums = d["main"]["numbers"]
     exp = d["main"]["expected_pct_draws"]
     hot = sorted(nums, key=lambda x: (-x["count"], x["n"]))[:10]
@@ -122,7 +174,7 @@ def pagina(lot, d, botes, lang):
     k = d["draws_used_main"]
     fecha = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     v = {
-        "n": lot["name"], "d": fecha, "k": fmt(k), "o": fmt(odds), "a": d["first_draw"], "b": d["last_draw"],
+        "n": nombre, "d": fecha, "k": fmt(k), "o": fmt(odds), "a": d["first_draw"], "b": d["last_draw"],
         "mc": mc, "mm": mm, "bm": bm, "bn": r["bonus_name"], "oe": oe["odd"], "oep": oe["pct"], "lh": lh["low"],
         "lhp": lh["pct"], "p10": s["p10"], "p90": s["p90"], "mean": s["mean"],
         "top": ", ".join(str(x["n"]) for x in hot[:5]), "src": d["source"]["name"],
@@ -135,6 +187,7 @@ def pagina(lot, d, botes, lang):
         return '<div class="tw"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (h, b)
 
     bola = lambda n, g=False: '<span class="b%s">%s</span>' % (" g" if g else "", n)  # noqa: E731
+    bolas = lambda v: "".join(bola(x, True) for x in v) if isinstance(v, list) else bola(v, True)  # noqa: E731
     t_hot = tabla(hot, [(t["th_n"], lambda x: bola(x["n"])), (t["th_c"], lambda x: str(x["count"])),
                         (t["th_p"], lambda x: "%s %%" % x["pct_draws"]), (t["th_e"], lambda x: "%s %%" % exp)])
     t_over = tabla(over, [(t["th_n"], lambda x: bola(x["n"])), (t["th_d"], lambda x: str(x["delay"])),
@@ -161,18 +214,25 @@ def pagina(lot, d, botes, lang):
     cold_html = "".join(bola(n) for n in rec_cold) or "—"
     ult = d["last_draws"][:10]
     t_last = tabla(ult, [("Date" if lang == "en" else "Fecha", lambda x: x["date"]),
-                         ("Numbers" if lang == "en" else "Números", lambda x: "".join(bola(n) for n in x["main"]) + bola(x["bonus"], True))])
+                         ("Numbers" if lang == "en" else "Números", lambda x: "".join(bola(n) for n in x["main"]) + bolas(x["bonus"]))])
     nb = (botes.get("lotteries", {}).get(lot["id"]) or {}).get("next") or {}
-    jack = "$" + fmt(nb["jackpot"]) if nb.get("jackpot") else "—"
+    jack = ("$" + fmt(nb["jackpot"]) if lot["id"].startswith("us_") else fmt(nb["jackpot"]) + " €") if nb.get("jackpot") else "—"
     ult0 = ult[0]
     faq = [(tt("q1"), tt("a1")), (tt("q2"), tt("a2")), (tt("q3"), tt("a3")), (tt("q4"), tt("a4"))]
+    c2, c4 = t["c2"], t["c4"]
+    if d.get("proximo"):  # Espana: sin bote estimado en botes.json, se muestra la fecha del proximo sorteo
+        c4, jack = ("Next draw" if lang == "en" else "Próximo sorteo"), d["proximo"]
+    if odds_p:  # Espana: se habla de primera categoria (en La Primitiva el bote va a la categoria especial)
+        c2 = "First prize odds" if lang == "en" else "Probabilidad de 1.ª categoría"
+        faq[3] = (("What are the odds of winning first prize in %s?" if lang == "en" else "¿Qué probabilidad hay de ganar la primera categoría de %s?") % nombre,
+                  escape(odds_p % {"o": fmt(odds)}))
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "LotoPulse", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": lot["name"], "item": "%s/%s" % (SITE, lot[lang])}]},
+            {"@type": "ListItem", "position": 2, "name": nombre, "item": "%s/%s" % (SITE, lot[lang])}]},
     ]}
-    otros = " · ".join('<a href="/%s">%s</a>' % (o[lang], o["name"]) for o in LOT if o["id"] != lot["id"])
+    otros = " · ".join('<a href="/%s">%s</a>' % (o[lang], o.get("name_en", o["name"]) if lang == "en" else o["name"]) for o in grupo if o["id"] != lot["id"])
     other_lang = "es" if lang == "en" else "en"
     url = "%s/%s" % (SITE, lot[lang])
     return """<!DOCTYPE html>
@@ -224,11 +284,11 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
         "lang": lang, "title": escape(tt("title")), "desc": escape(tt("desc")), "url": url, "site": SITE,
         "pen": lot["en"], "pes": lot["es"], "pother": lot[other_lang], "ol": other_lang, "langname": t["lang"],
         "ld": json.dumps(ld, ensure_ascii=False), "hoy": "Today's numbers" if lang == "en" else "Números de hoy",
-        "h1": escape(tt("h1")), "lead": escape(tt("lead")), "c1": t["c1"], "c2": t["c2"], "c3": t["c3"], "c4": t["c4"],
-        "k": fmt(k), "o": fmt(odds), "lastd": ult0["date"], "lastn": "".join(bola(n) for n in ult0["main"]) + bola(ult0["bonus"], True),
+        "h1": escape(tt("h1")), "lead": escape(tt("lead")), "c1": t["c1"], "c2": c2, "c3": t["c3"], "c4": c4,
+        "k": fmt(k), "o": fmt(odds), "lastd": ult0["date"], "lastn": "".join(bola(n) for n in ult0["main"]) + bolas(ult0["bonus"]),
         "jack": jack, "h_hot": tt("h_hot"), "h_over": tt("h_over"), "h_bonus": tt("h_bonus"), "h_last": t["h_last"],
         "t_pairs": t_pairs, "t_recent": t_recent, "cold_html": cold_html, "h_pairs": t["h_pairs"], "h_recent": t["h_recent"], "recent_hot": t["recent_hot"], "recent_cold": t["recent_cold"], "t_hot": t_hot, "t_over": t_over, "t_bonus": t_bonus, "t_last": t_last, "h_pat": t["h_pat"],
-        "pat1": tt("pat1"), "pat2": tt("pat2"), "pat3": tt("pat3"), "h_odds": tt("h_odds"), "odds_p": tt("odds_p"),
+        "pat1": tt("pat1"), "pat2": tt("pat2"), "pat3": tt("pat3"), "h_odds": tt("h_odds"), "odds_p": escape((odds_p % {"o": fmt(odds)}) if odds_p else tt("odds_p")),
         "h_faq": t["h_faq"], "faq": "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in faq),
         "cta_t": t["cta_t"], "cta_p": t["cta_p"], "cta1": t["cta1"], "cta2": t["cta2"], "other": t["other"],
         "otros": otros, "disc": escape(tt("disc")), "legal": LEGAL[lang],
@@ -278,6 +338,22 @@ def main():
             continue
         for lang in ("en", "es"):
             html, r = pagina(lot, d, botes, lang)
+            with open(os.path.join(BASE_DIR, lot[lang]), "w", encoding="utf-8") as f:
+                f.write(html)
+            rutas += r
+    for lot in LOT_ES:
+        try:
+            d = cargar(lot["id"] + ".json")
+        except Exception as e:
+            print("Sin datos para", lot["id"], e)
+            continue
+        for lang in ("en", "es"):
+            try:
+                n, odds, odds_p = normalizar_es(lot, d, lang)
+                html, r = pagina(lot, n, botes, lang, LOT_ES, odds, odds_p)
+            except Exception as e:  # una loteria con datos raros no rompe las demas
+                print("No se pudo generar", lot["id"], lang, e)
+                continue
             with open(os.path.join(BASE_DIR, lot[lang]), "w", encoding="utf-8") as f:
                 f.write(html)
             rutas += r
