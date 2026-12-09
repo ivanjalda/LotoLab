@@ -21,7 +21,7 @@
 - [x] (h) Textos de venta: Suscripción de la portada y premium.html reescritas (3 $/mes, ventajas reales vs. «muy pronto», para quién es, preguntas frecuentes) — hecho 2026-12-06. Falta SEO fino en hoy/combinaciones/aciertos/cuenta — EN CURSO: premium.html hecho 2026-12-06; faltan hoy.html (generada por scripts/hoy.py), combinaciones.html, aciertos.html y cuenta.html (Open Graph, JSON-LD, descripción más vendedora)
   - 2026-12-07 (turno de noche): (h) TERMINADO. hoy.html (scripts/hoy.py) con descripción que vende, Open Graph, datos para Google y caja «Crear cuenta gratis / Ver Premium» ES/EN; recuerda el idioma elegido (lp_lang). combinaciones, aciertos y cuenta con Open Graph, Twitter y JSON-LD; imagen para compartir img/og-lotopulse.png en todas (también en las 6 páginas de scripts/seo.py); cuenta.html en sitemap.xml.
 - [ ] (i) Alertas por Telegram personales para Premium (bot por crear con @BotFather; ver noche/autorizaciones.md en YARVIS)
-- [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
+- [x] (j) Panel admin: lista de espera (waitlist) y conversión a pago — hecho 2026-12-09 (admin.html)
 
 - SEO EE. UU.: scripts/seo.py genera cada día 6 páginas (Powerball, Mega Millions y Millionaire for Life, en inglés y español: *-statistics.html y estadisticas-*.html) con datos reales, probabilidad calculada, preguntas frecuentes (datos para Google), hreflang, sitemap y aviso a Bing (IndexNow). Enlazadas desde el pie de la portada.
 
@@ -68,7 +68,7 @@
 - [x] (g) Enlaces a Hoy, Combinaciones, Aciertos y Premium en el menú de la portada (ES/EN) y en sitemap.xml — hecho 2026-12-05
 - [x] (h) Textos de venta: Suscripción de la portada y premium.html reescritas (3 $/mes, ventajas reales vs. «muy pronto», para quién es, preguntas frecuentes) — hecho 2026-12-06. Falta SEO fino en hoy/combinaciones/aciertos/cuenta
 - [ ] (i) Alertas por Telegram personales para Premium (bot por crear con @BotFather; ver noche/autorizaciones.md en YARVIS)
-- [ ] (j) Panel admin: ver lista de espera (campo waitlist en users) y conversiones
+- [x] (j) Panel admin: lista de espera (waitlist) y conversión a pago — hecho 2026-12-09 (admin.html)
 
 ## Reglas
 - Todo gratis. No cambiar precios ni enlaces de Stripe. Nunca decir que una combinación aumenta la probabilidad de ganar. Aviso +18 siempre.
@@ -91,3 +91,5 @@
 - 2026-12-06 (noche, vuelta 2): páginas de búsqueda EE. UU. en inglés y español (scripts/seo.py conectado a mejora.yml), título y descripción de la portada orientados a Powerball/Mega Millions, enlaces en el pie. Siguiente: texto de ventas en cuenta.html y avisos de bote (Premium).
 - 2026-12-07 18:15 (turno de noche): aciertos.html (la página de confianza) no tenía ningún botón de alta: ahora caja «Crear cuenta gratis / Ver Premium» ES/EN justo tras los resultados, inglés por defecto si el navegador no está en español y chat de ayuda.
 - 2026-12-07 (vuelta 4): motor de competencia (scripts/competencia.py, motor 5): cada día compara 3 páginas reales (Powerball.net, Lottery.co.uk, LotteryUSA) con la nuestra y guarda huecos en data/competencia.json. Mejora aplicada tras el estudio: parejas de números más repetidas y calientes/fríos de los últimos 20 sorteos en las 6 páginas de estadísticas (datos reales; los fríos y calientes coinciden con los de Powerball.net). Asistente del chat ampliado: ayuda a elegir plan, guía «cómo empiezo», comprobador, botes, fuentes, cuenta y datos, y pasa a una persona por correo.
+
+- 2026-12-09: revisión sin errores ni incidencias abiertas (solo los 3 avisos de fotos). Hecho (j): admin.html muestra «En lista de espera Premium» (waitlist y plan free), «Conversión a pago» (% de pago sobre el total), columna Lista de espera en la tabla y en el CSV; verificado en vivo. Nota: (f) ya está cubierto en parte: cada es_*.json tiene su bloque suggest/live (espana.py) con 5 combinaciones; falta llevarlas a combinaciones.html. (e) México sigue sin fuente de datos gratuita localizada. Siguiente: (f) en combinaciones.html/Premium, o (e). Ojo: este archivo tiene partes duplicadas (Estado/Pendientes aparecen dos veces); conviene limpiarlo.
