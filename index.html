@@ -34,7 +34,7 @@
   .btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; background:var(--green); color:var(--on-green); border:1px solid var(--green); border-radius:10px; padding:10px 18px; font-size:.95rem; font-weight:600; cursor:pointer; text-decoration:none; font-family:inherit; width:100%; }
   .btn.sm { width:auto; padding:8px 14px; font-size:.88rem; }
   .btn.alt { background:var(--panel); color:var(--text); border-color:var(--line); width:auto; }
-  .btn.disabled { background:var(--panel); color:var(--muted); border-color:var(--line); cursor:default; }
+  .btn.disabled { background:var(--panel); color:var(--muted); border-color:var(--line); cursor:default; } .btn.disabled[id^="tg-"]{display:none}
   .iconbtn { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:7px 11px; cursor:pointer; font-size:1rem; color:var(--text); }
   .lang { display:flex; }
   .lang button { background:var(--panel); color:var(--muted); border:1px solid var(--line); padding:8px 12px; cursor:pointer; font-size:.88rem; font-weight:bold; }
@@ -239,7 +239,9 @@
       <h1 data-i18n="home_title"></h1>
       <p class="sub" data-i18n="home_sub"></p>
       <p style="margin:4px 0 18px"><a class="btn" style="width:auto;font-size:1.05rem" href="/lottery-number-checker.html" data-i18n="home_check_cta"></a></p>
-      <h2 data-i18n="map_t"></h2>
+      <h2 data-i18n="latest_title"></h2>
+      <div id="home-latest" class="grid"></div>
+<h2 data-i18n="map_t"></h2>
       <div class="map3">
         <button class="card" data-view="es" style="--ec:#d2382c;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">ES</span><h3 data-i18n="map_es_t"></h3><span class="when" data-i18n="map_es_tag"></span><p data-i18n="map_es_p"></p><p class="soon" data-i18n="map_go"></p></button>
         <button class="card" data-view="us" style="--ec:#2458c9;--et:#fff;border-top:5px solid var(--ec)"><span class="emb">US</span><h3 data-i18n="map_us_t"></h3><span class="when" data-i18n="map_us_tag"></span><p data-i18n="map_us_p"></p><p class="soon" data-i18n="map_go"></p></button>
@@ -250,8 +252,6 @@
       <h2 data-i18n="next_title"></h2>
       <div id="home-next" class="clocks"></div>
       <div id="home-stats" class="stats"></div>
-      <h2 data-i18n="latest_title"></h2>
-      <div id="home-latest" class="grid"></div>
       <div id="home-news-wrap"><h2 data-i18n="news_latest"></h2>
       <div id="home-news" class="mix feat"></div></div>
       <h2 data-i18n="what_title"></h2>
