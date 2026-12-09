@@ -73,7 +73,7 @@ def pagina_hoy(res):
 header{background:#177a43;color:#fff;padding:18px 24px;display:flex;align-items:center;gap:12px;justify-content:space-between}
 header a{color:#fff;text-decoration:none;font-weight:bold;font-size:22px;display:flex;align-items:center;gap:10px}header img{width:36px;height:36px}
 .l button{background:#fff;color:#177a43;border:0;padding:6px 12px;border-radius:6px;font-weight:bold;cursor:pointer;margin-left:6px}
-main{width:100%%;padding:28px 24px}h1{color:#177a43;margin:0 0 6px}.sub{margin:0 0 22px;color:#44554d}
+main{width:100%%;padding:28px 24px}h1,h2.h1{color:#177a43;margin:0 0 6px;font-size:2em}.sub{margin:0 0 22px;color:#44554d}
 .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 .card{background:#fff;border-left:6px solid #c99a1b;border-radius:8px;padding:18px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .card h2{margin:0 0 12px;color:#177a43;font-size:20px}.n{margin:0 0 8px}
@@ -84,7 +84,7 @@ main{width:100%%;padding:28px 24px}h1{color:#177a43;margin:0 0 6px}.sub{margin:0
 <header><a href="/"><img src="/logo.svg" alt="LotoPulse">LotoPulse</a><div class="l"><button onclick="L('es')">ES</button><button onclick="L('en')">EN</button></div></header>
 <main><div lang="es" id="es"><h1>%(t_es)s</h1><p class="sub">%(f_es)s · %(s_es)s</p><div class="g2">%(c_es)s</div>%(cta_es)s<a class="btn" href="/">%(i_es)s</a>
 <p class="av">%(a_es)s</p></div>
-<div lang="en" id="en" style="display:none"><h1>%(t_en)s</h1><p class="sub">%(f_en)s · %(s_en)s</p><div class="g2">%(c_en)s</div>%(cta_en)s<a class="btn" href="/">%(i_en)s</a>
+<div lang="en" id="en" style="display:none"><h2 class="h1">%(t_en)s</h2><p class="sub">%(f_en)s · %(s_en)s</p><div class="g2">%(c_en)s</div>%(cta_en)s<a class="btn" href="/">%(i_en)s</a>
 <p class="av">%(a_en)s</p></div>
 <p class="lp-legal" style="margin:18px 0 0;font-size:12.5px;line-height:1.6;color:#51605a"><a href="/privacidad.html" style="color:inherit">Privacidad / Privacy</a> · <a href="/terminos.html" style="color:inherit">Términos / Terms</a> · +18 · ¿El juego es un problema? / Gambling problem? EE. UU./US: <a href="tel:18006973738" style="color:inherit">1-800-MY-RESET</a> · España/Spain: <a href="tel:900200225" style="color:inherit">900 200 225</a></p></main>
 <script>function L(l){document.getElementById('es').style.display=l=='es'?'':'none';document.getElementById('en').style.display=l=='en'?'':'none';document.documentElement.lang=l;try{localStorage.setItem('lp_lang',l)}catch(e){}}

@@ -59,9 +59,10 @@
     .rail::-webkit-scrollbar { display:none; }
     #bottom-mix { grid-template-columns:repeat(6,1fr) !important; }
   }
-  h1 { font-size:1.9rem; font-weight:600; margin:0 0 8px; line-height:1.25; letter-spacing:-.01em; width:100%; }
+  h1, h2.h1 { font-size:1.9rem; font-weight:600; margin:0 0 8px; line-height:1.25; letter-spacing:-.01em; width:100%; }
   h1 .hl { color:var(--green); }
   h2 { font-size:.95rem; font-weight:600; margin:34px 0 12px; text-transform:uppercase; letter-spacing:.06em; color:var(--gold); width:100%; }
+  h2.h1 { text-transform:none; color:inherit; }
   h3 { font-size:1rem; font-weight:600; margin:18px 0 6px; width:100%; }
   .sub { color:var(--muted); margin:0 0 20px; width:100%; }
   .jp { margin:8px 0 2px; font-size:.9rem; color:var(--muted); }
@@ -194,7 +195,7 @@
 
   @media (max-width:520px) {
     .clocks { grid-template-columns:repeat(2,1fr); }
-    h1 { font-size:1.6rem; }
+    h1, h2.h1 { font-size:1.6rem; }
     .row .lab { width:110px; font-size:.82rem; }
     .val { width:78px; font-size:.78rem; }
     .top { padding:8px 12px; }
@@ -266,7 +267,7 @@
     </section>
 
     <section id="v-es" class="view">
-      <h1 data-i18n="es_title">Loterías de España</h1>
+      <h2 class="h1" data-i18n="es_title">Loterías de España</h2>
       <p class="sub" data-i18n="es_sub">Entra en cada lotería: resultados, bote, premios, probabilidades, estadísticas y las combinaciones que sugiere nuestro motor para el próximo sorteo.</p>
       <h2 data-i18n="es_h_regular">Sorteos habituales</h2>
       <div id="list-es" class="grid"></div>
@@ -283,7 +284,7 @@
     </section>
 
     <section id="v-us" class="view">
-      <h1 data-i18n="us_title">Loterías de EE. UU.</h1>
+      <h2 class="h1" data-i18n="us_title">Loterías de EE. UU.</h2>
       <p class="sub" data-i18n="us_sub">Entra en cada lotería: resultados, bote, premios, estadísticas y las combinaciones que sugiere nuestro motor para el próximo sorteo.</p>
       <h2 data-i18n="us_h_regular">Sorteos y botes</h2>
       <div id="list-us" class="grid"></div>
@@ -296,20 +297,20 @@
     </section>
 
     <section id="v-check" class="view">
-      <h1 data-i18n="check_title">Comprueba tu número</h1>
+      <h2 class="h1" data-i18n="check_title">Comprueba tu número</h2>
       <p class="sub" data-i18n="check_sub">Elige la lotería y el sorteo, escribe tus números y te decimos si hay premio. Todo se calcula en tu navegador: no guardamos nada.</p>
       <div class="card form" id="ck-form"></div>
       <div id="ck-result"></div>
     </section>
 
     <section id="v-winners" class="view">
-      <h1 data-i18n="winners_title">Premiados</h1>
+      <h2 class="h1" data-i18n="winners_title">Premiados</h2>
       <p class="sub" data-i18n="winners_sub">Qué ha pasado con los premios de cada lotería: ganadores del último sorteo (datos oficiales cuando la fuente los trae) y noticias reales de personas premiadas, con enlace a la noticia original.</p>
       <div id="winners-list"></div>
     </section>
 
     <section id="v-sug" class="view">
-      <h1 data-i18n="sug_title">Combinaciones sugeridas</h1>
+      <h2 class="h1" data-i18n="sug_title">Combinaciones sugeridas</h2>
       <p class="sub" data-i18n="sug_sub">Para el próximo sorteo: 5 combinaciones por lotería. Cada una se guarda antes del sorteo y después se compara con el resultado real y con combinaciones hechas al azar. Los resultados de sorteos pasados están en España y EE. UU.</p>
       <div class="warn" data-i18n="sug_honest">Aviso claro: ninguna combinación tiene más probabilidad de ganar que otra. Estas están equilibradas (mezcla de pares e impares, bajos y altos, suma habitual) y evitan lo que mucha gente juega (todo fechas, números seguidos), por si hay que compartir el premio. Los números se eligen al azar dentro de esos filtros.</div>
       <div id="sug-list" class="grid"></div>
@@ -318,27 +319,27 @@
     </section>
 
     <section id="v-calc" class="view">
-      <h1 data-i18n="tax_title">¿Cuánto me llevo?</h1>
+      <h2 class="h1" data-i18n="tax_title">¿Cuánto me llevo?</h2>
       <p class="sub" data-i18n="tax_sub">Calcula cuánto dinero te queda después de la retención que aplica Hacienda al cobrar un premio. Los porcentajes son los publicados por las fuentes oficiales (en la Guía).</p>
       <div class="card form" id="tax-form"></div>
       <div id="tax-result"></div>
     </section>
 
     <section id="v-guide" class="view">
-      <h1 data-i18n="guide_title">Guía de la lotería</h1>
+      <h2 class="h1" data-i18n="guide_title">Guía de la lotería</h2>
       <p class="sub" data-i18n="guide_sub">Historia, quién gestiona cada juego, qué hacer si te toca y cómo tributan los premios.</p>
       <div id="guide-body" class="grid"></div>
     </section>
 
     <section id="v-subs" class="view">
-      <h1 data-i18n="subs_title">Suscripción</h1>
+      <h2 class="h1" data-i18n="subs_title">Suscripción</h2>
       <p class="sub" data-i18n="subs_text">Elige tu plan: gratis para empezar, o Premium por 3 $ al mes para ver todas las combinaciones, guardar favoritos y descargar en CSV. Solo información estadística: ninguna combinación aumenta la probabilidad de ganar.</p>
       <div class="card"><h2 data-i18n="sb_free_t">Gratis · 0 $</h2><p data-i18n="sb_free_p">Estadísticas de España y EE. UU., números del día (una combinación por sorteo), comprobador, botes y correo diario. Sin tarjeta.</p><a class="btn sm" href="/cuenta.html" data-i18n="subs_go">Suscribirme gratis →</a></div>
       <div class="card" style="border:2px solid #c99a1b"><h2 data-i18n="sb_pro_t">Premium · 3 $ al mes</h2><p data-i18n="sb_pro_p">Hasta 25 combinaciones por sorteo, favoritos guardados en tu perfil y descarga en CSV para Excel. Muy pronto: Telegram personal con avisos privados y nuevas loterías como México, sin coste extra. Cancelas cuando quieras.</p><a class="btn sm" href="/premium.html" data-i18n="prem_go">Ver Premium y apuntarme ★</a><p class="sub" data-i18n="sb_pro_n">Lista de espera abierta: ahora no se cobra nada. La lotería es azar: ninguna combinación aumenta la probabilidad de ganar. Solo +18.</p></div>
     </section>
 
     <section id="v-legal" class="view">
-      <h1 data-i18n="legal_title">Aviso legal y políticas</h1>
+      <h2 class="h1" data-i18n="legal_title">Aviso legal y políticas</h2>
       <p class="sub" data-i18n="legal_sub">Privacidad, cookies y condiciones de uso.</p>
       <div class="card" id="legal-body" data-i18n="legal_body"><h3>Aviso legal</h3><p><b>Titular:</b> Community16 LLC, sociedad de responsabilidad limitada de Nuevo México (EE. UU.).<br><b>Domicilio:</b> 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA.<br><b>Sitio web:</b> lotopulse.com<br><b>Correo electrónico:</b> <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a>.</p><h3>Qué es LotoPulse</h3><p>LotoPulse es una web informativa de estadística de loterías. No vende ni gestiona boletos, no es operador de ninguna lotería y no tiene relación con Loterías y Apuestas del Estado, Powerball, Mega Millions ni Millionaire for Life. Los resultados proceden de fuentes públicas y pueden tener errores o retrasos: comprueba siempre tu boleto en la fuente oficial.</p><h3>Sin garantía de premios</h3><p>Cada sorteo es independiente y ningún método, estadística o combinación puede predecir el resultado ni aumentar la probabilidad de ganar. Las combinaciones sugeridas son una ayuda informativa, no una promesa de premio.</p><h3>Juego responsable</h3><p>Juega solo si eres mayor de edad y con dinero que puedas permitirte perder. Si el juego deja de ser un entretenimiento, busca ayuda profesional.</p><h3>Privacidad</h3><p>Leer la web no requiere registro ni datos personales, y no usamos analítica ni publicidad de terceros. Si creas una cuenta gratis, guardamos tu correo, plan y preferencias (ver la <a href="/privacidad.html">política de privacidad</a>). La web se aloja en GitHub Pages, que puede registrar datos técnicos de la visita (por ejemplo, la dirección IP) según su propia política. Las imágenes y enlaces de las noticias se cargan desde los sitios de los medios, que también pueden recibir tu dirección IP. Los números que escribes en “Comprueba tu número” se procesan en tu navegador y no se envían a nadie. Para cualquier duda sobre tus datos, escribe a <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a> o a la dirección postal del titular.</p><h3>Cookies y almacenamiento</h3><p>No usamos cookies. Solo guardamos en tu navegador, en el almacenamiento local, tu idioma y tu tema claro u oscuro. No se envía a nadie y puedes borrarlo desde los ajustes de tu navegador.</p><h3>Condiciones de uso</h3><p>El contenido se ofrece “tal cual”, con fines informativos, y no es asesoramiento legal, fiscal ni financiero. No nos hacemos responsables de las decisiones que tomes con esta información. El diseño y los textos son de Community16 LLC; los resultados de los sorteos pertenecen a sus organizadores. Los enlaces a otras webs son responsabilidad de sus titulares.</p><h3>Publicidad</h3><p>Los bloques de publicidad promocionan otras webs y negocios del mismo titular y están marcados como “Publicidad”.</p><p class="note">Última actualización: 22 de noviembre de 2026.</p></div>
     </section>
