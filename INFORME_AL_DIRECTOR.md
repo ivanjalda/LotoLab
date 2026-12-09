@@ -17,10 +17,7 @@
 5. Crear pagina para «estadisticas primitiva» _(motor kw_huecos)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **5**; revertidos por la puerta de calidad: **0**
-  - leg_avisos_pie: 4
-  - seo_og: 2
-  - seo_robots: 1
+- Archivos cambiados: **0**; revertidos por la puerta de calidad: **0**
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (26)
@@ -36,6 +33,6 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 ## 6. Salud de los motores
 - Ejecutados hoy: **48**, con fallo: **0**
 - Tiempo total: 5 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 117 motores puntuados, confianza baja; menos utiles: datos_cambios_dia, datos_kpi, datos_presupuesto_minutos, leg_enlaces_legales, leg_frases_prohibidas, loto:base_loterias
+- Aprendizaje: 117 motores puntuados, confianza baja; menos utiles: datos_kpi, datos_presupuesto_minutos, leg_enlaces_legales, leg_frases_prohibidas, loto_botes_contenido, loto_no_prediccion
 
 — Bombo, equipo de LotoPulse · reporta a ALTAIR

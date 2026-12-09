@@ -1,18 +1,18 @@
 {
  "fecha": "2026-12-09",
- "segundos": 5.4,
+ "segundos": 4.9,
  "motores_ejecutados": 49,
  "fallos": [],
- "aplicados_total": 7,
+ "aplicados_total": 0,
  "ia_usada": {},
  "motores": {
   "aprendizaje": {
    "ok": true,
-   "resumen": "117 motores puntuados (confianza baja); peores: datos_cambios_dia, datos_kpi, datos_presupuesto_minutos, leg_enlaces_legales, leg_frases_prohibidas",
+   "resumen": "117 motores puntuados (confianza baja); peores: datos_kpi, datos_presupuesto_minutos, leg_enlaces_legales, leg_frases_prohibidas, loto_botes_contenido",
    "h": 12,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.22
   },
   "com_nps": {
    "ok": true,
@@ -28,7 +28,7 @@
    "h": 0,
    "a": 2,
    "ap": 0,
-   "s": 0.0
+   "s": 0.02
   },
   "cro_autoridad_enlaces": {
    "ok": true,
@@ -96,7 +96,7 @@
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "17 paginas: 16 nuevas, 0 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "17 paginas: 0 nuevas, 4 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
@@ -108,7 +108,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 5.36
+   "s": 4.42
   },
   "datos_kpi": {
    "ok": true,
@@ -116,7 +116,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.05
   },
   "datos_presupuesto_minutos": {
    "ok": true,
@@ -124,7 +124,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 4.83
+   "s": 4.41
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -132,13 +132,13 @@
    "h": 9,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.05
   },
   "evolucion": {
    "ok": true,
-   "resumen": "12 sustituciones y 7 motores nuevos propuestos (confianza baja)",
+   "resumen": "12 sustituciones y 8 motores nuevos propuestos (confianza baja)",
    "h": 12,
-   "a": 19,
+   "a": 20,
    "ap": 0,
    "s": 0.0
   },
@@ -156,7 +156,7 @@
    "h": 0,
    "a": 5,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "kw_huecos": {
    "ok": true,
@@ -176,11 +176,11 @@
   },
   "leg_avisos_pie": {
    "ok": true,
-   "resumen": "4 avisos anadidos; 1 paginas aun por cubrir",
-   "h": 5,
+   "resumen": "0 avisos anadidos; 1 paginas aun por cubrir",
+   "h": 1,
    "a": 0,
-   "ap": 4,
-   "s": 0.02
+   "ap": 0,
+   "s": 0.03
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -196,7 +196,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.03
   },
   "loto_botes_contenido": {
    "ok": true,
@@ -208,11 +208,11 @@
   },
   "loto_juego_responsable": {
    "ok": true,
-   "resumen": "3 de 13 paginas de loteria sin algun aviso de juego responsable",
+   "resumen": "3 de 14 paginas de loteria sin algun aviso de juego responsable",
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.07
   },
   "loto_loterias_sin_pagina": {
    "ok": true,
@@ -220,7 +220,7 @@
    "h": 6,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "loto_no_prediccion": {
    "ok": true,
@@ -228,7 +228,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.18
+   "s": 0.2
   },
   "mail_alta_abandonada": {
    "ok": true,
@@ -280,11 +280,11 @@
   },
   "seo_indexnow": {
    "ok": true,
-   "resumen": "IndexNow no disponible hoy (URLError)",
+   "resumen": "sin clave IndexNow o sin paginas cambiadas hoy (0)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.06
+   "s": 0.01
   },
   "seo_meta_descripcion": {
    "ok": true,
@@ -296,18 +296,18 @@
   },
   "seo_og": {
    "ok": true,
-   "resumen": "2 paginas completadas con Open Graph; quedan 2",
-   "h": 4,
+   "resumen": "0 paginas completadas con Open Graph; quedan 2",
+   "h": 2,
    "a": 0,
-   "ap": 2,
+   "ap": 0,
    "s": 0.0
   },
   "seo_robots": {
    "ok": true,
-   "resumen": "robots.txt revisado y corregido",
+   "resumen": "robots.txt revisado, sin cambios",
    "h": 0,
    "a": 0,
-   "ap": 1,
+   "ap": 0,
    "s": 0.0
   },
   "soc_backlinks": {
@@ -316,7 +316,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_calendario": {
    "ok": true,
@@ -324,7 +324,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -340,7 +340,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_hashtags": {
    "ok": true,
@@ -348,7 +348,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_instagram": {
    "ok": true,
@@ -356,7 +356,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "soc_pinterest": {
    "ok": true,
@@ -364,7 +364,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_prensa": {
    "ok": true,
@@ -380,7 +380,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "soc_utm": {
    "ok": true,
@@ -388,7 +388,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "web_correo_marca": {
    "ok": true,

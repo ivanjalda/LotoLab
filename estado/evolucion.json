@@ -7,11 +7,11 @@
   "confianza": "baja",
   "reemplazos": [
    {
-    "motor": "datos_cambios_dia",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_kpi",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_embudo_real",
      "rol": "datos",
@@ -20,11 +20,11 @@
     }
    },
    {
-    "motor": "datos_kpi",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_presupuesto_minutos",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_competencia_precios",
      "rol": "datos",
@@ -33,24 +33,11 @@
     }
    },
    {
-    "motor": "datos_presupuesto_minutos",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "seo_titulos_arreglo",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad."
-    }
-   },
-   {
     "motor": "leg_enlaces_legales",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "cumplimiento_cambios_normativa",
      "rol": "cumplimiento",
@@ -60,10 +47,23 @@
    },
    {
     "motor": "leg_frases_prohibidas",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": {
+     "id": "seo_titulos_arreglo",
+     "rol": "seo",
+     "ventas": true,
+     "desc": "Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad."
+    }
+   },
+   {
+    "motor": "loto_botes_contenido",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_migas_schema",
      "rol": "seo",
@@ -72,11 +72,11 @@
     }
    },
    {
-    "motor": "loto:base_loterias",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "loto_no_prediccion",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_paginas_pais_ciudad",
      "rol": "seo",
@@ -85,7 +85,20 @@
     }
    },
    {
-    "motor": "loto:cal_ancho_completo",
+    "motor": "soc_calidad_filtro",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": {
+     "id": "calidad_velocidad_real",
+     "rol": "calidad",
+     "ventas": false,
+     "desc": "Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave."
+    }
+   },
+   {
+    "motor": "loto:base_loterias",
     "puntos": 40.0,
     "ejecuciones": 1,
     "accion": "ajustar",
@@ -98,7 +111,7 @@
     }
    },
    {
-    "motor": "loto:cal_aviso_azar",
+    "motor": "loto:cal_ancho_completo",
     "puntos": 40.0,
     "ejecuciones": 1,
     "accion": "ajustar",
@@ -111,7 +124,7 @@
     }
    },
    {
-    "motor": "loto:cal_enlaces_rotos",
+    "motor": "loto:cal_aviso_azar",
     "puntos": 40.0,
     "ejecuciones": 1,
     "accion": "ajustar",
@@ -124,7 +137,7 @@
     }
    },
    {
-    "motor": "loto:cal_h1_unico",
+    "motor": "loto:cal_enlaces_rotos",
     "puntos": 40.0,
     "ejecuciones": 1,
     "accion": "ajustar",
@@ -137,7 +150,7 @@
     }
    },
    {
-    "motor": "loto:cal_i18n_paridad",
+    "motor": "loto:cal_h1_unico",
     "puntos": 40.0,
     "ejecuciones": 1,
     "accion": "ajustar",
@@ -148,29 +161,16 @@
      "ventas": true,
      "desc": "Convierte las guias mas leidas en guiones de video de 3-5 minutos."
     }
-   },
-   {
-    "motor": "loto:cli_chat_faq",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "mail_segmentos",
-     "rol": "email",
-     "ventas": true,
-     "desc": "Propone segmentos de Brevo segun idioma, tema de interes y actividad."
-    }
    }
   ],
   "nuevos": [
    {
     "hueco": "el rol «calidad» tiene solo 1 motores",
     "propuesta": {
-     "id": "calidad_velocidad_real",
+     "id": "calidad_contraste",
      "rol": "calidad",
      "ventas": false,
-     "desc": "Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave."
+     "desc": "Comprueba el contraste de colores de texto y fondo en las paginas clave."
     }
    },
    {
@@ -198,6 +198,15 @@
      "rol": "contenido",
      "ventas": true,
      "desc": "Propone el siguiente idioma a anadir segun demanda de busquedas."
+    }
+   },
+   {
+    "hueco": "idea con impacto en ventas aun sin cubrir",
+    "propuesta": {
+     "id": "mail_segmentos",
+     "rol": "email",
+     "ventas": true,
+     "desc": "Propone segmentos de Brevo segun idioma, tema de interes y actividad."
     }
    },
    {

@@ -21,7 +21,7 @@
   "terminos.html": "2026-12-09"
  },
  "hash": {
-  "aciertos.html": "53380f35",
+  "aciertos.html": "45a8e6b8",
   "admin.html": "c6ee591f",
   "auth.html": "9b12ddab",
   "combinaciones.html": "fde10e7e",
@@ -29,34 +29,17 @@
   "estadisticas-mega-millions.html": "d310bae6",
   "estadisticas-millionaire-for-life.html": "1054965a",
   "estadisticas-powerball.html": "c4e772ef",
-  "hoy.html": "867a5f25",
+  "hoy.html": "ab96480e",
   "index.html": "5c0b2276",
   "lottery-number-checker.html": "e853229f",
   "mega-millions-statistics.html": "15cd8fb4",
   "millionaire-for-life-statistics.html": "e2f77682",
   "powerball-statistics.html": "245b5479",
   "premium.html": "29e42e61",
-  "privacidad.html": "6ebf24af",
-  "terminos.html": "7c6f0eb1"
+  "privacidad.html": "321c0953",
+  "terminos.html": "c5ba9668"
  },
- "nuevas_hoy": [
-  "admin.html",
-  "auth.html",
-  "combinaciones.html",
-  "cuenta.html",
-  "estadisticas-mega-millions.html",
-  "estadisticas-millionaire-for-life.html",
-  "estadisticas-powerball.html",
-  "hoy.html",
-  "index.html",
-  "lottery-number-checker.html",
-  "mega-millions-statistics.html",
-  "millionaire-for-life-statistics.html",
-  "powerball-statistics.html",
-  "premium.html",
-  "privacidad.html",
-  "terminos.html"
- ],
+ "nuevas_hoy": [],
  "borradas_hoy": [],
  "nuevas_7d": []
 }

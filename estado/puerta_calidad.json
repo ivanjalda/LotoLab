@@ -1,12 +1,6 @@
 {
  "fecha": "2026-12-09",
- "cambios_aceptados": 5,
+ "cambios_aceptados": 0,
  "rechazados": [],
- "archivos": [
-  "aciertos.html",
-  "hoy.html",
-  "privacidad.html",
-  "robots.txt",
-  "terminos.html"
- ]
+ "archivos": []
 }
