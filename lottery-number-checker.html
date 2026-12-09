@@ -215,5 +215,6 @@ document.getElementById("draw").onchange=show;
 renderAll();LOTS.forEach(function(l){load(l.id)});
 </script>
 <script src="/chat.js" defer></script>
+<script>/*OFFPRIZE*/(function(){var OF={us_powerball:"https://www.powerball.com/powerball-prize-chart",us_megamillions:"https://www.megamillions.com/How-to-Play.aspx",us_millionaire:"https://www.powerball.com/millionaire-for-life-prize-chart"};var o=window.renderTables;if(typeof o!=="function")return;window.renderTables=function(){o.apply(this,arguments);try{var n=document.getElementById("pnote"),u=OF[CUR];if(!n||!u||!n.textContent)return;var en=document.documentElement.lang==="en";n.textContent=n.textContent.replace(/Wikipedia \(Millionaire for Life\)/i,"powerball.com");var a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";a.textContent=en?"Official prize table \u2192":"Tabla oficial de premios \u2192";n.appendChild(document.createTextNode(" "));n.appendChild(a)}catch(e){}}})();</script>
 </body>
 </html>
