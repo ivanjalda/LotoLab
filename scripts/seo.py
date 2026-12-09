@@ -89,6 +89,8 @@ TX = {
 }
 
 
+LEGAL = {"en": '<p class="lp-legal" style="margin:18px 0 0;font-size:12.5px;line-height:1.6;color:#51605a"><a href="/privacidad.html?lang=en" style="color:inherit">Privacy</a> · <a href="/terminos.html?lang=en" style="color:inherit">Terms</a> · 18+ · Gambling problem? Call or text <a href="tel:18006973738" style="color:inherit">1-800-MY-RESET</a> (1-800-697-3738), free and confidential, 24/7.</p>', "es": '<p class="lp-legal" style="margin:18px 0 0;font-size:12.5px;line-height:1.6;color:#51605a"><a href="/privacidad.html?lang=es" style="color:inherit">Privacidad</a> · <a href="/terminos.html?lang=es" style="color:inherit">Términos</a> · +18 · ¿El juego es un problema? En EE. UU.: <a href="tel:18006973738" style="color:inherit">1-800-MY-RESET</a> (1-800-697-3738); en España: <a href="tel:900200225" style="color:inherit">900 200 225</a> (FEJAR). Gratis y confidencial.</p>'}
+
 LANG = "en"
 
 
@@ -214,6 +216,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
 <section class="cta"><h2>%(cta_t)s</h2><p>%(cta_p)s</p><a href="/cuenta.html">%(cta1)s</a><a class="g" href="/premium.html">%(cta2)s</a></section>
 <p class="oth">%(other)s: %(otros)s</p>
 <p class="note">%(disc)s</p>
+%(legal)s
 </main>
 <script src="/chat.js" defer></script>
 </body></html>
@@ -228,7 +231,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
         "pat1": tt("pat1"), "pat2": tt("pat2"), "pat3": tt("pat3"), "h_odds": tt("h_odds"), "odds_p": tt("odds_p"),
         "h_faq": t["h_faq"], "faq": "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in faq),
         "cta_t": t["cta_t"], "cta_p": t["cta_p"], "cta1": t["cta1"], "cta2": t["cta2"], "other": t["other"],
-        "otros": otros, "disc": escape(tt("disc")),
+        "otros": otros, "disc": escape(tt("disc")), "legal": LEGAL[lang],
     }, [lot[lang]]
 
 
