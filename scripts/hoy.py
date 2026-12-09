@@ -85,7 +85,8 @@ main{width:100%%;padding:28px 24px}h1{color:#177a43;margin:0 0 6px}.sub{margin:0
 <main><div lang="es" id="es"><h1>%(t_es)s</h1><p class="sub">%(f_es)s · %(s_es)s</p><div class="g2">%(c_es)s</div>%(cta_es)s<a class="btn" href="/">%(i_es)s</a>
 <p class="av">%(a_es)s</p></div>
 <div lang="en" id="en" style="display:none"><h1>%(t_en)s</h1><p class="sub">%(f_en)s · %(s_en)s</p><div class="g2">%(c_en)s</div>%(cta_en)s<a class="btn" href="/">%(i_en)s</a>
-<p class="av">%(a_en)s</p></div></main>
+<p class="av">%(a_en)s</p></div>
+<p class="lp-legal" style="margin:18px 0 0;font-size:12.5px;line-height:1.6;color:#51605a"><a href="/privacidad.html" style="color:inherit">Privacidad / Privacy</a> · <a href="/terminos.html" style="color:inherit">Términos / Terms</a> · +18 · ¿El juego es un problema? / Gambling problem? EE. UU./US: <a href="tel:18006973738" style="color:inherit">1-800-MY-RESET</a> · España/Spain: <a href="tel:900200225" style="color:inherit">900 200 225</a></p></main>
 <script>function L(l){document.getElementById('es').style.display=l=='es'?'':'none';document.getElementById('en').style.display=l=='en'?'':'none';document.documentElement.lang=l;try{localStorage.setItem('lp_lang',l)}catch(e){}}
 var _s=null;try{_s=localStorage.getItem('lp_lang')}catch(e){}if(_s=='en'||_s=='es'){L(_s)}else if((navigator.language||'').slice(0,2)!='es'){L('en')}</script></body></html>""" % {
         "t_es": tit["es"], "t_en": tit["en"], "f_es": res["fecha_es"], "f_en": res["fecha_en"],
