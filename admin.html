@@ -37,13 +37,15 @@ button.alt{background:#fff;color:var(--green);border:1px solid var(--green)}
 <div class="k"><small>En español</small><div id="n_es">0</div></div>
 <div class="k"><small>En inglés</small><div id="n_en">0</div></div>
 <div class="k"><small>Suscriptores de pago</small><div id="n_paid">0</div></div>
+<div class="k"><small>En lista de espera Premium</small><div id="n_wait">0</div></div>
+<div class="k"><small>Conversión a pago</small><div id="n_conv">0 %</div></div>
 </div>
 <div class="card">
 <button id="csv" type="button">Descargar lista (CSV)</button>
 <p class="mut">Esta lista es solo tuya: se guarda en tu base de datos privada y nadie más puede verla.</p>
 </div>
 <div class="card">
-<table><thead><tr><th>Correo</th><th>Idioma</th><th>Plan</th><th>Correo diario</th><th>Alta</th></tr></thead><tbody id="rows"></tbody></table>
+<table><thead><tr><th>Correo</th><th>Idioma</th><th>Plan</th><th>Correo diario</th><th>Lista de espera</th><th>Alta</th></tr></thead><tbody id="rows"></tbody></table>
 </div>
 </div>
 </main>
@@ -73,11 +75,13 @@ $("n_paid").textContent=data.filter(x=>x.plan&&x.plan!=="free").length;
 $("n_mail").textContent=data.filter(x=>x.mail).length;
 $("n_es").textContent=data.filter(x=>x.lang==="es").length;
 $("n_en").textContent=data.filter(x=>x.lang==="en").length;
-$("rows").innerHTML=data.map(x=>"<tr><td>"+esc(x.email)+"</td><td>"+esc(x.lang)+"</td><td>"+esc(x.plan)+"</td><td>"+(x.mail?"Sí":"No")+"</td><td>"+(x.created&&x.created.toDate?x.created.toDate().toLocaleDateString():"")+"</td></tr>").join("");
+$("n_wait").textContent=data.filter(x=>x.waitlist&&(!x.plan||x.plan==="free")).length;
+$("n_conv").textContent=(data.length?Math.round(1000*data.filter(x=>x.plan&&x.plan!=="free").length/data.length)/10:0)+" %";
+$("rows").innerHTML=data.map(x=>"<tr><td>"+esc(x.email)+"</td><td>"+esc(x.lang)+"</td><td>"+esc(x.plan)+"</td><td>"+(x.mail?"Sí":"No")+"</td><td>"+(x.waitlist?"Sí":"No")+"</td><td>"+(x.created&&x.created.toDate?x.created.toDate().toLocaleDateString():"")+"</td></tr>").join("");
 }catch(e){deny("No se pudo leer la lista. Entra con Google usando la cuenta de administrador.",true)}
 });
 $("csv").onclick=()=>{
-const r=[["email","idioma","plan","correo_diario"]].concat(data.map(x=>[x.email,x.lang,x.plan,x.mail?"si":"no"]));
+const r=[["email","idioma","plan","correo_diario","lista_espera"]].concat(data.map(x=>[x.email,x.lang,x.plan,x.mail?"si":"no",x.waitlist?"si":"no"]));
 const t=r.map(a=>a.map(v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"').join(",")).join("\n");
 const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download="suscriptores.csv";a.click();
 };
