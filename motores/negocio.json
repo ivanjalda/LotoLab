@@ -1,0 +1,400 @@
+{
+ "marca": "LotoPulse",
+ "equipo": "Bombo",
+ "repo": "ivanjalda/LotoLab",
+ "web": "https://lotopulse.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "idioma_base": "es",
+ "portadas": [
+  "index.html"
+ ],
+ "correo_marca": "info@lotopulse.com",
+ "correo_confirmado": false,
+ "correos_personales": [
+  "community16jalda@gmail.com"
+ ],
+ "logo_archivo": "logo",
+ "logo_url": "https://lotopulse.com/logo.svg",
+ "og_imagen": "https://lotopulse.com/img/og-lotopulse.png",
+ "audiencia": "adultos aficionados a las loterias de Espana y EE. UU. que quieren estadistica informativa (nunca prediccion)",
+ "propuesta": {
+  "es": "Estadisticas y comprobacion de resultados de loterias de Espana y EE. UU.: informacion, no predicciones.",
+  "en": "Statistics and result checking for Spanish and US lotteries: information, not predictions."
+ },
+ "cta": {
+  "es": "Mira las estadisticas en lotopulse.com",
+  "en": "See the statistics at lotopulse.com"
+ },
+ "cta_destinos": "premium|cuenta",
+ "canales": [
+  "instagram",
+  "facebook",
+  "telegram",
+  "pinterest"
+ ],
+ "roles": {
+  "seo": {
+   "nombre": "Cifra",
+   "cargo": "Jefe de SEO"
+  },
+  "contenido": {
+   "nombre": "Bola",
+   "cargo": "Editor de estadisticas"
+  },
+  "conversion": {
+   "nombre": "Premio",
+   "cargo": "Jefe de conversion"
+  },
+  "captacion": {
+   "nombre": "Boleto",
+   "cargo": "Captacion y alianzas"
+  },
+  "social": {
+   "nombre": "Sorteo",
+   "cargo": "Redes sociales"
+  },
+  "email": {
+   "nombre": "Resultado",
+   "cargo": "Email y retencion"
+  },
+  "calidad": {
+   "nombre": "Control",
+   "cargo": "Calidad tecnica"
+  },
+  "datos": {
+   "nombre": "Azar",
+   "cargo": "Datos y fiabilidad"
+  },
+  "cumplimiento": {
+   "nombre": "Limite",
+   "cargo": "Juego responsable y legal"
+  },
+  "comunidad": {
+   "nombre": "Apoyo",
+   "cargo": "Atencion al jugador"
+  },
+  "aprendizaje": {
+   "nombre": "Rueda",
+   "cargo": "Aprendizaje y evolucion"
+  },
+  "negocio": {
+   "nombre": "Bombo",
+   "cargo": "Especialista en loterias"
+  }
+ },
+ "semillas": {
+  "es": [
+   "estadisticas primitiva",
+   "numeros mas frecuentes euromillones",
+   "resultados bonoloto hoy",
+   "probabilidad de ganar el gordo",
+   "comprobar boleto powerball",
+   "estadisticas powerball",
+   "estadisticas mega millions",
+   "que probabilidad hay de ganar la loteria",
+   "numeros calientes y frios explicados",
+   "estadisticas el gordo de la primitiva",
+   "estadisticas eurodreams"
+  ],
+  "en": [
+   "powerball statistics",
+   "mega millions number frequency",
+   "lottery odds explained",
+   "check powerball ticket",
+   "millionaire for life odds",
+   "hot and cold numbers explained",
+   "powerball jackpot history",
+   "are lottery numbers random"
+  ]
+ },
+ "prohibido_regex": "predec(imos|ir)\\s+(los\\s+)?n[uú]meros|n[uú]meros?\\s+(ganador(es)?\\s+)?(seguros?|garantizad[oa]s?|infalibles?)|(garantiz(amos|ado)|asegur(amos|ado))\\s+(el\\s+)?(premio|bote|victoria|ganar)|gana(r)?\\s+la\\s+loter[ií]a\\s+(seguro|siempre)|(predict(s|ing)?|forecast(s)?)\\s+(the\\s+)?(winning|lottery)\\s+numbers|guaranteed\\s+(win|jackpot|prize)|sure[- ]?fire|increase\\s+your\\s+(odds|chances|probabilit\\w+)\\s+of\\s+winning|aumenta(r)?\\s+(tus\\s+)?(probabilidades|posibilidades)\\s+de\\s+ganar",
+ "reglas_ia": [
+  "NUNCA afirmes ni insinues que se pueden predecir, acertar o garantizar numeros ganadores; cada sorteo es independiente y la estadistica es solo informativa.",
+  "Incluye siempre que es solo para mayores de edad y menciona ayuda para el juego problematico (jugarbien.es en Espana, 1-800-GAMBLER en EE. UU.).",
+  "No incites a jugar mas ni a gastar dinero; tono sobrio, sin urgencia ni promesas de premios."
+ ],
+ "colas_redes": [
+  "data/cola_redes.json",
+  "data/publicaciones.json"
+ ],
+ "avisos": [
+  {
+   "nombre": "juego-responsable",
+   "aplicar_a": "^(?!admin|auth|cuenta)[^/]*\\.html$",
+   "detectar": "1-800-GAMBLER|jugarbien|juego responsable|responsible gambling|juega con responsabilidad|play responsibly",
+   "etiqueta": "Juego responsable",
+   "por_dia": 20,
+   "es": "Juego responsable / Play responsibly: LotoPulse ofrece estadistica informativa; no predice resultados ni garantiza premios, y cada sorteo es independiente. Solo para mayores de edad. Si el juego deja de ser un entretenimiento, pide ayuda: jugarbien.es (Espana) · 1-800-GAMBLER (EE. UU.). / LotoPulse offers informational statistics only: it does not predict results or guarantee prizes. Adults only. Help: 1-800-GAMBLER (US) · jugarbien.es (Spain).",
+   "en": "Play responsibly / Juego responsable: LotoPulse offers informational statistics only; it does not predict results or guarantee prizes, and every draw is independent. Adults only. If gambling stops being entertainment, get help: 1-800-GAMBLER (US) · jugarbien.es (Spain). / LotoPulse ofrece estadistica informativa, no predice resultados ni garantiza premios. Solo mayores de edad. Ayuda: jugarbien.es (Espana) · 1-800-GAMBLER (EE. UU.)."
+  }
+ ],
+ "enlaces_legales": {
+  "detectar": "privacidad|privacy|terminos|terms",
+  "aplicar_a": "^(?!admin|auth)",
+  "por_dia": 20,
+  "es": [
+   [
+    "Privacidad",
+    "/privacidad.html"
+   ],
+   [
+    "Terminos",
+    "/terminos.html"
+   ]
+  ],
+  "en": [
+   [
+    "Privacy",
+    "/privacidad.html?lang=en"
+   ],
+   [
+    "Terms",
+    "/terminos.html?lang=en"
+   ]
+  ]
+ },
+ "backlinks": [
+  "blogs de estadistica y probabilidad",
+  "universidades (cursos de probabilidad)",
+  "directorios de herramientas y calculadoras",
+  "medios locales que informan de sorteos"
+ ],
+ "alianzas": [
+  "blogs de matematicas y divulgacion",
+  "medios locales que informan de sorteos"
+ ],
+ "foros": [],
+ "mercados": [],
+ "prensa": [
+  "La probabilidad real de ganar cada loteria, explicada con datos oficiales",
+  "Historial de botes de Powerball y Mega Millions"
+ ],
+ "objeciones": [
+  "¿LotoPulse predice los numeros ganadores? (respuesta clara: no)",
+  "¿Que incluye Premium?",
+  "¿Es seguro registrarme?",
+  "¿Que edad hay que tener?"
+ ],
+ "estacional": [
+  {
+   "mes": 1,
+   "dia": 2,
+   "es": "Inicio de ano: propositos y planes nuevos",
+   "en": "New year: goals and fresh plans"
+  },
+  {
+   "mes": 3,
+   "dia": 1,
+   "es": "Primavera: temporada alta de planes y viajes",
+   "en": "Spring: peak season for plans and travel"
+  },
+  {
+   "mes": 6,
+   "dia": 1,
+   "es": "Inicio del verano",
+   "en": "Start of summer"
+  },
+  {
+   "mes": 9,
+   "dia": 1,
+   "es": "Vuelta a la rutina de septiembre",
+   "en": "September back-to-routine"
+  },
+  {
+   "mes": 11,
+   "dia": 25,
+   "es": "Viernes negro y fin de ano: campanas y regalos",
+   "en": "Black Friday and year-end season"
+  },
+  {
+   "mes": 12,
+   "dia": 26,
+   "es": "Despues de Navidad: nuevos objetivos de ano",
+   "en": "After Christmas: new-year goals"
+  }
+ ],
+ "kpi": [
+  {
+   "etiqueta": "noticias_ultimo_dia",
+   "archivo": "data/crecimiento.json",
+   "ruta": "dias.-1.noticias"
+  },
+  {
+   "etiqueta": "loterias_con_numeros",
+   "archivo": "data/crecimiento.json",
+   "ruta": "dias.-1.loterias_con_numeros"
+  },
+  {
+   "etiqueta": "motores_existentes_ok",
+   "archivo": "data/motores.json",
+   "ruta": "ok"
+  }
+ ],
+ "ventas_nota": [
+  "Premium: producto creado en Stripe (3 USD/mes) pero sin enlace de pago activo; nadie puede pagar todavia. Solo tu puedes aprobarlo."
+ ],
+ "necesita_dueno": [
+  "Crear/aprobar el enlace de pago de Premium (hoy nadie puede pagar).",
+  "Revisar las normas de Meta, TikTok y Pinterest sobre contenido de loterias/juego antes de activar publicaciones; los motores solo proponen."
+ ],
+ "adaptadores": [
+  {
+   "archivo": "data/motores.json",
+   "lista": "motores",
+   "id": "id",
+   "nombre": "nombre",
+   "ok": "ok",
+   "valor": "valor",
+   "detalle": "detalle",
+   "prefijo": "loto:",
+   "rol": "datos"
+  }
+ ],
+ "telegram_env": {
+  "token": [
+   "TELEGRAM_BOT_TOKEN",
+   "TELEGRAM_TOKEN"
+  ],
+  "chat": [
+   "TELEGRAM_CHAT_ID"
+  ]
+ },
+ "limite_aplicar": 40,
+ "tope_minutos_dia": 20,
+ "existentes": [
+  {
+   "nombre": "Datos de EE. UU. (Powerball, Mega Millions, Millionaire)",
+   "archivo": "scripts/loteria_engine.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Datos de Espana (6 loterias)",
+   "archivo": "scripts/espana.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Botes y ganadores del bote",
+   "archivo": "scripts/botes.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Numeros de hoy + aviso a buscadores",
+   "archivo": "scripts/hoy.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Paginas SEO por loteria",
+   "archivo": "scripts/seo.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mejora diaria",
+   "archivo": "scripts/mejora.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mantenimiento",
+   "archivo": "scripts/mantenimiento.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Competencia",
+   "archivo": "scripts/competencia.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Resumen semanal a Telegram",
+   "archivo": "scripts/prediccion_semanal.py",
+   "estado": "operativo (analisis de la propia web, no de loterias)"
+  },
+  {
+   "nombre": "Combinaciones Premium",
+   "archivo": "scripts/premium_combos.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Sugerencias e historial de aciertos",
+   "archivo": "scripts/sugerencias.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Suscriptores",
+   "archivo": "scripts/suscriptores.py",
+   "estado": "en seco hasta tener almacen"
+  },
+  {
+   "nombre": "Viralidad",
+   "archivo": "scripts/viralidad.py",
+   "estado": "en seco hasta tener token de Meta"
+  },
+  {
+   "nombre": "Publicacion en redes con veto de 2 h",
+   "archivo": "scripts/publicar_redes.py",
+   "estado": "en seco hasta tener token"
+  },
+  {
+   "nombre": "Prueba de fuentes oficiales",
+   "archivo": "scripts/probar_fuentes.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Director: informa a YARVIS",
+   "archivo": "yarvis/director.py",
+   "estado": "operativo"
+  }
+ ],
+ "motores": [
+  "kw_huecos",
+  "kw_briefs",
+  "kw_preguntas",
+  "cro_embudo_pasos",
+  "cro_autoridad_enlaces",
+  "cro_prueba_social",
+  "cro_titulares",
+  "cro_faq_objeciones",
+  "cro_imanes",
+  "cro_estacional",
+  "cro_paquetes",
+  "soc_calendario",
+  "soc_calidad_filtro",
+  "soc_pinterest",
+  "soc_instagram",
+  "soc_ganchos",
+  "soc_hashtags",
+  "soc_utm",
+  "soc_telegram_posts",
+  "soc_prensa",
+  "soc_backlinks",
+  "mail_bienvenida",
+  "mail_reactivacion",
+  "mail_alta_abandonada",
+  "mail_asuntos",
+  "mail_boletin_semanal",
+  "com_resenas",
+  "com_nps",
+  "loto_juego_responsable",
+  "loto_no_prediccion",
+  "loto_botes_contenido",
+  "loto_loterias_sin_pagina",
+  "leg_avisos_pie",
+  "leg_enlaces_legales",
+  "leg_frases_prohibidas",
+  "web_correo_marca",
+  "seo_robots",
+  "seo_faq_schema",
+  "seo_og",
+  "seo_meta_descripcion",
+  "seo_indexnow",
+  "datos_kpi",
+  "datos_ejecuciones",
+  "datos_presupuesto_minutos",
+  "datos_cambios_dia",
+  "datos_workflows_audit",
+  "aprendizaje",
+  "evolucion",
+  "informe_director"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "descripcion": "Filtro de calidad de publicaciones de producto/contenido en redes (orden del dueno).",
+ "exigir_logo": true,
+ "exigir_foto_real": true,
+ "prohibido": [
+  "render plano",
+  "dibujo digital",
+  "mockup",
+  "recorte con borde",
+  "ilustracion plana"
+ ],
+ "nota": "Solo fotos de aspecto real con el logo de la marca; nada de renders digitales planos ni recortes de fondo con borde feo."
+}

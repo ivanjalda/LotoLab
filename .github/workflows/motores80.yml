@@ -1,0 +1,62 @@
+name: Motores del equipo (una vuelta diaria, en paralelo)
+
+on:
+  schedule:
+    - cron: "13 10 * * *"
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Ejecutar tambien los motores semanales (si/no)"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: motores80
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ejecutar los motores (sin claves de IA usan plantillas propias; nunca imprimen secretos)
+        env:
+          FORZAR: ${{ github.event.inputs.forzar == 'si' && '1' || '' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python motores/ejecutar.py
+      - name: Guardar resultados (reintenta si otro motor subio algo a la vez)
+        run: |
+          git config user.name "motores-Bombo"
+          git config user.email "motores@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Motores Bombo: resultados y mejoras del dia"
+          for i in 1 2 3 4; do
+            git pull --rebase -q -X ours origin main && git push -q origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 7))
+          done
+          echo "No se pudo subir hoy; se reintenta mañana"

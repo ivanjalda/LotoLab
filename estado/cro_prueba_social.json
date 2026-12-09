@@ -1,0 +1,14 @@
+{
+ "motor": "cro_prueba_social",
+ "firma": "— Premio, Jefe de conversion de LotoPulse",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "cifras_reales": [
+   "17 paginas publicadas en 2 idiomas"
+  ],
+  "por_idioma": {
+   "es": 13,
+   "en": 4
+  }
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "fecha": "2026-12-09",
+ "segundos": 5.4,
+ "motores_ejecutados": 49,
+ "fallos": [],
+ "aplicados_total": 7,
+ "ia_usada": {},
+ "motores": {
+  "aprendizaje": {
+   "ok": true,
+   "resumen": "117 motores puntuados (confianza baja); peores: datos_cambios_dia, datos_kpi, datos_presupuesto_minutos, leg_enlaces_legales, leg_frases_prohibidas",
+   "h": 12,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "com_nps": {
+   "ok": true,
+   "resumen": "encuesta NPS (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "com_resenas": {
+   "ok": true,
+   "resumen": "peticiones de resena (plantilla)",
+   "h": 0,
+   "a": 2,
+   "ap": 0,
+   "s": 0.0
+  },
+  "cro_autoridad_enlaces": {
+   "ok": true,
+   "resumen": "1 de las 25 paginas con mas autoridad no llevan al alta",
+   "h": 1,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "cro_embudo_pasos": {
+   "ok": true,
+   "resumen": "alta a 1 clic(s) de la portada; 0 paginas a 4+ clics; 2 inalcanzables desde la portada",
+   "h": 2,
+   "a": 0,
+   "ap": 0,
+   "s": 0.0
+  },
+  "cro_estacional": {
+   "ok": true,
+   "resumen": "3 fechas con demanda en los proximos 90 dias",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 0.01
+  },
+  "cro_faq_objeciones": {
+   "ok": true,
+   "resumen": "4 objeciones preparadas (plantilla)",
+   "h": 0,
+   "a": 4,
+   "ap": 0,
+   "s": 0.0
+  },
+  "cro_imanes": {
+   "ok": true,
+   "resumen": "5 imanes de captacion propuestos (plantilla)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 0.01
+  },
+  "cro_paquetes": {
+   "ok": true,
+   "resumen": "propuesta de estructura de planes (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "cro_prueba_social": {
+   "ok": true,
+   "resumen": "1 cifras reales disponibles para la web y las redes",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "cro_titulares": {
+   "ok": true,
+   "resumen": "variantes A/B para las paginas clave (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.0
+  },
+  "datos_cambios_dia": {
+   "ok": true,
+   "resumen": "17 paginas: 16 nuevas, 0 cambiadas, 0 borradas desde la ultima vez",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.01
+  },
+  "datos_ejecuciones": {
+   "ok": true,
+   "resumen": "9 flujos leidos, 1 con fiabilidad baja o fallos seguidos (suscriptores.yml)",
+   "h": 1,
+   "a": 1,
+   "ap": 0,
+   "s": 5.36
+  },
+  "datos_kpi": {
+   "ok": true,
+   "resumen": "4 cifras clave recogidas",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.02
+  },
+  "datos_presupuesto_minutos": {
+   "ok": true,
+   "resumen": "8.7 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 4.83
+  },
+  "datos_workflows_audit": {
+   "ok": true,
+   "resumen": "11 flujos, 9 con avisos",
+   "h": 9,
+   "a": 1,
+   "ap": 0,
+   "s": 0.03
+  },
+  "evolucion": {
+   "ok": true,
+   "resumen": "12 sustituciones y 7 motores nuevos propuestos (confianza baja)",
+   "h": 12,
+   "a": 19,
+   "ap": 0,
+   "s": 0.0
+  },
+  "informe_director": {
+   "ok": true,
+   "resumen": "informe diario escrito (5 acciones, 4 necesidades del dueno)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "kw_briefs": {
+   "ok": true,
+   "resumen": "briefs de 5 paginas nuevas (plantilla)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 0.0
+  },
+  "kw_huecos": {
+   "ok": true,
+   "resumen": "17 busquedas sin pagina propia, 2 ya cubiertas",
+   "h": 17,
+   "a": 10,
+   "ap": 0,
+   "s": 0.01
+  },
+  "kw_preguntas": {
+   "ok": true,
+   "resumen": "30 preguntas nuevas para anadir como FAQ",
+   "h": 30,
+   "a": 20,
+   "ap": 0,
+   "s": 0.01
+  },
+  "leg_avisos_pie": {
+   "ok": true,
+   "resumen": "4 avisos anadidos; 1 paginas aun por cubrir",
+   "h": 5,
+   "a": 0,
+   "ap": 4,
+   "s": 0.02
+  },
+  "leg_enlaces_legales": {
+   "ok": true,
+   "resumen": "0 paginas con enlaces legales anadidos; 0 aun sin ellos",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.0
+  },
+  "leg_frases_prohibidas": {
+   "ok": true,
+   "resumen": "0 textos con frases a revisar",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.04
+  },
+  "loto_botes_contenido": {
+   "ok": true,
+   "resumen": "0 botes de mas de 100 millones con idea de contenido",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.02
+  },
+  "loto_juego_responsable": {
+   "ok": true,
+   "resumen": "3 de 13 paginas de loteria sin algun aviso de juego responsable",
+   "h": 3,
+   "a": 1,
+   "ap": 0,
+   "s": 0.06
+  },
+  "loto_loterias_sin_pagina": {
+   "ok": true,
+   "resumen": "6 loterias con datos y sin pagina propia: es_primitiva, es_bonoloto, es_euromillones, es_elgordo, es_eurodreams, es_lototurf",
+   "h": 6,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "loto_no_prediccion": {
+   "ok": true,
+   "resumen": "0 textos con posibles promesas de prediccion o garantia",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.18
+  },
+  "mail_alta_abandonada": {
+   "ok": true,
+   "resumen": "2 correos de recuperacion (plantilla)",
+   "h": 0,
+   "a": 2,
+   "ap": 0,
+   "s": 0.0
+  },
+  "mail_asuntos": {
+   "ok": true,
+   "resumen": "14 asuntos listos",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "mail_bienvenida": {
+   "ok": true,
+   "resumen": "secuencia de 5 correos (plantilla)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 0.0
+  },
+  "mail_boletin_semanal": {
+   "ok": true,
+   "resumen": "boletin semanal (plantilla); 0 paginas nuevas esta semana",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "mail_reactivacion": {
+   "ok": true,
+   "resumen": "3 correos de reactivacion (plantilla)",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 0.0
+  },
+  "seo_faq_schema": {
+   "ok": true,
+   "resumen": "0 paginas con FAQ estructurada nueva (de 4 candidatas)",
+   "h": 4,
+   "a": 0,
+   "ap": 0,
+   "s": 0.0
+  },
+  "seo_indexnow": {
+   "ok": true,
+   "resumen": "IndexNow no disponible hoy (URLError)",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.06
+  },
+  "seo_meta_descripcion": {
+   "ok": true,
+   "resumen": "0 descripciones anadidas; quedan 2 paginas sin ella",
+   "h": 2,
+   "a": 0,
+   "ap": 0,
+   "s": 0.0
+  },
+  "seo_og": {
+   "ok": true,
+   "resumen": "2 paginas completadas con Open Graph; quedan 2",
+   "h": 4,
+   "a": 0,
+   "ap": 2,
+   "s": 0.0
+  },
+  "seo_robots": {
+   "ok": true,
+   "resumen": "robots.txt revisado y corregido",
+   "h": 0,
+   "a": 0,
+   "ap": 1,
+   "s": 0.0
+  },
+  "soc_backlinks": {
+   "ok": true,
+   "resumen": "4 tipos de objetivo de enlaces (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "soc_calendario": {
+   "ok": true,
+   "resumen": "30 publicaciones planificadas a 30 dias",
+   "h": 0,
+   "a": 30,
+   "ap": 0,
+   "s": 0.0
+  },
+  "soc_calidad_filtro": {
+   "ok": true,
+   "resumen": "30 piezas revisadas, 0 rechazadas por calidad",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.01
+  },
+  "soc_ganchos": {
+   "ok": true,
+   "resumen": "banco de ganchos listo (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "soc_hashtags": {
+   "ok": true,
+   "resumen": "hashtags actualizados: es=15, en=15",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "soc_instagram": {
+   "ok": true,
+   "resumen": "16 ideas para Instagram/Facebook (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.0
+  },
+  "soc_pinterest": {
+   "ok": true,
+   "resumen": "16 ideas para Pinterest (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.01
+  },
+  "soc_prensa": {
+   "ok": true,
+   "resumen": "angulos de prensa (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  },
+  "soc_telegram_posts": {
+   "ok": true,
+   "resumen": "12 ideas para Telegram (plantilla)",
+   "h": 0,
+   "a": 6,
+   "ap": 0,
+   "s": 0.0
+  },
+  "soc_utm": {
+   "ok": true,
+   "resumen": "60 enlaces con UTM listos",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.01
+  },
+  "web_correo_marca": {
+   "ok": true,
+   "resumen": "3 paginas con correo personal; falta confirmar el correo de la marca",
+   "h": 3,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
+  }
+ }
+}

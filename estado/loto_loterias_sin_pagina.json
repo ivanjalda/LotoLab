@@ -1,0 +1,16 @@
+{
+ "motor": "loto_loterias_sin_pagina",
+ "firma": "— Bombo, Especialista en loterias de LotoPulse",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "loterias_con_datos": 9,
+  "sin_pagina": [
+   "es_primitiva",
+   "es_bonoloto",
+   "es_euromillones",
+   "es_elgordo",
+   "es_eurodreams",
+   "es_lototurf"
+  ]
+ }
+}

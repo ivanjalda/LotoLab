@@ -1,0 +1,29 @@
+{
+ "motor": "loto_juego_responsable",
+ "firma": "— Bombo, Especialista en loterias de LotoPulse",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_con_loteria": 13,
+  "con_faltas": 3,
+  "ejemplos": [
+   [
+    "estadisticas-mega-millions.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-millionaire-for-life.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-powerball.html",
+    [
+     "no_prediccion"
+    ]
+   ]
+  ]
+ }
+}

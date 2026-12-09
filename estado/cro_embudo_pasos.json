@@ -1,0 +1,12 @@
+{
+ "motor": "cro_embudo_pasos",
+ "firma": "— Premio, Jefe de conversion de LotoPulse",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_con_llamada_al_alta": 16,
+  "clics_desde_portada_al_alta": 1,
+  "paginas_alcanzables": 15,
+  "inalcanzables_desde_portada": 2,
+  "paginas_a_4_o_mas_clics": []
+ }
+}

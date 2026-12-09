@@ -1,0 +1,46 @@
+{
+ "motor": "datos_workflows_audit",
+ "firma": "— Azar, Datos y fiabilidad de LotoPulse",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "flujos": 11,
+  "con_avisos": [
+   [
+    "loteria.yml",
+    "sin timeout-minutes, sin concurrency"
+   ],
+   [
+    "mantenimiento.yml",
+    "sin timeout-minutes, sin concurrency"
+   ],
+   [
+    "mejora.yml",
+    "sin timeout-minutes, sin concurrency"
+   ],
+   [
+    "motores.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "prediccion-semanal.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "probar_fuentes.yml",
+    "sin timeout-minutes, sin concurrency"
+   ],
+   [
+    "publicar-redes.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "suscriptores.yml",
+    "sin timeout-minutes"
+   ],
+   [
+    "viralidad.yml",
+    "sin timeout-minutes"
+   ]
+  ]
+ }
+}

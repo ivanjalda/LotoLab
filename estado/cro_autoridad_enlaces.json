@@ -1,0 +1,83 @@
+{
+ "motor": "cro_autoridad_enlaces",
+ "firma": "— Premio, Jefe de conversion de LotoPulse",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "top": [
+   [
+    "index.html",
+    2.71
+   ],
+   [
+    "cuenta.html",
+    2.37
+   ],
+   [
+    "privacidad.html",
+    2.19
+   ],
+   [
+    "terminos.html",
+    2.19
+   ],
+   [
+    "premium.html",
+    1.4
+   ],
+   [
+    "hoy.html",
+    0.84
+   ],
+   [
+    "aciertos.html",
+    0.52
+   ],
+   [
+    "combinaciones.html",
+    0.48
+   ],
+   [
+    "mega-millions-statistics.html",
+    0.48
+   ],
+   [
+    "millionaire-for-life-statistics.html",
+    0.48
+   ],
+   [
+    "powerball-statistics.html",
+    0.48
+   ],
+   [
+    "estadisticas-mega-millions.html",
+    0.44
+   ],
+   [
+    "estadisticas-millionaire-for-life.html",
+    0.44
+   ],
+   [
+    "estadisticas-powerball.html",
+    0.44
+   ],
+   [
+    "lottery-number-checker.html",
+    0.38
+   ],
+   [
+    "admin.html",
+    0.15
+   ],
+   [
+    "auth.html",
+    0.15
+   ]
+  ],
+  "con_autoridad_sin_cta": [
+   [
+    "admin.html",
+    0.15
+   ]
+  ]
+ }
+}
