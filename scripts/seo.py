@@ -246,6 +246,7 @@ def pagina(lot, d, botes, lang, grupo=None, odds=None, odds_p=None):
 <meta property="og:type" content="article"><meta property="og:site_name" content="LotoPulse"><meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s"><meta property="og:url" content="%(url)s">
 <meta property="og:image" content="%(site)s/img/og-lotopulse.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(site)s/img/og-lotopulse.png">
 <script type="application/ld+json">%(ld)s</script>
+<script>/* Idioma: esta pagina es solo en %(lang)s; se recuerda para la cuenta, Premium y el asistente */try{localStorage.setItem("lp_lang","%(lang)s");localStorage.setItem("lotolab_lang","%(lang)s")}catch(e){}</script>
 <style>:root{--green:#177a43;--gold:#c99a1b;--bg:#f5f7f6;--ink:#17231c;--mut:#5c6b62}*{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
 header{display:flex;align-items:center;gap:14px;padding:14px 24px;background:#fff;border-bottom:1px solid #e3e9e5;flex-wrap:wrap}
@@ -263,7 +264,7 @@ ul.p{padding-left:20px;line-height:1.7}
 details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px 16px;margin-bottom:8px}summary{cursor:pointer;font-weight:700}details p{margin:8px 0 0;color:var(--mut);line-height:1.5}
 .oth{margin-top:22px;font-size:15px}.oth a{color:var(--green);font-weight:700}.note{margin-top:24px;font-size:13px;color:var(--mut);line-height:1.5;border-top:1px solid #dde4e0;padding-top:14px}</style>
 </head><body>
-<header><a class="lg" href="/"><img src="/logo.svg" alt="LotoPulse" width="34" height="34"><span>LotoPulse</span></a><a class="nv" href="/hoy.html">%(hoy)s</a><a class="nv" href="/premium.html">Premium</a><span class="sp"></span><a class="nv" href="/%(pother)s" hreflang="%(ol)s">%(langname)s</a></header>
+<header><a class="lg" href="/?lang=%(lang)s"><img src="/logo.svg" alt="LotoPulse" width="34" height="34"><span>LotoPulse</span></a><a class="nv" href="/hoy.html?lang=%(lang)s">%(hoy)s</a><a class="nv" href="/premium.html?lang=%(lang)s">Premium</a><span class="sp"></span><a class="nv" href="/%(pother)s" hreflang="%(ol)s">%(langname)s</a></header>
 <section class="hero"><h1>%(h1)s</h1><p>%(lead)s</p></section>
 <main>
 <div class="cards"><div class="card"><small>%(c1)s</small><b>%(k)s</b></div><div class="card"><small>%(c2)s</small><b>1 / %(o)s</b></div><div class="card"><small>%(c3)s</small><b>%(lastd)s</b> %(lastn)s</div><div class="card"><small>%(c4)s</small><b>%(jack)s</b></div></div>
@@ -273,7 +274,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
 <h2>%(h_pat)s</h2><ul class="p"><li>%(pat1)s</li><li>%(pat2)s</li><li>%(pat3)s</li></ul>
 <h2>%(h_odds)s</h2><p>%(odds_p)s</p>
 <h2>%(h_faq)s</h2>%(faq)s
-<section class="cta"><h2>%(cta_t)s</h2><p>%(cta_p)s</p><a href="/cuenta.html">%(cta1)s</a><a class="g" href="/premium.html">%(cta2)s</a></section>
+<section class="cta"><h2>%(cta_t)s</h2><p>%(cta_p)s</p><a href="/cuenta.html?lang=%(lang)s">%(cta1)s</a><a class="g" href="/premium.html?lang=%(lang)s">%(cta2)s</a></section>
 <p class="oth">%(other)s: %(otros)s</p>
 <p class="note">%(disc)s</p>
 %(legal)s
