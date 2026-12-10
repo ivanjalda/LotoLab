@@ -36,6 +36,11 @@ def seo_titulos_arreglo(ctx):
              top=("Revisar %d titulos largos (propuestas/seo_titulos_arreglo.md)" % len(largos)) if largos else None)
 
 
+def _nombre(t):
+    """Nombre de miga sin banderas ni simbolos al principio."""
+    return re.sub(r"^[^\w\u00c0-\u00ff\u00bf\u00a1]+", "", t).strip()[:70] or t[:70]
+
+
 @motor("seo_migas_schema", "seo", "Anade en vivo datos estructurados de migas de pan (BreadcrumbList) a las paginas dentro de carpetas, con los nombres reales de sus secciones.", ventas=True, aplica=True)
 def seo_migas_schema(ctx):
     por = ctx.sitio.por_ruta()
@@ -54,9 +59,9 @@ def seo_migas_schema(ctx):
             acum.append(d)
             pg = por.get("/".join(acum) + "/index.html")
             if pg and pg.h1:
-                items.append((pg.h1[0][:70], pg.url))
+                items.append((_nombre(pg.h1[0]), pg.url))
         if partes[-1] != "index.html":
-            items.append(((p.h1[0] if p.h1 else p.titulo)[:70], p.url))
+            items.append((_nombre(p.h1[0] if p.h1 else p.titulo), p.url))
         if len(items) < 2:
             return None
         ld = {"@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -337,6 +342,7 @@ def calidad_velocidad_real(ctx):
         st, txt = get(ctx, q, timeout=45, max_bytes=3_000_000)
         if st != 200 or not txt:
             datos.setdefault(u, []).append({"f": hoy(), "error": st})
+            datos[u] = datos[u][-30:]
             continue
         try:
             j = json.loads(txt)
@@ -354,6 +360,9 @@ def calidad_velocidad_real(ctx):
             mal.append((u, sc, fila["lcp_s"]))
     ctx.estado("calidad_velocidad_real", {"medidas": datos})
     ok = sum(1 for u in datos.values() if u and "puntos" in u[-1])
+    limitado = [u for u in urls[:3] if datos.get(u) and datos[u][-1].get("error") in (429, 403)]
+    if limitado and not clave:
+        return R("Google limita PageSpeed sin clave gratuita (PSI_API_KEY): %d de %d mediciones rechazadas" % (len(limitado), len(urls[:3])), 0, 0)
     if mal:
         prop(ctx, "calidad_velocidad_real", "Paginas lentas en movil", tabla(["Pagina", "Puntos (0-100)", "LCP (s)"], mal) + "\n\nSuele arreglarse con: imagenes mas ligeras y con ancho/alto, fuentes con font-display y menos scripts de terceros.")
     return R("%d paginas medidas; %d por debajo de 70 puntos" % (ok, len(mal)), len(mal), 1 if mal else 0, top=("Mejorar la velocidad movil de %s (%s puntos)" % (mal[0][0], mal[0][1])) if mal else None)

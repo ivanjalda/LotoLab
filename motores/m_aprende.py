@@ -210,6 +210,8 @@ def necesidades_dueno(ctx):
     n = list(ctx.cfg.get("necesita_dueno", []))
     if not any(os.environ.get(k) for k in ("GEMINI_API_KEY", "GROQ_API_KEY", "OPENROUTER_API_KEY", "CLOUDFLARE_API_TOKEN")):
         n.append("Anadir al menos una clave de IA gratuita como secreto del repositorio (GEMINI_API_KEY, GROQ_API_KEY u OPENROUTER_API_KEY): hasta entonces los borradores usan plantillas propias.")
+    if "calidad_velocidad_real" in getattr(ctx, "activos", []) and not os.environ.get("PSI_API_KEY"):
+        n.append("Crear una clave gratuita de PageSpeed (Google Cloud, API «PageSpeed Insights») y guardarla como secreto PSI_API_KEY: sin ella Google rechaza las mediciones de velocidad (error 429).")
     if ctx.cfg.get("correo_marca") and not ctx.cfg.get("correo_confirmado"):
         n.append("Confirmar que el correo de la marca (%s) existe y reenvia al correo principal, para retirar el correo personal de la web." % ctx.cfg["correo_marca"])
     return n
