@@ -1,18 +1,6 @@
 {
- "generado": "2026-12-09T19:04:47Z",
+ "generado": "2026-12-10T20:59:09Z",
  "dias": [
-  {
-   "fecha": "2026-12-09",
-   "dia_semana": "Wednesday",
-   "publicaciones": [
-    {
-     "loteria": null,
-     "tipo": "educativo",
-     "tema": "Estadistica explicada: frecuencia y azar (sin promesas)",
-     "ultimo_sorteo_conocido": null
-    }
-   ]
-  },
   {
    "fecha": "2026-12-10",
    "dia_semana": "Thursday",
@@ -106,6 +94,18 @@
      "tipo": "previa/bote",
      "tema": "Previa del sorteo de Euromillones",
      "ultimo_sorteo_conocido": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "dia_semana": "Wednesday",
+   "publicaciones": [
+    {
+     "loteria": null,
+     "tipo": "educativo",
+     "tema": "Estadistica explicada: frecuencia y azar (sin promesas)",
+     "ultimo_sorteo_conocido": null
     }
    ]
   }
