@@ -713,7 +713,7 @@ function unlockCombinations() {
 }
 
 function stripePayHtml(lang) {
-  var t = T[lang];
+  var t = T[lang] || T[window.lang] || T.en;
   if (isUnlocked) return '';
   return '<div class="stripe-pay-box">' +
     '<h3>🔒 ' + t.stripe_lock_title + '</h3>' +
@@ -1685,7 +1685,7 @@ function esCardHtml(c, lang) {
   var t = T[lang], sp = ESINFO[c.id], d = [], i;
   if (sp && sp.days) for (i = 0; i < sp.days.length; i++) d.push(DOW[lang][sp.days[i]]);
   return '<button class="card" data-lot="' + esc(c.id) + '" style="' + lstyle(c.id) + 'border-top:5px solid var(--ec)"><div class="lhead">' + emblem(c.id) + '<div><span class="tag" style="margin:0 0 3px">ES</span><h3>' + esc(c.name) + '</h3></div></div>' +
-    (ESSEED[c.id] ? (ESSEED[c.id].bote ? '<div class="jp">' + t.es_bote + '<b>' + eurShort(ESSEED[c.id].bote, lang) + '</b></div>' : '') + '<div>' + ballsE(ESSEED[c.id].main, ESSEED[c.id].extras, ESSEED[c.id].groups) + '</div><p>' + fmt(t.card_last, { d: fmtDate(ESSEED[c.id].date, lang) }) + '</p>' : (sp ? '<p>' + fmt(t.es_pick, { k: sp.k, n: sp.n }) + '</p>' : '')) +
+    (ESSEED[c.id] ? (ESSEED[c.id].bote ? '<div class="jp">' + t.es_bote + '<b>' + eurShort(ESSEED[c.id].bote, lang) + '</b></div>' : '') + '<div>' + ballsE(ESSEED[c.id].main, ESSEED[c.id].extras, ESSEED[c.id].groups, lang) + '</div><p>' + fmt(t.card_last, { d: fmtDate(ESSEED[c.id].date, lang) }) + '</p>' : (sp ? '<p>' + fmt(t.es_pick, { k: sp.k, n: sp.n }) + '</p>' : '')) +
     '<p class="soon">' + t.card_open + ' →</p></button>';
 }
 function specialExtraHtml(kind, lang, nowMs) {
@@ -1703,7 +1703,7 @@ function specialExtraHtml(kind, lang, nowMs) {
 var ESDATA = {};
 function eur(x, lang) { return Number(x).toLocaleString(loc(lang), { style: "currency", currency: "EUR", maximumFractionDigits: x < 100 ? 2 : 0 }); }
 function eurShort(x, lang) { return x >= 1e6 ? fmtNum(Math.round(x / 1e5) / 10, lang) + " M €" : eur(x, lang); }
-function ballsE(main, extras, groups, lang) {
+function ballsE(main, extras, groups, lang, isCombo) {
   var h = balls(main, null), i, g, small = {};
   for (g = 0; g < groups.length; g++) for (i = 0; i < groups[g].idx.length; i++) small[groups[g].idx[i]] = groups[g].hi <= 9;
   var blurClass = isUnlocked ? "unlocked-combos" : "blur-combos";
@@ -1711,6 +1711,8 @@ function ballsE(main, extras, groups, lang) {
   for (i = 0; i < extras.length; i++) {
     extraHtml += '<span class="ball b">' + (small[i] ? String(extras[i]) : pad(extras[i])) + '</span>';
   }
+  // Los resultados oficiales nunca se difuminan ni llevan la caja de pago: solo las combinaciones sugeridas
+  if (!isCombo) return '<div style="display:inline-flex; align-items:center; flex-wrap:wrap;">' + h + extraHtml + '</div>';
   return '<div class="' + blurClass + ' combo-content" style="display:inline-flex; align-items:center; flex-wrap:wrap;">' + h + extraHtml + '</div>' + stripePayHtml(lang);
 }
 function stratName(j, id, lang) {
@@ -1727,7 +1729,7 @@ function esDataCardHtml(c, j, lang) {
 function esSugFromData(id, j, lang, name) {
   var t = T[lang], s = j.suggest, i, h = "";
   if (!s) return "";
-  for (i = 0; i < s.combos.length; i++) h += '<div class="combo">' + ballsE(s.combos[i].main, s.combos[i].extras, j.rules.groups, lang) + '</div>';
+  for (i = 0; i < s.combos.length; i++) h += '<div class="combo">' + ballsE(s.combos[i].main, s.combos[i].extras, j.rules.groups, lang, true) + '</div>';
   return '<div class="card" style="' + lstyle(id) + 'border-top:5px solid var(--ec)"><div class="lhead">' + emblem(id) + '<div><span class="tag" style="margin:0 0 3px">' + esc(name) + '</span><h3>' + (s.for_draw ? fmt(t.sug_for, { d: fmtDate(s.for_draw, lang) }) : t.es_sug_t) + '</h3></div></div>' + h +
     '<p class="note" style="margin-top:8px">' + fmt(t.es_strategy_used, { s: esc(stratName(j, s.strategy, lang)), n: fmtNum(j.learn ? j.learn.draws_tested : 0, lang) }) + '</p></div>';
 }
@@ -1970,7 +1972,7 @@ function methodCardHtml(id, mainBlock, k, n, extras, groups, lang, nowMs) {
   h += '</p><p class="note"><b>' + t["meth_d_" + METHOD] + '</b></p>';
   cs = methodCombos(id, mainBlock, k, n, extras, METHOD, nowMs);
   for (i = 0; i < cs.length; i++) {
-    h += '<div class="combo">' + (groups ? ballsE(cs[i].main, cs[i].extras, groups, lang) : ballsX(cs[i].main, cs[i].extras, false, lang)) + '</div>';
+    h += '<div class="combo">' + (groups ? ballsE(cs[i].main, cs[i].extras, groups, lang, true) : ballsX(cs[i].main, cs[i].extras, false, lang)) + '</div>';
   }
   return h + '<p class="note" style="margin-top:8px">' + fmt(t.meth_note, { n: fmtNum(mainBlock.draws, lang) }) + '</p><p><button class="btn alt sm" data-regen="1">' + t.regen + '</button></p></div>';
 }
