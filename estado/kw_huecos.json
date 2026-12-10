@@ -1,10 +1,10 @@
 {
  "motor": "kw_huecos",
  "firma": "— Cifra, Jefe de SEO de LotoPulse",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "cubiertas": 2,
-  "huecos": 17,
+  "cubiertas": 3,
+  "huecos": 16,
   "lista": [
    {
     "idioma": "es",
@@ -20,11 +20,6 @@
     "idioma": "es",
     "busqueda": "resultados bonoloto hoy",
     "slug": "resultados-bonoloto-hoy"
-   },
-   {
-    "idioma": "es",
-    "busqueda": "probabilidad de ganar el gordo",
-    "slug": "probabilidad-de-ganar-el-gordo"
    },
    {
     "idioma": "es",

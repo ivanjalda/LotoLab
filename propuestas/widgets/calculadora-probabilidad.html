@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Probabilidad real de cada loteria | LotoPulse</title><meta name="robots" content="noindex">
+<style>:root{--bg:#f5f7f5;--panel:#fff;--text:#13201a;--muted:#4a5a50;--green:#177a43;--line:#e1e7e2}@media(prefers-color-scheme:dark){:root{--bg:#0c1410;--panel:#14201a;--text:#e7f0e9;--muted:#b3c4b8;--green:#58d68d;--line:#243529}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}main{width:100%;padding:24px clamp(16px,4vw,64px)}.c{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+select,input{padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}.r{font-size:1.2rem;font-weight:700}a{color:var(--green)}</style></head><body><main>
+<img src="https://lotopulse.com/logo.svg" alt="LotoPulse" width="40" height="40"><h1 id="t">Probabilidad real de cada loteria</h1>
+<p id="d">Herramienta informativa: muestra cuantas combinaciones hay y cual es la probabilidad del premio mayor. No predice resultados ni recomienda jugar. Solo mayores de 18 anos.</p>
+<div class="c"><label>Loteria <select id="g"></select></label>
+<p>Combinaciones: <span class="r" id="n"></span></p><p>Probabilidad del premio mayor en un boleto: <span class="r" id="p"></span></p>
+<label>Boletos por semana <input type="number" id="b" min="1" max="1000" value="2"></label> <label>Anos <input type="number" id="y" min="1" max="100" value="30"></label>
+<p id="o"></p></div>
+<p><small id="av">Cada sorteo es independiente. Si el juego deja de ser un entretenimiento, pide ayuda: <a href="https://www.jugarbien.es/">jugarbien.es</a> (Espana) · 1-800-GAMBLER (EE. UU.).</small></p>
+<script>
+var G=[["Powerball",69,5,26,52],["Mega Millions",70,5,24,52],["Millionaire for Life",58,5,5,365],["La Primitiva",49,6,1,52],["Euromillones",50,5,66,52],["El Gordo de la Primitiva",54,5,10,52],["EuroDreams",40,6,5,52]];
+function C(n,k){var r=1;for(var i=1;i<=k;i++)r=r*(n-k+i)/i;return Math.round(r);}
+var s=document.getElementById('g');G.forEach(function(g,i){var o=document.createElement('option');o.value=i;o.textContent=g[0];s.appendChild(o);});
+function f(x){return x.toLocaleString('es-ES');}
+function calc(){var g=G[+s.value],n=C(g[1],g[2])*g[3];document.getElementById('n').textContent=f(n);document.getElementById('p').textContent='1 / '+f(n);
+var t=Math.max(1,+document.getElementById('b').value)*Math.max(1,+document.getElementById('y').value)*52,pr=1-Math.pow(1-1/n,t);
+document.getElementById('o').textContent='Con '+f(t)+' boletos en total la probabilidad acumulada de acertar el premio mayor al menos una vez sigue siendo '+(pr*100).toFixed(6)+' %. Cada boleto tiene la misma probabilidad.';}
+['g','b','y'].forEach(function(i){document.getElementById(i).oninput=calc;});calc();
+</script></main></body></html>

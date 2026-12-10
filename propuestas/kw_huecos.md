@@ -1,6 +1,6 @@
 # Paginas nuevas por crear (huecos de busqueda)
 
-> Motor `kw_huecos` · LotoPulse · 2026-12-09
+> Motor `kw_huecos` · LotoPulse · 2026-12-10
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Busquedas que la web todavia no responde con una pagina propia (ordenadas por prioridad del negocio):
@@ -8,7 +8,6 @@ Busquedas que la web todavia no responde con una pagina propia (ordenadas por pr
 - [es] **estadisticas primitiva** → pagina nueva `/estadisticas-primitiva`
 - [es] **numeros mas frecuentes euromillones** → pagina nueva `/numeros-mas-frecuentes-euromillones`
 - [es] **resultados bonoloto hoy** → pagina nueva `/resultados-bonoloto-hoy`
-- [es] **probabilidad de ganar el gordo** → pagina nueva `/probabilidad-de-ganar-el-gordo`
 - [es] **comprobar boleto powerball** → pagina nueva `/comprobar-boleto-powerball`
 - [es] **estadisticas powerball** → pagina nueva `/estadisticas-powerball`
 - [es] **estadisticas mega millions** → pagina nueva `/estadisticas-mega-millions`

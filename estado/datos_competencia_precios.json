@@ -1,0 +1,31 @@
+{
+ "motor": "datos_competencia_precios",
+ "firma": "— Azar, Datos y fiabilidad de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "competidores": [
+   {
+    "competidor": "Powerball.net",
+    "url": "https://www.powerball.net/statistics",
+    "precios_vistos": []
+   },
+   {
+    "competidor": "Lottery.co.uk (Powerball)",
+    "url": "https://www.lottery.co.uk/powerball/statistics",
+    "precios_vistos": []
+   },
+   {
+    "competidor": "LotteryUSA",
+    "url": "https://www.lotteryusa.com/powerball/",
+    "precios_vistos": [
+     "$20",
+     "$8.4",
+     "$128",
+     "1 $",
+     "0 $",
+     "9 $"
+    ]
+   }
+  ]
+ }
+}

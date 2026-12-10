@@ -1,0 +1,11 @@
+{
+ "motor": "mail_pruebas_asunto",
+ "firma": "— Resultado, Email y retencion de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "asuntos": 20,
+  "distintos": 20,
+  "repetidos": [],
+  "problemas": 4
+ }
+}

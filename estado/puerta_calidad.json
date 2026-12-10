@@ -1,6 +1,16 @@
 {
- "fecha": "2026-12-09",
- "cambios_aceptados": 0,
+ "fecha": "2026-12-10",
+ "cambios_aceptados": 9,
  "rechazados": [],
- "archivos": []
+ "archivos": [
+  "aciertos.html",
+  "combinaciones.html",
+  "cuenta.html",
+  "el-gordo-statistics.html",
+  "hoy.html",
+  "lottery-number-checker.html",
+  "premium.html",
+  "privacidad.html",
+  "terminos.html"
+ ]
 }

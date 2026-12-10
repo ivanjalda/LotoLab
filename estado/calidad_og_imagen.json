@@ -1,0 +1,10 @@
+{
+ "motor": "calidad_og_imagen",
+ "firma": "— Control, Calidad tecnica de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "imagenes_distintas": 1,
+  "problemas": 0,
+  "por_imagen": []
+ }
+}

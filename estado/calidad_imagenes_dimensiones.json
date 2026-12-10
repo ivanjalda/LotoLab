@@ -1,0 +1,35 @@
+{
+ "motor": "calidad_imagenes_dimensiones",
+ "firma": "— Control, Calidad tecnica de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "imagenes": 31,
+  "sin_dimensiones": 7,
+  "top": [
+   [
+    "index.html",
+    2
+   ],
+   [
+    "aciertos.html",
+    1
+   ],
+   [
+    "hoy.html",
+    1
+   ],
+   [
+    "lottery-number-checker.html",
+    1
+   ],
+   [
+    "privacidad.html",
+    1
+   ],
+   [
+    "terminos.html",
+    1
+   ]
+  ]
+ }
+}

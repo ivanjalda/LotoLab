@@ -1,14 +1,8 @@
 {
  "motor": "web_correo_marca",
  "firma": "— Limite, Juego responsable y legal de LotoPulse",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "paginas_con_correo_personal": 3,
-  "ejemplos": [
-   "index.html",
-   "privacidad.html",
-   "terminos.html"
-  ],
-  "pendiente": "el dueno debe confirmar el correo de la marca (info@lotopulse.com)"
+  "paginas_con_correo_personal": 0
  }
 }

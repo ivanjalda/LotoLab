@@ -1,0 +1,29 @@
+{
+ "motor": "cro_checkout_friccion",
+ "firma": "— Premio, Jefe de conversion de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas": [
+   [
+    85,
+    "cuenta.html",
+    "no dice como cancelar"
+   ],
+   [
+    92,
+    "auth.html",
+    "sin enlace a privacidad junto al alta"
+   ],
+   [
+    100,
+    "index.html",
+    "sin fricciones evidentes"
+   ],
+   [
+    100,
+    "premium.html",
+    "sin fricciones evidentes"
+   ]
+  ]
+ }
+}

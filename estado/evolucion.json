@@ -1,242 +1,149 @@
 {
  "motor": "evolucion",
  "firma": "— Rueda, Aprendizaje y evolucion de LotoPulse",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "confianza": "baja",
   "reemplazos": [
    {
-    "motor": "datos_kpi",
-    "puntos": 30.0,
-    "ejecuciones": 2,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "datos_embudo_real",
-     "rol": "datos",
-     "ventas": true,
-     "desc": "Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos."
-    }
-   },
-   {
-    "motor": "datos_presupuesto_minutos",
-    "puntos": 30.0,
-    "ejecuciones": 2,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "datos_competencia_precios",
-     "rol": "datos",
-     "ventas": true,
-     "desc": "Compara la estructura de planes con los competidores publicos."
-    }
-   },
-   {
     "motor": "leg_enlaces_legales",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "cumplimiento_cambios_normativa",
-     "rol": "cumplimiento",
-     "ventas": false,
-     "desc": "Vigila cambios en las normas oficiales que afectan al negocio."
-    }
+    "propuesta_reemplazo": null
    },
    {
     "motor": "leg_frases_prohibidas",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "seo_titulos_arreglo",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad."
-    }
-   },
-   {
-    "motor": "loto_botes_contenido",
-    "puntos": 30.0,
-    "ejecuciones": 2,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "seo_migas_schema",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
-    }
-   },
-   {
-    "motor": "loto_no_prediccion",
-    "puntos": 30.0,
-    "ejecuciones": 2,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "seo_paginas_pais_ciudad",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Crea paginas de aterrizaje nuevas para huecos de busqueda con datos propios de la web."
-    }
-   },
-   {
-    "motor": "soc_calidad_filtro",
-    "puntos": 30.0,
-    "ejecuciones": 2,
-    "accion": "sustituir o bajar a semanal",
-    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
-    "propuesta_reemplazo": {
-     "id": "calidad_velocidad_real",
-     "rol": "calidad",
-     "ventas": false,
-     "desc": "Mide la velocidad real con PageSpeed (API gratuita) de las 10 paginas clave."
-    }
+    "propuesta_reemplazo": null
    },
    {
     "motor": "loto:base_loterias",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "cro_prueba_ab_real",
-     "rol": "conversion",
-     "ventas": true,
-     "desc": "Reparte variantes de titular y mide cual consigue mas altas con la analitica propia."
-    }
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
    },
    {
     "motor": "loto:cal_ancho_completo",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "cro_popup_salida",
-     "rol": "conversion",
-     "ventas": true,
-     "desc": "Propone un aviso de salida que ofrece el iman de captacion mas relevante a cada pagina."
-    }
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
    },
    {
     "motor": "loto:cal_aviso_azar",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "soc_mejor_hora",
-     "rol": "social",
-     "ventas": true,
-     "desc": "Aprende el mejor dia y hora de publicacion con los datos de viralidad y ajusta el calendario."
-    }
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
    },
    {
     "motor": "loto:cal_enlaces_rotos",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "soc_reciclaje_contenido",
-     "rol": "social",
-     "ventas": true,
-     "desc": "Reutiliza las piezas que mejor funcionaron cada 60 dias con un gancho nuevo."
-    }
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
    },
    {
     "motor": "loto:cal_h1_unico",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "soc_videos_cortos_guion_largo",
-     "rol": "social",
-     "ventas": true,
-     "desc": "Convierte las guias mas leidas en guiones de video de 3-5 minutos."
-    }
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:cal_i18n_paridad",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:cli_chat_faq",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:cli_chat_obligatorias",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:cli_competencia",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:cli_cta_paginas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:cli_embudo_clics",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:con_calendario",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:con_correo_borrador",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:con_legibilidad",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
+   },
+   {
+    "motor": "loto:con_noticias_frescas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": null
    }
   ],
-  "nuevos": [
-   {
-    "hueco": "el rol «calidad» tiene solo 1 motores",
-    "propuesta": {
-     "id": "calidad_contraste",
-     "rol": "calidad",
-     "ventas": false,
-     "desc": "Comprueba el contraste de colores de texto y fondo en las paginas clave."
-    }
-   },
-   {
-    "hueco": "el rol «captacion» tiene solo 2 motores",
-    "propuesta": {
-     "id": "captacion_directorios",
-     "rol": "captacion",
-     "ventas": true,
-     "desc": "Lista de directorios gratuitos del sector con el estado de alta de cada uno."
-    }
-   },
-   {
-    "hueco": "el rol «comunidad» tiene solo 2 motores",
-    "propuesta": {
-     "id": "com_respuestas_resenas",
-     "rol": "comunidad",
-     "ventas": true,
-     "desc": "Redacta respuestas a resenas recibidas para aprobar."
-    }
-   },
-   {
-    "hueco": "el rol «contenido» tiene solo 1 motores",
-    "propuesta": {
-     "id": "idiomas_nuevos",
-     "rol": "contenido",
-     "ventas": true,
-     "desc": "Propone el siguiente idioma a anadir segun demanda de busquedas."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "mail_segmentos",
-     "rol": "email",
-     "ventas": true,
-     "desc": "Propone segmentos de Brevo segun idioma, tema de interes y actividad."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "mail_pruebas_asunto",
-     "rol": "email",
-     "ventas": true,
-     "desc": "Compara asuntos de correo y recomienda el que mas abre."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "captacion_colaboradores",
-     "rol": "captacion",
-     "ventas": true,
-     "desc": "Busca cuentas y blogs pequenos del sector para proponer colaboraciones."
-    }
-   },
-   {
-    "hueco": "idea con impacto en ventas aun sin cubrir",
-    "propuesta": {
-     "id": "contenido_actualizacion",
-     "rol": "contenido",
-     "ventas": true,
-     "desc": "Reescribe las paginas mas antiguas con datos de este mes."
-    }
-   }
-  ],
+  "nuevos": [],
   "nota": "Solo propuestas. Ningun motor se borra ni se cambia solo; Claude y el dueno deciden."
  }
 }

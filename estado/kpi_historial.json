@@ -4,5 +4,11 @@
   "loterias_con_numeros": 3,
   "motores_existentes_ok": 64,
   "paginas_publicadas": 17
+ },
+ "2026-12-10": {
+  "noticias_ultimo_dia": 406,
+  "loterias_con_numeros": 3,
+  "motores_existentes_ok": 64,
+  "paginas_publicadas": 29
  }
 }

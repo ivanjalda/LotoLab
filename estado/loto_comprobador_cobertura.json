@@ -1,0 +1,19 @@
+{
+ "motor": "loto_comprobador_cobertura",
+ "firma": "— Bola, Editor de estadisticas de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas_comprobador": [
+   "aciertos.html",
+   "lottery-number-checker.html"
+  ],
+  "loterias_sin_comprobador": [
+   "es_primitiva",
+   "es_bonoloto",
+   "es_euromillones",
+   "es_elgordo",
+   "es_eurodreams",
+   "es_lototurf"
+  ]
+ }
+}

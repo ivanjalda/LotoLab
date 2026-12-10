@@ -1,83 +1,110 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Premio, Jefe de conversion de LotoPulse",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "top": [
    [
     "index.html",
-    2.71
+    4.19
    ],
    [
     "cuenta.html",
-    2.37
+    3.57
    ],
    [
     "privacidad.html",
-    2.19
+    3.33
    ],
    [
     "terminos.html",
-    2.19
+    3.33
    ],
    [
     "premium.html",
-    1.4
+    2.12
    ],
    [
     "hoy.html",
-    0.84
+    1.31
    ],
    [
     "aciertos.html",
-    0.52
+    0.58
    ],
    [
     "combinaciones.html",
-    0.48
+    0.55
+   ],
+   [
+    "bonoloto-statistics.html",
+    0.5
+   ],
+   [
+    "el-gordo-statistics.html",
+    0.5
+   ],
+   [
+    "estadisticas-bonoloto.html",
+    0.5
+   ],
+   [
+    "estadisticas-el-gordo.html",
+    0.5
+   ],
+   [
+    "estadisticas-eurodreams.html",
+    0.5
+   ],
+   [
+    "estadisticas-euromillones.html",
+    0.5
+   ],
+   [
+    "estadisticas-lototurf.html",
+    0.5
+   ],
+   [
+    "estadisticas-primitiva.html",
+    0.5
+   ],
+   [
+    "eurodreams-statistics.html",
+    0.5
+   ],
+   [
+    "euromillions-statistics.html",
+    0.5
+   ],
+   [
+    "la-primitiva-statistics.html",
+    0.5
+   ],
+   [
+    "lototurf-statistics.html",
+    0.5
    ],
    [
     "mega-millions-statistics.html",
-    0.48
+    0.44
    ],
    [
     "millionaire-for-life-statistics.html",
-    0.48
+    0.44
    ],
    [
     "powerball-statistics.html",
-    0.48
+    0.44
    ],
    [
     "estadisticas-mega-millions.html",
-    0.44
+    0.41
    ],
    [
     "estadisticas-millionaire-for-life.html",
-    0.44
-   ],
-   [
-    "estadisticas-powerball.html",
-    0.44
-   ],
-   [
-    "lottery-number-checker.html",
-    0.38
-   ],
-   [
-    "admin.html",
-    0.15
-   ],
-   [
-    "auth.html",
-    0.15
+    0.41
    ]
   ],
-  "con_autoridad_sin_cta": [
-   [
-    "admin.html",
-    0.15
-   ]
-  ]
+  "con_autoridad_sin_cta": []
  }
 }

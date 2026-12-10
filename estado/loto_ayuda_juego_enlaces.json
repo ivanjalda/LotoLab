@@ -1,0 +1,21 @@
+{
+ "motor": "loto_ayuda_juego_enlaces",
+ "firma": "— Limite, Juego responsable y legal de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas_con_numeros": 22,
+  "sin_ayuda": [],
+  "enlaces": [
+   [
+    "jugarbien.es",
+    "https://www.jugarbien.es/",
+    "sin comprobar"
+   ],
+   [
+    "ncpgambling.org",
+    "https://www.ncpgambling.org/help-treatment/",
+    200
+   ]
+  ]
+ }
+}

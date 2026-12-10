@@ -1,11 +1,41 @@
 {
  "motor": "loto_juego_responsable",
  "firma": "— Bombo, Especialista en loterias de LotoPulse",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
-  "paginas_con_loteria": 14,
-  "con_faltas": 3,
+  "paginas_con_loteria": 26,
+  "con_faltas": 9,
   "ejemplos": [
+   [
+    "estadisticas-bonoloto.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-el-gordo.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-eurodreams.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-euromillones.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-lototurf.html",
+    [
+     "no_prediccion"
+    ]
+   ],
    [
     "estadisticas-mega-millions.html",
     [
@@ -20,6 +50,12 @@
    ],
    [
     "estadisticas-powerball.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "estadisticas-primitiva.html",
     [
      "no_prediccion"
     ]

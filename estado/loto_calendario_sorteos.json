@@ -1,0 +1,50 @@
+{
+ "motor": "loto_calendario_sorteos",
+ "firma": "— Bola, Editor de estadisticas de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "semana": {
+   "lunes": [
+    "Powerball",
+    "Millionaire for Life",
+    "La Primitiva",
+    "Bonoloto",
+    "EuroDreams"
+   ],
+   "martes": [
+    "Mega Millions",
+    "Millionaire for Life",
+    "Bonoloto",
+    "Euromillones"
+   ],
+   "miercoles": [
+    "Powerball",
+    "Millionaire for Life",
+    "Bonoloto"
+   ],
+   "jueves": [
+    "Millionaire for Life",
+    "La Primitiva",
+    "Bonoloto",
+    "EuroDreams"
+   ],
+   "viernes": [
+    "Mega Millions",
+    "Millionaire for Life",
+    "Bonoloto",
+    "Euromillones"
+   ],
+   "sabado": [
+    "Powerball",
+    "Millionaire for Life",
+    "La Primitiva",
+    "Bonoloto"
+   ],
+   "domingo": [
+    "Millionaire for Life",
+    "El Gordo de la Primitiva",
+    "Lototurf"
+   ]
+  }
+ }
+}

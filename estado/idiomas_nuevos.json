@@ -1,0 +1,35 @@
+{
+ "motor": "idiomas_nuevos",
+ "firma": "— Bola, Editor de estadisticas de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "candidatos": [
+   {
+    "idioma": "fr",
+    "puntos": 4,
+    "paises": [
+     "Francia",
+     "Belgica",
+     "Luxemburgo",
+     "Suiza"
+    ]
+   },
+   {
+    "idioma": "de",
+    "puntos": 2,
+    "paises": [
+     "Austria",
+     "Suiza"
+    ]
+   },
+   {
+    "idioma": "pt",
+    "puntos": 1,
+    "paises": [
+     "Portugal"
+    ]
+   }
+  ],
+  "paginas_en_idioma_base": 17
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "motor": "calidad_contraste",
+ "firma": "— Control, Calidad tecnica de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "temas": 3,
+  "pares": 24,
+  "bajos": [
+   [
+    ":root",
+    "gold",
+    "#c99a1b",
+    "bg",
+    "#f5f7f6",
+    2.4
+   ],
+   [
+    ":root",
+    "gold",
+    "#c99a1b",
+    "bg",
+    "#f5f7f5",
+    2.4
+   ],
+   [
+    ":root",
+    "red",
+    "#d9455a",
+    "bg",
+    "#f5f7f5",
+    3.94
+   ],
+   [
+    ":root",
+    "gold",
+    "#c99a1b",
+    "panel",
+    "#ffffff",
+    2.59
+   ],
+   [
+    ":root",
+    "red",
+    "#d9455a",
+    "panel",
+    "#ffffff",
+    4.24
+   ]
+  ]
+ }
+}

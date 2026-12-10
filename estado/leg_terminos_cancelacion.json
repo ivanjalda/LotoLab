@@ -1,0 +1,47 @@
+{
+ "motor": "leg_terminos_cancelacion",
+ "firma": "— Limite, Juego responsable y legal de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas": [
+   "terminos.html"
+  ],
+  "comprobaciones": [
+   [
+    "Como cancelar",
+    "si"
+   ],
+   [
+    "Reembolsos o devoluciones",
+    "si"
+   ],
+   [
+    "Renovacion automatica o no",
+    "FALTA"
+   ],
+   [
+    "Cambios de precio con aviso",
+    "si"
+   ],
+   [
+    "Edad minima",
+    "si"
+   ],
+   [
+    "Ley aplicable o jurisdiccion",
+    "si"
+   ],
+   [
+    "Limitacion de responsabilidad",
+    "si"
+   ],
+   [
+    "Servicio informativo, no asesoria",
+    "si"
+   ]
+  ],
+  "faltan": [
+   "Renovacion automatica o no"
+  ]
+ }
+}

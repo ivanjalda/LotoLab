@@ -1,0 +1,71 @@
+{
+ "motor": "cro_prueba_ab_real",
+ "firma": "— Premio, Jefe de conversion de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "experimentos": [
+   {
+    "id": "ab-es-cuenta-html",
+    "pagina": "cuenta.html",
+    "idioma": "es",
+    "elemento": "titular",
+    "A": "Suscríbete gratis",
+    "B": "Suscríbete gratis: lo esencial, paso a paso",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-es-privacidad-html",
+    "pagina": "privacidad.html",
+    "idioma": "es",
+    "elemento": "titular",
+    "A": "Política de privacidad",
+    "B": "Política de privacidad: lo esencial, paso a paso",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-es-terminos-html",
+    "pagina": "terminos.html",
+    "idioma": "es",
+    "elemento": "titular",
+    "A": "Términos de uso",
+    "B": "Términos de uso: lo esencial, paso a paso",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-en-el-gordo-statistics-html",
+    "pagina": "el-gordo-statistics.html",
+    "idioma": "en",
+    "elemento": "titular",
+    "A": "El Gordo de la Primitiva statistics: most common and overdue numbers",
+    "B": "El Gordo de la Primitiva statistics",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-en-la-primitiva-statistics-html",
+    "pagina": "la-primitiva-statistics.html",
+    "idioma": "en",
+    "elemento": "titular",
+    "A": "La Primitiva statistics: most common and overdue numbers",
+    "B": "La Primitiva statistics",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   },
+   {
+    "id": "ab-en-euromillions-statistics-html",
+    "pagina": "euromillions-statistics.html",
+    "idioma": "en",
+    "elemento": "titular",
+    "A": "EuroMillions statistics: most common and overdue numbers",
+    "B": "EuroMillions statistics",
+    "metrica": "clic en el boton de conversion",
+    "muestra_minima_por_variante": 400
+   }
+  ],
+  "analitica_con_datos": false,
+  "clave": "876c5059769d"
+ }
+}

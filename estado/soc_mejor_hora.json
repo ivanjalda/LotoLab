@@ -1,0 +1,15 @@
+{
+ "motor": "soc_mejor_hora",
+ "firma": "— Sorteo, Redes sociales de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "publicaciones_medidas": 0,
+  "mejor_hora_utc": null,
+  "mejor_dia": null,
+  "horas_usadas": [
+   17,
+   23
+  ],
+  "clave": "f299660e76c8"
+ }
+}

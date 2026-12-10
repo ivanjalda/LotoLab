@@ -1,0 +1,51 @@
+{
+ "motor": "leg_privacidad_contenido",
+ "firma": "— Limite, Juego responsable y legal de LotoPulse",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas": [
+   "privacidad.html"
+  ],
+  "comprobaciones": [
+   [
+    "Quien es el responsable",
+    "si"
+   ],
+   [
+    "Finalidad del tratamiento",
+    "si"
+   ],
+   [
+    "Derechos de acceso y supresion",
+    "si"
+   ],
+   [
+    "Plazo de conservacion",
+    "si"
+   ],
+   [
+    "Terceros o proveedores",
+    "si"
+   ],
+   [
+    "Cookies o analitica",
+    "si"
+   ],
+   [
+    "Contacto para ejercer derechos",
+    "si"
+   ],
+   [
+    "Menores de edad",
+    "si"
+   ],
+   [
+    "Transferencias internacionales",
+    "FALTA"
+   ]
+  ],
+  "faltan": [
+   "Transferencias internacionales"
+  ]
+ }
+}
