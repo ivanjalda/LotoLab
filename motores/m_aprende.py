@@ -221,7 +221,9 @@ def informe_director(ctx):
     kpi = ((leer_json("estado/datos_kpi.json", {}) or {}).get("resultado") or {})
     l = []
     l.append("# Informe diario al Director — %s" % ctx.marca)
-    l.append("\n**Fecha:** %s · **De:** equipo %s · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno\n" % (hoy(), ctx.equipo))
+    l.append("\n**Fecha:** %s · **De:** equipo %s · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno" % (hoy(), ctx.equipo))
+    cn = conteo_motores(ctx.cfg, getattr(ctx, "activos", []))
+    l.append("**Motores:** %d reales (%d existentes + %d de la ola 80 + %d de la ola 150; %d de los nuevos son de ventas) · detalle en `MOTORES.md`\n" % (cn["total"], cn["existentes"], cn["ola80"], cn["ola150"], cn["ventas_nuevos"]))
     l.append("## 1. Ventas y clientes nuevos")
     hoyk, cam = kpi.get("hoy", {}), kpi.get("cambio_vs_ultimo", {})
     if hoyk:
@@ -275,9 +277,7 @@ def informe_director(ctx):
 
 
 # ------------------------------------------------------------------ MOTORES.md
-def escribir_motores_md(ctx, ids):
-    cfg = ctx.cfg
-    exist = cfg.get("existentes", [])
+def _ingest_lista(cfg):
     ingest = []
     for ad in cfg.get("adaptadores", []):
         d = leer_json(ad["archivo"], None) or {}
@@ -286,26 +286,45 @@ def escribir_motores_md(ctx, ids):
             lista = lista.get(k, []) if isinstance(lista, dict) else []
         for m in lista if isinstance(lista, list) else []:
             ingest.append((ad.get("prefijo", "") + str(m.get(ad["id"])), m.get(ad.get("nombre", "nombre")) or m.get(ad["id"]), m.get("area", ad.get("rol", "")), m.get("ok", True)))
-    nuevos = [i for i in ids]
+    return ingest
+
+
+def conteo_motores(cfg, ids):
+    """Cuenta los motores reales: existentes (scripts + adaptados) + nuevos (ola 80 y ola 150)."""
+    exist = len(cfg.get("existentes", [])) + len(_ingest_lista(cfg))
+    o150 = set(cfg.get("ola150", []))
+    n150 = sum(1 for i in ids if i in o150)
+    n80 = len(ids) - n150
+    ventas = sum(1 for i in ids if i in REGISTRO and REGISTRO[i]["ventas"])
+    return {"total": exist + len(ids), "existentes": exist, "ola80": n80, "ola150": n150, "ventas_nuevos": ventas, "ventas_ola150": sum(1 for i in ids if i in o150 and i in REGISTRO and REGISTRO[i]["ventas"])}
+
+
+def escribir_motores_md(ctx, ids):
+    cfg = ctx.cfg
+    exist = cfg.get("existentes", [])
+    ingest = _ingest_lista(cfg)
+    o150 = set(cfg.get("ola150", []))
+    nuevos = [i for i in ids if i not in o150] + [i for i in ids if i in o150]
+    cn = conteo_motores(cfg, ids)
     ventas = sum(1 for i in nuevos if REGISTRO[i]["ventas"])
     total = len(exist) + len(ingest) + len(nuevos)
     L = ["# Motores de %s — equipo %s" % (cfg["marca"], cfg.get("equipo", "")), "",
          "Informa cada dia a **ALTAIR** (Direccion de Producto, Contenido y Portafolio) con `INFORME_AL_DIRECTOR.md`. Todo queda dentro de este negocio.", "",
-         "**Resumen:** %d motores reales = %d que ya existian + %d nuevos (de ellos %d impulsan ventas o captacion de clientes, %d%%)." % (
-             total, len(exist) + len(ingest), len(nuevos), ventas, round(100 * ventas / max(1, len(nuevos))))]
+         "**Resumen:** %d motores reales = %d que ya existian + %d de la ola 80 + %d de la ola 150 (de los %d nuevos, %d impulsan ventas o captacion de clientes, %d%%; de la ola 150: %d)." % (
+             total, len(exist) + len(ingest), cn["ola80"], cn["ola150"], len(nuevos), ventas, round(100 * ventas / max(1, len(nuevos))), cn["ventas_ola150"])]
     L += ["", "Todos los motores nuevos corren en una sola vuelta diaria (`motores/ejecutar.py`, flujo `motores80.yml`), en paralelo y con tope de tiempo. Los que usan IA gratuita (Gemini, Groq, OpenRouter, Cloudflare) se reparten por dias de la semana y, sin claves, usan plantillas propias con datos reales de la web. Los cambios en la web solo son aditivos y pasan una puerta de calidad que revierte lo que falle; precios, pagos, correos a clientes y publicaciones en redes solo son propuestas.", "",
           "## Equipo", "", "| Rol | Responsable | Que hace |", "|---|---|---|"]
     for rid, desc in ROLES_DEF.items():
         r = (cfg.get("roles") or {}).get(rid)
         if r and any(REGISTRO[i]["rol"] == rid for i in nuevos):
             L.append("| %s | **%s** (%s) | %s |" % (rid, r["nombre"], r["cargo"], desc))
-    L += ["", "## Motores nuevos (%d)" % len(nuevos), "", "| # | Motor | Rol | Que hace | Datos | Frecuencia | Ventas | Cambia la web | Estado |", "|---|---|---|---|---|---|---|---|---|"]
+    L += ["", "## Motores nuevos (%d: ola 80 + ola 150)" % len(nuevos), "", "| # | Motor | Ola | Rol | Que hace | Datos | Frecuencia | Ventas | Cambia la web | Estado |", "|---|---|---|---|---|---|---|---|---|---|"]
     for n, i in enumerate(nuevos, 1):
         m = REGISTRO[i]
         h = _hist(i)
         est = "operativo" if h and h[-1].get("ok") else ("con fallo" if h else "nuevo")
         r = (cfg.get("roles") or {}).get(m["rol"], {"nombre": m["rol"]})
-        L.append("| %d | `%s` | %s | %s | %s | %s | %s | %s | %s |" % (n, i, r["nombre"], m["desc"], m["fuente"] + (" + IA gratuita" if m["ia"] else ""),
+        L.append("| %d | `%s` | %s | %s | %s | %s | %s | %s | %s | %s |" % (n, i, "150" if i in o150 else "80", r["nombre"], m["desc"], m["fuente"] + (" + IA gratuita" if m["ia"] else ""),
                  "diario" if m["freq"] == "diario" else "semanal", "si" if m["ventas"] else "", "si (aditivo)" if m["aplica"] else "no (propuesta/estado)", est))
     L += ["", "## Motores que ya existian (%d)" % (len(exist) + len(ingest)), "", "| # | Motor | Archivo | Estado |", "|---|---|---|---|"]
     k = 0

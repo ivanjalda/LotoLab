@@ -22,7 +22,7 @@ sys.path.insert(0, AQUI)
 import nucleo  # noqa: E402
 from nucleo import FUNCIONES, REGISTRO, Ctx, escribir_texto, guardar_json, hoy, leer_json, leer_texto  # noqa: E402
 
-MODULOS = ["m_seo", "m_ventas", "m_datos", "m_cumplimiento", "m_negocio", "m_aprende"]
+MODULOS = ["m_seo", "m_ventas", "m_datos", "m_cumplimiento", "m_negocio", "m_ola_seo", "m_ola_cro", "m_ola_leg", "m_loto150", "m_aprende"]
 FINALES = ["aprendizaje", "evolucion", "informe_director"]
 PRESUPUESTO_S = 600
 
