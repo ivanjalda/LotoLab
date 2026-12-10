@@ -270,7 +270,7 @@ def _legal(ctx):
     rotos = set()
     for p in ctx["paginas"]:
         for h in re.findall(r'href="(/(?:privacidad|terminos|privacy|terms)[^"#]*)"', ctx["leer"](p)):
-            if not os.path.exists(os.path.join(ctx["base"], h.lstrip("/"))):
+            if not os.path.exists(os.path.join(ctx["base"], h.split("?")[0].lstrip("/"))):
                 rotos.add(h)
     if rotos:
         problemas.append("enlaces rotos: " + ", ".join(sorted(rotos)))
