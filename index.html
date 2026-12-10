@@ -463,6 +463,7 @@ var T = {
     warn_small_main:"Muestra pequeña para los números principales ({n} sorteos): interpretar con cautela.",
     warn_small_bonus:"Muestra pequeña para {b} ({n} sorteos desde el último cambio de reglas): interpretar con cautela.",
     loading:"Cargando datos…", load_error:"No se pudieron cargar los datos. Inténtalo más tarde.",
+    more_combos_cta:"Todas las combinaciones de cada sorteo y alertas, con Premium",
     stripe_lock_title:"Combinaciones Estadísticas Pro",
     stripe_lock_text:"Desbloquea al instante las 5 combinaciones avanzadas y optimizadas para el próximo sorteo con Stripe por solo 1,99 €.",
     stripe_btn:"Desbloquear por 1,99 €",
@@ -536,6 +537,7 @@ var T = {
     warn_small_main:"Small sample for the main numbers ({n} draws): read with caution.",
     warn_small_bonus:"Small sample for {b} ({n} draws since the last rule change): read with caution.",
     loading:"Loading data…", load_error:"Data could not be loaded. Please try again later.",
+    more_combos_cta:"Every combination for each draw, plus alerts, with Premium",
     stripe_lock_title:"Pro Statistical Combinations",
     stripe_lock_text:"Instantly unlock the 5 advanced and optimized combinations for the next draw with Stripe for only €1.99.",
     stripe_btn:"Unlock for €1.99",
@@ -713,21 +715,17 @@ function unlockCombinations() {
 }
 
 function stripePayHtml(lang) {
-  var t = T[lang];
-  if (isUnlocked) return '';
-  return '<div class="stripe-pay-box">' +
-    '<h3>🔒 ' + t.stripe_lock_title + '</h3>' +
-    '<p>' + t.stripe_lock_text + '</p>' +
-    '<div class="price-tag">1,99 €</div>' +
-    '<button class="btn" onclick="unlockCombinations()">' + t.stripe_btn + '</button>' +
-    '</div>';
+  // Antes: caja «Desbloquear por 1,99 €» sin enlace de pago real que difuminaba los números
+  // (y rompía la portada si faltaba el idioma). Las 5 combinaciones son gratis (MEJORAS.md);
+  // aquí solo se invita a Premium, sin precio inventado.
+  var t = T[lang] || T[window.lang] || T.en;
+  return '<p class="note" style="margin:10px 0 0"><a href="premium.html">' + t.more_combos_cta + ' →</a></p>';
 }
 
 function comboRows(combos, lang) {
   var h = "";
-  var blurClass = isUnlocked ? "unlocked-combos" : "blur-combos";
   for (var i = 0; i < combos.length; i++) {
-    h += '<div class="combo ' + blurClass + ' combo-content">' + balls(combos[i].main, combos[i].bonus) + '</div>';
+    h += '<div class="combo combo-content">' + balls(combos[i].main, combos[i].bonus) + '</div>';
   }
   return h + stripePayHtml(lang);
 }
@@ -1645,12 +1643,11 @@ function genNumbers(kind, count, nowMs) {
 }
 function ballsX(main, extra, small, lang) {
   var h = balls(main, null), i;
-  var blurClass = isUnlocked ? "unlocked-combos" : "blur-combos";
   var extraHtml = "";
   for (i = 0; i < extra.length; i++) {
     extraHtml += '<span class="ball b">' + (small ? String(extra[i]) : pad(extra[i])) + '</span>';
   }
-  return '<div class="' + blurClass + ' combo-content" style="display:inline-flex; align-items:center; flex-wrap:wrap;">' + h + extraHtml + '</div>' + stripePayHtml(lang);
+  return '<div class="combo-content" style="display:inline-flex; align-items:center; flex-wrap:wrap;">' + h + extraHtml + '</div>';
 }
 function esCombosHtml(id, lang, nowMs) {
   var sp = ESINFO[id], cs = genCombos(id, 5, nowMs), i, h = "";
@@ -1706,12 +1703,11 @@ function eurShort(x, lang) { return x >= 1e6 ? fmtNum(Math.round(x / 1e5) / 10, 
 function ballsE(main, extras, groups, lang) {
   var h = balls(main, null), i, g, small = {};
   for (g = 0; g < groups.length; g++) for (i = 0; i < groups[g].idx.length; i++) small[groups[g].idx[i]] = groups[g].hi <= 9;
-  var blurClass = isUnlocked ? "unlocked-combos" : "blur-combos";
   var extraHtml = "";
   for (i = 0; i < extras.length; i++) {
     extraHtml += '<span class="ball b">' + (small[i] ? String(extras[i]) : pad(extras[i])) + '</span>';
   }
-  return '<div class="' + blurClass + ' combo-content" style="display:inline-flex; align-items:center; flex-wrap:wrap;">' + h + extraHtml + '</div>' + stripePayHtml(lang);
+  return '<div class="combo-content" style="display:inline-flex; align-items:center; flex-wrap:wrap;">' + h + extraHtml + '</div>';
 }
 function stratName(j, id, lang) {
   var s = (j.learn && j.learn.strategies) || [], i;
