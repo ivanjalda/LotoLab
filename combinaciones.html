@@ -59,7 +59,7 @@ main{width:100%;padding:26px 24px 48px}
 </header>
 <section class="hero">
 <h1 data-i="h1">Todas las combinaciones de cada sorteo</h1>
-<p data-i="hp">Hasta 25 combinaciones por sorteo, elegidas al azar dentro de los filtros del análisis histórico. Función Premium.</p>
+<p data-i="hp">Hasta 25 combinaciones por sorteo de EE. UU. y las 5 de cada lotería de España, elegidas al azar dentro de los filtros del análisis histórico. Función Premium.</p>
 </section>
 <main>
 <div id="lock" class="lock hide">
@@ -78,8 +78,8 @@ import {getAuth,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.
 import {getFirestore,doc,getDoc} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 const cfg={apiKey:"AIzaSyBgkg3PsFgZhSS7hc2kBTomwRT54Ab51lU",authDomain:"lotopulse.firebaseapp.com",projectId:"lotopulse",storageBucket:"lotopulse.firebasestorage.app",messagingSenderId:"362842576324",appId:"1:362842576324:web:532f1bab8b2bd998cd4091"};
 const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
-const T={es:{h1:"Todas las combinaciones de cada sorteo",hp:"Hasta 25 combinaciones por sorteo, elegidas al azar dentro de los filtros del análisis histórico. Función Premium.",lt:"Función Premium",lg:"Ver Premium",la:"Mi cuenta",out:"Crea una cuenta gratis para ver tu plan. Las combinaciones completas son parte de Premium (lista de espera abierta, no se cobra nada ahora).",free:"Con la cuenta gratis ves una combinación por sorteo en la portada. Premium incluye todas las de cada sorteo (lista de espera abierta, no se cobra nada ahora).",load:"Cargando…",none:"Aún no hay combinaciones. Vuelve mañana.",csv:"Descargar CSV",draw:"Para el sorteo del",based:"según",hist:"sorteos históricos",first:"gratis",err:"No se pudieron cargar las combinaciones. Inténtalo de nuevo.",n:"LotoPulse es información estadística, no una predicción. Los números se eligen al azar dentro de filtros (equilibrio de pares e impares, bajos y altos, suma habitual, sin números seguidos). La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad."},
-en:{h1:"Every combination for each draw",hp:"Up to 25 combinations per draw, picked at random within the filters of the historical analysis. Premium feature.",lt:"Premium feature",lg:"See Premium",la:"My account",out:"Create a free account to see your plan. The full list of combinations is part of Premium (waitlist open, nothing is charged now).",free:"With the free account you see one combination per draw on the home page. Premium includes every combination for each draw (waitlist open, nothing is charged now).",load:"Loading…",none:"No combinations yet. Come back tomorrow.",csv:"Download CSV",draw:"For the draw on",based:"based on",hist:"historical draws",first:"free",err:"Could not load the combinations. Please try again.",n:"LotoPulse is statistical information, not a prediction. Numbers are picked at random within filters (even/odd balance, low and high, usual sum, no consecutive numbers). Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly."}};
+const T={es:{h1:"Todas las combinaciones de cada sorteo",hp:"Hasta 25 combinaciones por sorteo de EE. UU. y las 5 de cada lotería de España, elegidas al azar dentro de los filtros del análisis histórico. Función Premium.",lt:"Función Premium",lg:"Ver Premium",la:"Mi cuenta",out:"Crea una cuenta gratis para ver tu plan. Las combinaciones completas son parte de Premium (lista de espera abierta, no se cobra nada ahora).",free:"Con la cuenta gratis ves una combinación por sorteo en la portada. Premium incluye todas las de cada sorteo (lista de espera abierta, no se cobra nada ahora).",load:"Cargando…",none:"Aún no hay combinaciones. Vuelve mañana.",csv:"Descargar CSV",draw:"Para el sorteo del",based:"según",hist:"sorteos históricos",first:"gratis",err:"No se pudieron cargar las combinaciones. Inténtalo de nuevo.",n:"LotoPulse es información estadística, no una predicción. Los números se eligen al azar dentro de filtros (equilibrio de pares e impares, bajos y altos, suma habitual, sin números seguidos). La lotería es un juego de azar: ninguna combinación aumenta la probabilidad de ganar. Solo mayores de 18 años. Juega con responsabilidad."},
+en:{h1:"Every combination for each draw",hp:"Up to 25 combinations per US draw and the 5 for each Spanish lottery, picked at random within the filters of the historical analysis. Premium feature.",lt:"Premium feature",lg:"See Premium",la:"My account",out:"Create a free account to see your plan. The full list of combinations is part of Premium (waitlist open, nothing is charged now).",free:"With the free account you see one combination per draw on the home page. Premium includes every combination for each draw (waitlist open, nothing is charged now).",load:"Loading…",none:"No combinations yet. Come back tomorrow.",csv:"Download CSV",draw:"For the draw on",based:"based on",hist:"historical draws",first:"free",err:"Could not load the combinations. Please try again.",n:"LotoPulse is statistical information, not a prediction. Numbers are picked at random within filters (even/odd balance, low and high, usual sum, no consecutive numbers). Lottery is a game of chance: no combination increases the probability of winning. 18+ only. Play responsibly."}};
 let L=((navigator.language||"es").slice(0,2)==="en")?"en":"es";
 try{const s=localStorage.getItem("lp_lang");if(s==="es"||s==="en")L=s}catch(e){}
 const $=id=>document.getElementById(id);
@@ -102,6 +102,7 @@ const d=document.createElement("div");d.className="combo";
 const x=document.createElement("span");x.className="idx";x.textContent=String(i+1);d.appendChild(x);
 c.main.forEach(n=>{const b=document.createElement("span");b.className="n";b.textContent=n;d.appendChild(b)});
 if(c.bonus!==null&&c.bonus!==undefined){const b=document.createElement("span");b.className="n b";b.textContent=c.bonus;d.appendChild(b)}
+(c.extras||[]).forEach(n=>{const b=document.createElement("span");b.className="n b";b.textContent=n;d.appendChild(b)});
 if(i<5){const f=document.createElement("span");f.className="free";f.textContent=T[L].first;d.appendChild(f)}
 g.appendChild(d)});
 s.appendChild(g);box.appendChild(s)});
@@ -115,14 +116,16 @@ const head=["loteria","sorteo","combinacion"];for(let i=1;i<=mx;i++)head.push("n
 const rows=[head.map(q).join(",")];
 ids.forEach(id=>{const v=DATA.lotteries[id];v.combos.forEach((c,i)=>{
 const r=[v.name,v.for_draw,i+1];for(let k=0;k<mx;k++)r.push(k<c.main.length?c.main[k]:"");
-r.push(c.bonus===null||c.bonus===undefined?"":c.bonus);rows.push(r.map(q).join(","))})});
+r.push((c.extras&&c.extras.length)?c.extras.join(" "):(c.bonus===null||c.bonus===undefined?"":c.bonus));rows.push(r.map(q).join(","))})});
 const blob=new Blob(["﻿"+rows.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"});
 const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="lotopulse-combinaciones-"+new Date().toISOString().slice(0,10)+".csv";
 document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 function paint(){document.documentElement.lang=L;document.querySelectorAll("[data-i]").forEach(e=>{const k=e.dataset.i;if(T[L][k])e.textContent=T[L][k]});$("lang").textContent=L==="es"?"EN":"ES";lockMsg();draw()}
 $("lang").onclick=()=>{L=L==="es"?"en":"es";try{localStorage.setItem("lp_lang",L)}catch(e){}paint()};
 function show(state){STATE=state;const prem=state==="prem";$("lock").classList.toggle("hide",prem||state==="load");$("list").classList.toggle("hide",!prem);paint()}
-async function load(){try{const r=await fetch("/data/premium_combos.json?v="+Date.now());if(!r.ok)throw 0;DATA=await r.json()}catch(e){DATA=null;STATE="err"}draw()}
+async function load(){try{const r=await fetch("/data/premium_combos.json?v="+Date.now());if(!r.ok)throw 0;DATA=await r.json()}catch(e){DATA=null;STATE="err"}
+if(DATA){DATA.lotteries=DATA.lotteries||{};const ES=["es_primitiva","es_bonoloto","es_euromillones","es_elgordo","es_eurodreams","es_lototurf"];const got=await Promise.all(ES.map(async id=>{try{const r2=await fetch("/data/"+id+".json?v="+Date.now());if(!r2.ok)return null;const j=await r2.json();const g=j.suggest;if(!g||!g.combos||!g.combos.length)return null;return [id,{name:j.name,for_draw:g.for_draw,based_on_draws:j.draws_used,combos:g.combos.map(c=>({main:c.main,bonus:null,extras:c.extras||[]}))}]}catch(e){return null}}));got.forEach(x=>{if(x)DATA.lotteries[x[0]]=x[1]})}
+draw()}
 paint();
 onAuthStateChanged(auth,async u=>{
 if(!u){show("out");return}
