@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "competidores_leidos": 3,
   "nuestro": {
     "parejas": true,
@@ -90,6 +90,11 @@
     },
     {
       "fecha": "2026-12-09",
+      "leidos": 3,
+      "huecos": []
+    },
+    {
+      "fecha": "2026-12-10",
       "leidos": 3,
       "huecos": []
     }
