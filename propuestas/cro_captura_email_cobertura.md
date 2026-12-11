@@ -1,6 +1,6 @@
 # Guias sin captura de contactos
 
-> Motor `cro_captura_email_cobertura` · LotoPulse · 2026-12-10
+> Motor `cro_captura_email_cobertura` · LotoPulse · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Anadir al final de cada guia un bloque de alta gratuita (aviso de cambios oficiales, lista de pasos) con casilla de consentimiento y enlace a privacidad.

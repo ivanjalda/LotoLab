@@ -1,6 +1,6 @@
 # Titulos por acortar o ampliar
 
-> Motor `seo_titulos_arreglo` · LotoPulse · 2026-12-10
+> Motor `seo_titulos_arreglo` · LotoPulse · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Titulos largos (se cortan en Google a unos 60-65 caracteres):

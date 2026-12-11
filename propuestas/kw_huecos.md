@@ -1,6 +1,6 @@
 # Paginas nuevas por crear (huecos de busqueda)
 
-> Motor `kw_huecos` · LotoPulse · 2026-12-10
+> Motor `kw_huecos` · LotoPulse · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Busquedas que la web todavia no responde con una pagina propia (ordenadas por prioridad del negocio):

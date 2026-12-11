@@ -1,7 +1,7 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Azar, Datos y fiabilidad de LotoPulse",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "flujos": {
    "director-yarvis.yml": {
@@ -19,50 +19,50 @@
     "ejecuciones": 30,
     "exitos": 27,
     "fiabilidad": 0.9,
-    "seg_medio": 124.8,
+    "seg_medio": 124.9,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.73
+    "ejec_por_dia": 1.7
    },
    "mantenimiento.yml": {
     "nombre": "Mantenimiento LotoLab",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 32.1,
+    "seg_medio": 32.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.93
+    "ejec_por_dia": 2.75
    },
    "mejora.yml": {
     "nombre": "Mejora diaria LotoPulse",
-    "ejecuciones": 13,
-    "exitos": 13,
+    "ejecuciones": 14,
+    "exitos": 14,
     "fiabilidad": 1.0,
-    "seg_medio": 14.5,
+    "seg_medio": 14.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.2
+    "ejec_por_dia": 1.18
    },
    "motores.yml": {
     "nombre": "Motores de LotoPulse (diario)",
-    "ejecuciones": 2,
-    "exitos": 2,
+    "ejecuciones": 3,
+    "exitos": 3,
     "fiabilidad": 1.0,
-    "seg_medio": 17.0,
+    "seg_medio": 15.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.77
+    "ejec_por_dia": 1.36
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 1,
-    "exitos": 1,
+    "ejecuciones": 2,
+    "exitos": 2,
     "fiabilidad": 1.0,
-    "seg_medio": 17.0,
+    "seg_medio": 55.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.0
+    "ejec_por_dia": 2.0
    },
    "probar_fuentes.yml": {
     "nombre": "Probar fuentes oficiales",
@@ -86,27 +86,25 @@
    },
    "suscriptores.yml": {
     "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
-    "ejecuciones": 4,
-    "exitos": 3,
-    "fiabilidad": 0.75,
-    "seg_medio": 15.8,
+    "ejecuciones": 5,
+    "exitos": 4,
+    "fiabilidad": 0.8,
+    "seg_medio": 14.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 3.11
+    "ejec_por_dia": 2.11
    },
    "viralidad.yml": {
     "nombre": "Motor de viralidad (diario)",
-    "ejecuciones": 2,
-    "exitos": 2,
+    "ejecuciones": 3,
+    "exitos": 3,
     "fiabilidad": 1.0,
-    "seg_medio": 12.5,
+    "seg_medio": 12.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.83
+    "ejec_por_dia": 1.38
    }
   },
-  "con_problemas": [
-   "suscriptores.yml"
-  ]
+  "con_problemas": []
  }
 }

@@ -1,6 +1,6 @@
 # Probabilidad del premio mayor: datos frente a paginas
 
-> Motor `loto_probabilidades_oficiales` · LotoPulse · 2026-12-10
+> Motor `loto_probabilidades_oficiales` · LotoPulse · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 La cifra se calcula con la combinatoria de las reglas de `data/*.json` (numeros principales y, si forman parte del premio mayor, bola extra, estrellas, numero clave, numero sueno o caballo).

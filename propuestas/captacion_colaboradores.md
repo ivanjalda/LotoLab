@@ -1,6 +1,6 @@
 # Colaboradores y enlaces (guia de busqueda y mensaje)
 
-> Motor `captacion_colaboradores` · LotoPulse · 2026-12-10
+> Motor `captacion_colaboradores` · LotoPulse · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ### blogs de estadistica y probabilidad

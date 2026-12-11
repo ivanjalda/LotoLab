@@ -189,7 +189,7 @@ Todos los motores nuevos corren en una sola vuelta diaria (`motores/ejecutar.py`
 | 58 | Estado de las fuentes de datos (recuperacion) | `scripts/motores_lib` | operativo |
 | 59 | Huecos abiertos frente a la competencia (clientes) | `scripts/motores_lib` | operativo |
 | 60 | Salud de la cola de publicaciones en redes (retencion) | `scripts/motores_lib` | avisa de un hallazgo |
-| 61 | Privacidad, terminos y correo de contacto coherentes (clientes) | `scripts/motores_lib` | avisa de un hallazgo |
+| 61 | Privacidad, terminos y correo de contacto coherentes (clientes) | `scripts/motores_lib` | operativo |
 | 62 | Escaner de promesas prohibidas (textos y paginas) (contenidos) | `scripts/motores_lib` | operativo |
 | 63 | Aviso +18 y no-prediccion en cada publicacion (redes) | `scripts/motores_lib` | operativo |
 | 64 | Longitud frente a limites de cada red (redes) | `scripts/motores_lib` | avisa de un hallazgo |

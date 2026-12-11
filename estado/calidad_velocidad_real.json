@@ -1,12 +1,16 @@
 {
  "motor": "calidad_velocidad_real",
  "firma": "— Control, Calidad tecnica de LotoPulse",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "medidas": {
    "https://lotopulse.com/": [
     {
      "f": "2026-12-10",
+     "error": 429
+    },
+    {
+     "f": "2026-12-11",
      "error": 429
     }
    ],
@@ -19,6 +23,18 @@
    "https://lotopulse.com/estadisticas-primitiva.html": [
     {
      "f": "2026-12-10",
+     "error": 429
+    }
+   ],
+   "https://lotopulse.com/estadisticas-euromillones.html": [
+    {
+     "f": "2026-12-11",
+     "error": 429
+    }
+   ],
+   "https://lotopulse.com/el-gordo-statistics.html": [
+    {
+     "f": "2026-12-11",
      "error": 429
     }
    ]

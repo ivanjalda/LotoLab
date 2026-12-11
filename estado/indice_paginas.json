@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "total": 29,
  "vistas": {
   "aciertos.html": "2026-12-09",
@@ -51,11 +51,11 @@
   "estadisticas-primitiva.html": "460515e5",
   "eurodreams-statistics.html": "b1af81dc",
   "euromillions-statistics.html": "da84abd1",
-  "hoy.html": "8c5bde4d",
+  "hoy.html": "9f78fd95",
   "index.html": "95a38e0f",
   "la-primitiva-statistics.html": "f968c6f2",
   "lototurf-statistics.html": "40bffa90",
-  "lottery-number-checker.html": "e853229f",
+  "lottery-number-checker.html": "55a750c0",
   "mega-millions-statistics.html": "0704ac8a",
   "millionaire-for-life-statistics.html": "a8e3f193",
   "powerball-statistics.html": "83f4525f",
@@ -63,20 +63,7 @@
   "privacidad.html": "321c0953",
   "terminos.html": "c5ba9668"
  },
- "nuevas_hoy": [
-  "bonoloto-statistics.html",
-  "el-gordo-statistics.html",
-  "estadisticas-bonoloto.html",
-  "estadisticas-el-gordo.html",
-  "estadisticas-eurodreams.html",
-  "estadisticas-euromillones.html",
-  "estadisticas-lototurf.html",
-  "estadisticas-primitiva.html",
-  "eurodreams-statistics.html",
-  "euromillions-statistics.html",
-  "la-primitiva-statistics.html",
-  "lototurf-statistics.html"
- ],
+ "nuevas_hoy": [],
  "borradas_hoy": [],
  "nuevas_7d": [
   "bonoloto-statistics.html",

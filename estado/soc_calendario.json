@@ -1,12 +1,12 @@
 {
  "motor": "soc_calendario",
  "firma": "— Sorteo, Redes sociales de LotoPulse",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "entradas": 30,
   "calendario": [
    {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Crea tu cuenta gratis · LotoPulse",
@@ -17,7 +17,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "canal": "facebook",
     "idioma": "en",
     "tema": "La Primitiva Statistics: Hot and Overdue Numbers",
@@ -28,7 +28,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "canal": "telegram",
     "idioma": "es",
     "tema": "Estadísticas de Euromillones: atrasados",
@@ -39,7 +39,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-15",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "Powerball Statistics: Hot and Overdue Numbers",
@@ -50,7 +50,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Historial de aciertos del análisis",
@@ -61,7 +61,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Bonoloto Statistics: Hot and Overdue Numbers",
@@ -72,18 +72,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "canal": "telegram",
     "idioma": "es",
-    "tema": "Números de hoy miércoles, 9 de diciembre de 2026",
-    "gancho": "Si te pasa esto, lee: Números de hoy miércoles, 9 de diciembre de 2026",
+    "tema": "Números de hoy jueves, 10 de diciembre de 2026",
+    "gancho": "Si te pasa esto, lee: Números de hoy jueves, 10 de diciembre de 2026",
     "formato": "mensaje corto con enlace; el canal es del propio negocio",
     "enlace": "https://lotopulse.com/hoy.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
     "visual": "foto de aspecto real con el logo de LotoPulse; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "EuroMillions Statistics: Hot and Overdue Numbers",
@@ -94,7 +94,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Estadísticas de Mega Millions: atrasados",
@@ -105,7 +105,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Did I Win? Powerball & Mega Millions Number Checker",
@@ -116,7 +116,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "canal": "telegram",
     "idioma": "es",
     "tema": "Política de privacidad",
@@ -127,7 +127,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "Mega Millions Statistics: Hot and Overdue Numbers",
@@ -138,7 +138,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Estadísticas de EuroDreams: atrasados",
@@ -149,7 +149,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "canal": "facebook",
     "idioma": "en",
     "tema": "EuroDreams Statistics: Hot and Overdue Numbers",
@@ -160,7 +160,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "canal": "telegram",
     "idioma": "es",
     "tema": "Todas las combinaciones · LotoPulse Premium",
@@ -171,7 +171,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "El Gordo de la Primitiva Statistics: Hot and Overdue Numbers",
@@ -182,7 +182,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Estadísticas de El Gordo de la Primitiva: atrasados",
@@ -193,7 +193,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Millionaire for Life Statistics: Hot and Overdue Numbers",
@@ -204,7 +204,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "canal": "telegram",
     "idioma": "es",
     "tema": "Estadísticas de Millionaire for Life: atrasados",
@@ -215,7 +215,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "Lototurf Statistics: Hot and Overdue Numbers",
@@ -226,18 +226,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Términos de uso",
     "gancho": "Antes de decidir, mira esto: Términos de uso",
     "formato": "carrusel de 5-7 laminas 1080x1350 o reel de 20 s, fotos de aspecto real y logo de la marca en todas",
-    "enlace": "https://lotopulse.com/terminos.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://lotopulse.com/terminos.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de LotoPulse; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "canal": "facebook",
     "idioma": "en",
     "tema": "La Primitiva Statistics: Hot and Overdue Numbers",
@@ -248,7 +248,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-02",
+    "fecha": "2027-01-03",
     "canal": "telegram",
     "idioma": "es",
     "tema": "Estadísticas de Lototurf: atrasados",
@@ -259,7 +259,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-03",
+    "fecha": "2027-01-04",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "Powerball Statistics: Hot and Overdue Numbers",
@@ -270,7 +270,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-04",
+    "fecha": "2027-01-05",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Panel privado · LotoPulse",
@@ -281,7 +281,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-05",
+    "fecha": "2027-01-06",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Bonoloto Statistics: Hot and Overdue Numbers",
@@ -292,7 +292,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-06",
+    "fecha": "2027-01-07",
     "canal": "telegram",
     "idioma": "es",
     "tema": "Estadísticas de La Primitiva: atrasados",
@@ -303,7 +303,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-07",
+    "fecha": "2027-01-08",
     "canal": "pinterest",
     "idioma": "en",
     "tema": "EuroMillions Statistics: Hot and Overdue Numbers",
@@ -314,7 +314,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-08",
+    "fecha": "2027-01-09",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Estadísticas de Powerball: atrasados",
@@ -325,7 +325,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-09",
+    "fecha": "2027-01-10",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Did I Win? Powerball & Mega Millions Number Checker",
