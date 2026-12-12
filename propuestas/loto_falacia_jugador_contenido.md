@@ -1,6 +1,6 @@
 # Explicacion de calientes, frios y atrasados
 
-> Motor `loto_falacia_jugador_contenido` · LotoPulse · 2026-12-11
+> Motor `loto_falacia_jugador_contenido` · LotoPulse · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas que muestran estos conceptos sin explicarlos: ninguna. Con explicacion: 19.

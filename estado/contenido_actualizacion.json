@@ -1,13 +1,13 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Bola, Editor de estadisticas de LotoPulse",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "con_fecha": 20,
   "cola": [
    {
     "ruta": "index.html",
-    "edad_dias": 24,
+    "edad_dias": 25,
     "entrantes": 27,
     "fecha": "2026-11-17"
    },
@@ -15,115 +15,115 @@
     "ruta": "lototurf-statistics.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
-    "ruta": "la-primitiva-statistics.html",
+    "ruta": "euromillions-statistics.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "eurodreams-statistics.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
-   },
-   {
-    "ruta": "estadisticas-primitiva.html",
-    "edad_dias": 1,
-    "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-lototurf.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
+   },
+   {
+    "ruta": "estadisticas-euromillones.html",
+    "edad_dias": 1,
+    "entrantes": 7,
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-eurodreams.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-el-gordo.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-bonoloto.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "el-gordo-statistics.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "bonoloto-statistics.html",
     "edad_dias": 1,
     "entrantes": 7,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "powerball-statistics.html",
     "edad_dias": 1,
     "entrantes": 5,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "millionaire-for-life-statistics.html",
     "edad_dias": 1,
     "entrantes": 5,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "mega-millions-statistics.html",
     "edad_dias": 1,
     "entrantes": 5,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-powerball.html",
     "edad_dias": 1,
     "entrantes": 4,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-millionaire-for-life.html",
     "edad_dias": 1,
     "entrantes": 4,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "estadisticas-mega-millions.html",
     "edad_dias": 1,
     "entrantes": 4,
-    "fecha": "2026-12-10"
+    "fecha": "2026-12-11"
    },
    {
     "ruta": "hoy.html",
     "edad_dias": 0,
     "entrantes": 22,
-    "fecha": "2026-12-11"
+    "fecha": "2026-12-12"
    },
    {
-    "ruta": "euromillions-statistics.html",
+    "ruta": "la-primitiva-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-11"
+    "fecha": "2026-12-12"
    },
    {
-    "ruta": "estadisticas-euromillones.html",
+    "ruta": "estadisticas-primitiva.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-11"
+    "fecha": "2026-12-12"
    }
   ]
  }

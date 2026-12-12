@@ -1,7 +1,7 @@
 {
  "motor": "soc_mejor_hora",
  "firma": "— Sorteo, Redes sociales de LotoPulse",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "publicaciones_medidas": 0,
   "mejor_hora_utc": null,
@@ -10,6 +10,6 @@
    17,
    23
   ],
-  "clave": "ca184fef5400"
+  "clave": "75f819d682c7"
  }
 }

@@ -1,6 +1,6 @@
 # Preguntas largas para responder en la web
 
-> Motor `kw_preguntas` · LotoPulse · 2026-12-11
+> Motor `kw_preguntas` · LotoPulse · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - [es] ¿Como funciona crea tu cuenta gratis · lotopulse? → anadir a https://lotopulse.com/cuenta.html
@@ -11,22 +11,22 @@
 - [es] ¿Que errores evitar con términos de uso? → anadir a https://lotopulse.com/terminos.html
 - [es] ¿Como funciona lotopulse premium? → anadir a https://lotopulse.com/premium.html
 - [es] ¿Que errores evitar con lotopulse premium? → anadir a https://lotopulse.com/premium.html
-- [es] ¿Como funciona números de hoy jueves, 10 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
-- [es] ¿Que errores evitar con números de hoy jueves, 10 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
+- [es] ¿Como funciona números de hoy viernes, 11 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
+- [es] ¿Que errores evitar con números de hoy viernes, 11 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
 - [es] ¿Como funciona estadísticas de el gordo de la primitiva? → anadir a https://lotopulse.com/estadisticas-el-gordo.html
 - [es] ¿Que errores evitar con estadísticas de el gordo de la primitiva? → anadir a https://lotopulse.com/estadisticas-el-gordo.html
-- [es] ¿Como funciona estadísticas de la primitiva? → anadir a https://lotopulse.com/estadisticas-primitiva.html
-- [es] ¿Que errores evitar con estadísticas de la primitiva? → anadir a https://lotopulse.com/estadisticas-primitiva.html
 - [es] ¿Como funciona estadísticas de euromillones? → anadir a https://lotopulse.com/estadisticas-euromillones.html
 - [es] ¿Que errores evitar con estadísticas de euromillones? → anadir a https://lotopulse.com/estadisticas-euromillones.html
+- [es] ¿Como funciona estadísticas de la primitiva? → anadir a https://lotopulse.com/estadisticas-primitiva.html
+- [es] ¿Que errores evitar con estadísticas de la primitiva? → anadir a https://lotopulse.com/estadisticas-primitiva.html
 - [es] ¿Como funciona estadísticas de eurodreams? → anadir a https://lotopulse.com/estadisticas-eurodreams.html
 - [es] ¿Que errores evitar con estadísticas de eurodreams? → anadir a https://lotopulse.com/estadisticas-eurodreams.html
 - [es] ¿Como funciona estadísticas de lototurf? → anadir a https://lotopulse.com/estadisticas-lototurf.html
 - [es] ¿Que errores evitar con estadísticas de lototurf? → anadir a https://lotopulse.com/estadisticas-lototurf.html
 - [es] ¿Como funciona estadísticas de bonoloto? → anadir a https://lotopulse.com/estadisticas-bonoloto.html
 - [es] ¿Que errores evitar con estadísticas de bonoloto? → anadir a https://lotopulse.com/estadisticas-bonoloto.html
-- [es] ¿Como funciona estadísticas de mega millions? → anadir a https://lotopulse.com/estadisticas-mega-millions.html
-- [es] ¿Que errores evitar con estadísticas de mega millions? → anadir a https://lotopulse.com/estadisticas-mega-millions.html
+- [es] ¿Como funciona estadísticas de millionaire for life? → anadir a https://lotopulse.com/estadisticas-millionaire-for-life.html
+- [es] ¿Que errores evitar con estadísticas de millionaire for life? → anadir a https://lotopulse.com/estadisticas-millionaire-for-life.html
 - [en] How does el gordo de la primitiva statistics work? → anadir a https://lotopulse.com/el-gordo-statistics.html
 - [en] What mistakes should you avoid with el gordo de la primitiva statistics? → anadir a https://lotopulse.com/el-gordo-statistics.html
 - [en] How does la primitiva statistics work? → anadir a https://lotopulse.com/la-primitiva-statistics.html
@@ -39,10 +39,10 @@
 - [en] What mistakes should you avoid with lototurf statistics? → anadir a https://lotopulse.com/lototurf-statistics.html
 - [en] How does bonoloto statistics work? → anadir a https://lotopulse.com/bonoloto-statistics.html
 - [en] What mistakes should you avoid with bonoloto statistics? → anadir a https://lotopulse.com/bonoloto-statistics.html
-- [en] How does mega millions statistics work? → anadir a https://lotopulse.com/mega-millions-statistics.html
-- [en] What mistakes should you avoid with mega millions statistics? → anadir a https://lotopulse.com/mega-millions-statistics.html
 - [en] How does millionaire for life statistics work? → anadir a https://lotopulse.com/millionaire-for-life-statistics.html
 - [en] What mistakes should you avoid with millionaire for life statistics? → anadir a https://lotopulse.com/millionaire-for-life-statistics.html
+- [en] How does mega millions statistics work? → anadir a https://lotopulse.com/mega-millions-statistics.html
+- [en] What mistakes should you avoid with mega millions statistics? → anadir a https://lotopulse.com/mega-millions-statistics.html
 - [en] How does powerball statistics work? → anadir a https://lotopulse.com/powerball-statistics.html
 - [en] What mistakes should you avoid with powerball statistics? → anadir a https://lotopulse.com/powerball-statistics.html
 - [en] How does did i win? powerball & mega millions number checker work? → anadir a https://lotopulse.com/lottery-number-checker.html

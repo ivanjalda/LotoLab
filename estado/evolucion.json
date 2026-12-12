@@ -1,15 +1,15 @@
 {
  "motor": "evolucion",
  "firma": "— Rueda, Aprendizaje y evolucion de LotoPulse",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "confianza": "baja",
   "reemplazos": [
    {
     "motor": "calidad_schema_valido",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -17,7 +17,7 @@
    {
     "motor": "cro_checkout_friccion",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -25,7 +25,7 @@
    {
     "motor": "cumplimiento_cambios_normativa",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -33,7 +33,7 @@
    {
     "motor": "datos_embudo_real",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -41,7 +41,7 @@
    {
     "motor": "leg_afirmaciones_absolutas",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -49,7 +49,7 @@
    {
     "motor": "leg_enlaces_legales",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -57,7 +57,7 @@
    {
     "motor": "leg_formularios_privacidad",
     "puntos": 30.0,
-    "ejecuciones": 2,
+    "ejecuciones": 3,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -65,7 +65,7 @@
    {
     "motor": "leg_frases_prohibidas",
     "puntos": 30.0,
-    "ejecuciones": 4,
+    "ejecuciones": 5,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -73,7 +73,7 @@
    {
     "motor": "loto:base_loterias",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -81,7 +81,7 @@
    {
     "motor": "loto:cal_ancho_completo",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -89,7 +89,7 @@
    {
     "motor": "loto:cal_enlaces_rotos",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -97,7 +97,7 @@
    {
     "motor": "loto:cal_h1_unico",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -105,7 +105,7 @@
    {
     "motor": "loto:cal_i18n_paridad",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -113,7 +113,7 @@
    {
     "motor": "loto:cli_chat_faq",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -121,7 +121,7 @@
    {
     "motor": "loto:cli_chat_obligatorias",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -129,7 +129,7 @@
    {
     "motor": "loto:cli_competencia",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -137,13 +137,41 @@
    {
     "motor": "loto:cli_cta_paginas",
     "puntos": 30.0,
-    "ejecuciones": 3,
+    "ejecuciones": 4,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
    }
   ],
-  "nuevos": [],
+  "nuevos": [
+   {
+    "hueco": "«aprendizaje» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "aprendizaje_arreglo",
+     "rol": "aprendizaje",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de aprendizaje y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«datos_workflows_audit» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "datos_workflows_audit_arreglo",
+     "rol": "datos",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_workflows_audit y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«loto_juego_responsable» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "loto_juego_responsable_arreglo",
+     "rol": "negocio",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de loto_juego_responsable y pasa la puerta de calidad."
+    }
+   }
+  ],
   "nota": "Solo propuestas. Ningun motor se borra ni se cambia solo; Claude y el dueno deciden."
  }
 }

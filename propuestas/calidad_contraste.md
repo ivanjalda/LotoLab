@@ -1,6 +1,6 @@
 # Pares de colores con poco contraste
 
-> Motor `calidad_contraste` · LotoPulse · 2026-12-11
+> Motor `calidad_contraste` · LotoPulse · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Minimo recomendado 4.5:1 para texto normal (3:1 para texto grande o iconos). Los colores de acento solo sirven como texto si llegan al minimo; si no, usarlos solo en fondos de boton con texto oscuro.

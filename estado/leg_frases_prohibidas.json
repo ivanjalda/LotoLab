@@ -1,7 +1,7 @@
 {
  "motor": "leg_frases_prohibidas",
  "firma": "— Limite, Juego responsable y legal de LotoPulse",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "hallazgos": [],
   "regla": "predec(imos|ir)\\s+(los\\s+)?n[uú]meros|n[uú]meros?\\s+(ganador(es)?\\s+)?(seguros?|garantizad[oa]s?|infalibles?)|(garantiz(amos|ado)|asegur(amos|ado))\\s+(el\\s+)?(premio|bote|victoria|ganar)|gana(r)?\\s+la"

@@ -1,21 +1,21 @@
 # Informe diario al Director — LotoPulse
 
-**Fecha:** 2026-12-11 · **De:** equipo Bombo · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-12 · **De:** equipo Bombo · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 **Motores:** 184 reales (87 existentes + 49 de la ola 80 + 48 de la ola 150; 75 de los nuevos son de ventas) · detalle en `MOTORES.md`
 
 ## 1. Ventas y clientes nuevos
 - noticias ultimo dia: **406**
 - loterias con numeros: **3**
-- motores existentes ok: **65** (+1 vs ayer)
+- motores existentes ok: **65**
 - paginas publicadas: **29**
 - Premium: producto creado en Stripe (3 USD/mes) pero sin enlace de pago activo; nadie puede pagar todavia. Solo tu puedes aprobarlo.
 
 ## 2. Cinco acciones principales para ALTAIR
-1. Poner captura de contactos en 18 guias largas _(motor cro_captura_email_cobertura)_
-2. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
-3. Crear pagina para «estadisticas primitiva» _(motor kw_huecos)_
-4. Completar los terminos de uso: falta Renovacion automatica o no _(motor leg_terminos_cancelacion)_
-5. Crear comprobador para: es_primitiva, es_bonoloto, es_euromillones _(motor loto_comprobador_cobertura)_
+1. Verificar el sitio en: Pinterest (reclamar sitio), Facebook / Meta (dominio), Yandex Webmaster _(motor captacion_directorios)_
+2. Poner captura de contactos en 18 guias largas _(motor cro_captura_email_cobertura)_
+3. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
+4. Crear la pagina de gracias tras el alta (borradores listos) _(motor cro_pagina_gracias)_
+5. Decidir estructura de planes (propuesta cro_paquetes) _(motor cro_paquetes)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
 - Archivos cambiados: **2**; revertidos por la puerta de calidad: **0**
@@ -35,8 +35,8 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Crear una clave gratuita de PageSpeed (Google Cloud, API «PageSpeed Insights») y guardarla como secreto PSI_API_KEY: sin ella Google rechaza las mediciones de velocidad (error 429).
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **61**, con fallo: **0**
-- Tiempo total: 5 s · IA usada: ninguna (plantillas propias)
+- Ejecutados hoy: **65**, con fallo: **0**
+- Tiempo total: 6 s · IA usada: ninguna (plantillas propias)
 - Aprendizaje: 165 motores puntuados, confianza baja; menos utiles: calidad_schema_valido, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real, leg_afirmaciones_absolutas, leg_enlaces_legales
 
 — Bombo, equipo de LotoPulse · reporta a ALTAIR

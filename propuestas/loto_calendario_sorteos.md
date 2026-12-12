@@ -1,6 +1,6 @@
 # Calendario semanal de contenido por sorteos
 
-> Motor `loto_calendario_sorteos` · LotoPulse · 2026-12-11
+> Motor `loto_calendario_sorteos` · LotoPulse · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Dias tomados de las reglas de `data/*.json` (0 = lunes). Cada pieza: estadistica, no prediccion, +18 y enlace a ayuda para el juego problematico.

@@ -1,6 +1,6 @@
 # Mensajes para el canal de Telegram (borradores)
 
-> Motor `soc_telegram_posts` · LotoPulse · 2026-12-09
+> Motor `soc_telegram_posts` · LotoPulse · 2026-12-12
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -17,23 +17,29 @@
 - [es] LotoPulse Premium
   LotoPulse Premium: hasta 25 combinaciones por sorteo, favoritos y CSV. Estadística real, sin promesas de ganar. Lista de espera abierta. +18.
   https://lotopulse.com/premium.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [es] Números de hoy martes, 8 de diciembre de 2026
-  Números de hoy (martes, 8 de diciembre de 2026) para Mega Millions, Millionaire for Life: los más repetidos y mejor puntuados en sorteos reales. Gratis, sin tarjeta. +18.
+- [es] Números de hoy viernes, 11 de diciembre de 2026
+  Números de hoy (viernes, 11 de diciembre de 2026) para Mega Millions, Millionaire for Life: los más repetidos y mejor puntuados en sorteos reales. Gratis, sin tarjeta. +18.
   https://lotopulse.com/hoy.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [es] Estadísticas de Millionaire for Life
-  Estadísticas de Millionaire for Life con 288 sorteos reales: números frecuentes y atrasados, probabilidad exacta (1 entre 22.910.580). Actualizado 2026-12-08.
-  https://lotopulse.com/estadisticas-millionaire-for-life.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [en] Millionaire for Life Statistics
-  Millionaire for Life statistics from 288 real draws: frequent and overdue numbers, exact odds (1 in 22,910,580). Updated 2026-12-08.
-  https://lotopulse.com/millionaire-for-life-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [en] Mega Millions Statistics
-  Mega Millions statistics from 950 real draws: frequent and overdue numbers, exact odds (1 in 290,472,336). Updated 2026-12-08.
-  https://lotopulse.com/mega-millions-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [en] Powerball Statistics
-  Powerball statistics from 1,442 real draws: frequent and overdue numbers, exact odds (1 in 292,201,338). Updated 2026-12-08.
-  https://lotopulse.com/powerball-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [en] Did I Win? Powerball & Mega Millions Number Checker
-  Check your Powerball, Mega Millions and Millionaire for Life numbers against the latest draws in seconds. Free, nothing stored, prize table included. 18+.
-  https://lotopulse.com/lottery-number-checker.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [es] Estadísticas de El Gordo de la Primitiva
+  Estadísticas de El Gordo de la Primitiva con 718 sorteos reales: números frecuentes y atrasados, probabilidad exacta (1 entre 31.625.100). Actualizado 2026-12-11.
+  https://lotopulse.com/estadisticas-el-gordo.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [en] El Gordo de la Primitiva Statistics
+  El Gordo de la Primitiva statistics from 718 real draws: frequent and overdue numbers, exact odds (1 in 31,625,100). Updated 2026-12-11.
+  https://lotopulse.com/el-gordo-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [en] La Primitiva Statistics
+  La Primitiva statistics from 1,652 real draws: frequent and overdue numbers, exact odds (1 in 13,983,816). Updated 2026-12-11.
+  https://lotopulse.com/la-primitiva-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [en] EuroMillions Statistics
+  EuroMillions statistics from 1,065 real draws: frequent and overdue numbers, exact odds (1 in 139,838,160). Updated 2026-12-11.
+  https://lotopulse.com/euromillions-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [en] EuroDreams Statistics
+  EuroDreams statistics from 321 real draws: frequent and overdue numbers, exact odds (1 in 19,191,900). Updated 2026-12-11.
+  https://lotopulse.com/eurodreams-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [en] Lototurf Statistics
+  Lototurf statistics from 994 real draws: frequent and overdue numbers, exact odds (1 in 8,835,372). Updated 2026-12-11.
+  https://lotopulse.com/lototurf-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [en] Bonoloto Statistics
+  Bonoloto statistics from 4,292 real draws: frequent and overdue numbers, exact odds (1 in 13,983,816). Updated 2026-12-11.
+  https://lotopulse.com/bonoloto-statistics.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
 
 — Sorteo, Redes sociales de LotoPulse

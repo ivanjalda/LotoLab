@@ -1,7 +1,7 @@
 {
  "motor": "kw_preguntas",
  "firma": "— Cifra, Jefe de SEO de LotoPulse",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "preguntas": [
    {
@@ -46,12 +46,12 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona números de hoy jueves, 10 de diciembre de 2026?",
+    "pregunta": "¿Como funciona números de hoy viernes, 11 de diciembre de 2026?",
     "pagina": "https://lotopulse.com/hoy.html"
    },
    {
     "idioma": "es",
-    "pregunta": "¿Que errores evitar con números de hoy jueves, 10 de diciembre de 2026?",
+    "pregunta": "¿Que errores evitar con números de hoy viernes, 11 de diciembre de 2026?",
     "pagina": "https://lotopulse.com/hoy.html"
    },
    {
@@ -66,16 +66,6 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona estadísticas de la primitiva?",
-    "pagina": "https://lotopulse.com/estadisticas-primitiva.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con estadísticas de la primitiva?",
-    "pagina": "https://lotopulse.com/estadisticas-primitiva.html"
-   },
-   {
-    "idioma": "es",
     "pregunta": "¿Como funciona estadísticas de euromillones?",
     "pagina": "https://lotopulse.com/estadisticas-euromillones.html"
    },
@@ -83,6 +73,16 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con estadísticas de euromillones?",
     "pagina": "https://lotopulse.com/estadisticas-euromillones.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona estadísticas de la primitiva?",
+    "pagina": "https://lotopulse.com/estadisticas-primitiva.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con estadísticas de la primitiva?",
+    "pagina": "https://lotopulse.com/estadisticas-primitiva.html"
    },
    {
     "idioma": "es",
@@ -116,13 +116,13 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona estadísticas de mega millions?",
-    "pagina": "https://lotopulse.com/estadisticas-mega-millions.html"
+    "pregunta": "¿Como funciona estadísticas de millionaire for life?",
+    "pagina": "https://lotopulse.com/estadisticas-millionaire-for-life.html"
    },
    {
     "idioma": "es",
-    "pregunta": "¿Que errores evitar con estadísticas de mega millions?",
-    "pagina": "https://lotopulse.com/estadisticas-mega-millions.html"
+    "pregunta": "¿Que errores evitar con estadísticas de millionaire for life?",
+    "pagina": "https://lotopulse.com/estadisticas-millionaire-for-life.html"
    },
    {
     "idioma": "en",
@@ -186,16 +186,6 @@
    },
    {
     "idioma": "en",
-    "pregunta": "How does mega millions statistics work?",
-    "pagina": "https://lotopulse.com/mega-millions-statistics.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with mega millions statistics?",
-    "pagina": "https://lotopulse.com/mega-millions-statistics.html"
-   },
-   {
-    "idioma": "en",
     "pregunta": "How does millionaire for life statistics work?",
     "pagina": "https://lotopulse.com/millionaire-for-life-statistics.html"
    },
@@ -203,6 +193,16 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with millionaire for life statistics?",
     "pagina": "https://lotopulse.com/millionaire-for-life-statistics.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does mega millions statistics work?",
+    "pagina": "https://lotopulse.com/mega-millions-statistics.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with mega millions statistics?",
+    "pagina": "https://lotopulse.com/mega-millions-statistics.html"
    },
    {
     "idioma": "en",

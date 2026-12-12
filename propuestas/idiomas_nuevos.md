@@ -1,6 +1,6 @@
 # Siguiente idioma propuesto: frances
 
-> Motor `idiomas_nuevos` · LotoPulse · 2026-12-10
+> Motor `idiomas_nuevos` · LotoPulse · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Puntos = paises donde se juega una loteria que la web ya cubre y se habla ese idioma.
