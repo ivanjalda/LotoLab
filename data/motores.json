@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "total": 71,
- "ok": 65,
+ "ok": 63,
  "areas": {
   "investigacion": {
    "motores": 22,
@@ -37,7 +37,7 @@
   },
   "recuperacion": {
    "motores": 4,
-   "ok": 4
+   "ok": 2
   },
   "contenidos": {
    "motores": 5,
@@ -64,10 +64,10 @@
    "area": "investigacion",
    "nombre": "Chi-cuadrado de uniformidad por loteria",
    "ok": true,
-   "valor": 1.261,
+   "valor": 1.24,
    "unidad": "chi2/gl maximo",
-   "detalle": "bonoloto 0.91/gl (umbral 1.61); elgordo 1.18/gl (umbral 1.58); eurodreams 0.95/gl (umbral 1.68); euromillones 1.26/gl (umbral 1.61); lototurf 0.55/gl (umbral 1.77); primitiva 0.84/gl (umbral 1.61); megamillions 0.95/gl (umbral 1.5",
-   "ms": 8
+   "detalle": "bonoloto 0.91/gl (umbral 1.61); elgordo 1.18/gl (umbral 1.58); eurodreams 0.95/gl (umbral 1.68); euromillones 1.24/gl (umbral 1.61); lototurf 0.55/gl (umbral 1.77); primitiva 0.84/gl (umbral 1.61); megamillions 0.96/gl (umbral 1.5",
+   "ms": 6
   },
   {
    "id": "inv_deriva_frecuencias",
@@ -76,8 +76,8 @@
    "ok": true,
    "valor": 3.1,
    "unidad": "z max (100 ultimos vs previos)",
-   "detalle": "bonoloto zmax 2.4; elgordo zmax 3.1; eurodreams zmax 2.0; euromillones zmax 2.7; lototurf zmax 2.6; primitiva zmax 2.6; megamillions zmax 2.7; millionaire zmax 2.6; powerball zmax 2.4",
-   "ms": 7
+   "detalle": "bonoloto zmax 2.1; elgordo zmax 3.1; eurodreams zmax 2.0; euromillones zmax 2.7; lototurf zmax 2.6; primitiva zmax 2.6; megamillions zmax 2.7; millionaire zmax 2.7; powerball zmax 2.4",
+   "ms": 5
   },
   {
    "id": "inv_ausencia_maxima",
@@ -87,7 +87,7 @@
    "valor": 111,
    "unidad": "sorteos sin salir (max)",
    "detalle": "bonoloto 49 (esperado medio 8.2); elgordo 88 (esperado medio 10.8); eurodreams 48 (esperado medio 6.7); euromillones 62 (esperado medio 10.0); lototurf 41 (esperado medio 5.2); primitiva 53 (esperado medio 8.2); megamillions 95 (e",
-   "ms": 71
+   "ms": 53
   },
   {
    "id": "inv_repetidos_previo",
@@ -96,8 +96,8 @@
    "ok": true,
    "valor": 0.639,
    "unidad": "repetidos medios por sorteo",
-   "detalle": "bonoloto 0.71 vs 0.73 esp.; elgordo 0.50 vs 0.46 esp.; eurodreams 0.93 vs 0.90 esp.; euromillones 0.48 vs 0.50 esp.; lototurf 1.18 vs 1.16 esp.; primitiva 0.74 vs 0.73 esp.; megamillions 0.36 vs 0.36 esp.; millionaire 0.49 vs 0.43",
-   "ms": 8
+   "detalle": "bonoloto 0.71 vs 0.73 esp.; elgordo 0.50 vs 0.46 esp.; eurodreams 0.93 vs 0.90 esp.; euromillones 0.49 vs 0.50 esp.; lototurf 1.18 vs 1.16 esp.; primitiva 0.74 vs 0.73 esp.; megamillions 0.36 vs 0.36 esp.; millionaire 0.49 vs 0.43",
+   "ms": 6
   },
   {
    "id": "inv_paridad_altura",
@@ -106,28 +106,28 @@
    "ok": true,
    "valor": 2.87,
    "unidad": "|z| max pares/impares y bajos/altos",
-   "detalle": "bonoloto z impar 0.1, bajo 0.2; elgordo z impar 0.0, bajo 0.0; eurodreams z impar -0.1, bajo -0.3; euromillones z impar 0.2, bajo -0.8; lototurf z impar -1.3, bajo -0.2; primitiva z impar -2.9, bajo 0.7; megamillions z impar -2.2,",
-   "ms": 10
+   "detalle": "bonoloto z impar 0.1, bajo 0.2; elgordo z impar 0.0, bajo 0.0; eurodreams z impar -0.1, bajo -0.3; euromillones z impar 0.1, bajo -0.9; lototurf z impar -1.3, bajo -0.2; primitiva z impar -2.9, bajo 0.7; megamillions z impar -2.2,",
+   "ms": 8
   },
   {
    "id": "inv_suma_combinacion",
    "area": "investigacion",
    "nombre": "Suma de la combinacion frente a la normal esperada",
    "ok": true,
-   "valor": 2.23,
+   "valor": 2.25,
    "unidad": "|z| max de la suma",
    "detalle": "bonoloto media 151.1 vs 150.0 (z 0.7); elgordo media 137.6 vs 137.5 (z 0.1); eurodreams media 122.1 vs 123.0 (z -0.6); euromillones media 130.0 vs 127.5 (z 1.6); lototurf media 96.6 vs 96.0 (z 0.6); primitiva media 149.0 vs 150.0 ",
-   "ms": 4
+   "ms": 3
   },
   {
    "id": "inv_consecutivos",
    "area": "investigacion",
    "nombre": "Sorteos con numeros consecutivos frente a lo esperado",
    "ok": true,
-   "valor": 42.3,
+   "valor": 42.4,
    "unidad": "% sorteos con consecutivos",
    "detalle": "bonoloto 52% vs 50% esp.; elgordo 32% vs 33% esp.; eurodreams 55% vs 58% esp.; euromillones 37% vs 35% esp.; lototurf 68% vs 69% esp.; primitiva 51% vs 50% esp.; megamillions 26% vs 26% esp.; millionaire 35% vs 31% esp.; powerball",
-   "ms": 10
+   "ms": 8
   },
   {
    "id": "inv_terminaciones",
@@ -136,8 +136,8 @@
    "ok": true,
    "valor": 1.503,
    "unidad": "chi2/gl max terminaciones",
-   "detalle": "bonoloto chi2/gl 1.40; elgordo chi2/gl 0.30; eurodreams chi2/gl 1.08; euromillones chi2/gl 1.35; lototurf chi2/gl 0.57; primitiva chi2/gl 1.50; megamillions chi2/gl 1.01; millionaire chi2/gl 0.79; powerball chi2/gl 0.95",
-   "ms": 6
+   "detalle": "bonoloto chi2/gl 1.30; elgordo chi2/gl 0.30; eurodreams chi2/gl 1.08; euromillones chi2/gl 1.32; lototurf chi2/gl 0.57; primitiva chi2/gl 1.50; megamillions chi2/gl 1.02; millionaire chi2/gl 0.82; powerball chi2/gl 0.95",
+   "ms": 4
   },
   {
    "id": "inv_parejas_desviacion",
@@ -146,17 +146,17 @@
    "ok": true,
    "valor": 4.85,
    "unidad": "z de la pareja mas frecuente",
-   "detalle": "bonoloto 22-43 x13 (esp 5.1, z 3.5); elgordo 8-26 x9 (esp 2.8, z 3.7); eurodreams 8-24 x15 (esp 6.2, z 3.6); euromillones 29-47 x12 (esp 3.3, z 4.9); lototurf 30-31 x26 (esp 12.9, z 3.7); primitiva 12-22 x14 (esp 5.1, z 4.0); mega (hay much",
-   "ms": 15
+   "detalle": "bonoloto 23-41 x12 (esp 5.1, z 3.1); elgordo 8-26 x9 (esp 2.8, z 3.7); eurodreams 8-24 x15 (esp 6.2, z 3.6); euromillones 29-47 x12 (esp 3.3, z 4.9); lototurf 30-31 x26 (esp 12.9, z 3.7); primitiva 12-22 x14 (esp 5.1, z 4.0); mega (hay much",
+   "ms": 12
   },
   {
    "id": "inv_evolucion_bote",
    "area": "investigacion",
    "nombre": "Evolucion del bote",
    "ok": true,
-   "valor": -91.7,
+   "valor": -90.0,
    "unidad": "% variacion bote (ultima serie)",
-   "detalle": "megamillions 8 pts, 600->50 M, max 781 M",
+   "detalle": "megamillions 9 pts, 600->60 M, max 781 M",
    "ms": 0
   },
   {
@@ -164,9 +164,9 @@
    "area": "investigacion",
    "nombre": "Edad de los datos",
    "ok": true,
-   "valor": 5,
+   "valor": 6,
    "unidad": "dias desde el ultimo sorteo (max)",
-   "detalle": "bonoloto 1d; elgordo 5d; eurodreams 1d; euromillones 3d; lototurf 3d; megamillions 3d; millionaire 1d; powerball 2d; primitiva 1d",
+   "detalle": "bonoloto 1d; elgordo 6d; eurodreams 2d; euromillones 1d; lototurf 4d; megamillions 1d; millionaire 1d; powerball 3d; primitiva 2d",
    "ms": 0
   },
   {
@@ -196,8 +196,8 @@
    "ok": true,
    "valor": 0,
    "unidad": "sorteos con numeros fuera de rango o repetidos",
-   "detalle": "bonoloto 0/400; elgordo 0/400; eurodreams 0/321; euromillones 0/400; lototurf 0/400; primitiva 0/400; megamillions 0/951; millionaire 0/292; powerball 0/1444",
-   "ms": 7
+   "detalle": "bonoloto 0/400; elgordo 0/400; eurodreams 0/321; euromillones 0/400; lototurf 0/400; primitiva 0/400; megamillions 0/952; millionaire 0/293; powerball 0/1444",
+   "ms": 6
   },
   {
    "id": "seo_sitemap_cobertura",
@@ -207,7 +207,7 @@
    "valor": 100.0,
    "unidad": "% cobertura",
    "detalle": "27 urls; todas las paginas indexables incluidas",
-   "ms": 3
+   "ms": 2
   },
   {
    "id": "seo_robots_valido",
@@ -236,8 +236,8 @@
    "ok": false,
    "valor": 6,
    "unidad": "fuera de rango",
-   "detalle": "title 30-65 y description 70-160 fallan en: estadisticas-el-gordo.html desc 162, hoy.html desc 171, index.html title 89, index.html desc 227, millionaire-for-life-statistics.html title 68, terminos.html title 27",
-   "ms": 4
+   "detalle": "title 30-65 y description 70-160 fallan en: estadisticas-el-gordo.html desc 162, hoy.html desc 172, index.html title 89, index.html desc 227, millionaire-for-life-statistics.html title 68, terminos.html title 27",
+   "ms": 3
   },
   {
    "id": "seo_duplicados",
@@ -247,7 +247,7 @@
    "valor": 0,
    "unidad": "grupos duplicados",
    "detalle": "titulos y descripciones unicos",
-   "ms": 3
+   "ms": 2
   },
   {
    "id": "seo_canonical",
@@ -257,7 +257,7 @@
    "valor": 0,
    "unidad": "paginas con fallo",
    "detalle": "canonical presente y coherente en todas",
-   "ms": 3
+   "ms": 2
   },
   {
    "id": "seo_jsonld_valido",
@@ -267,7 +267,7 @@
    "valor": 0,
    "unidad": "bloques invalidos",
    "detalle": "33 bloques JSON-LD validos",
-   "ms": 3
+   "ms": 2
   },
   {
    "id": "seo_og_image",
@@ -277,7 +277,7 @@
    "valor": 0,
    "unidad": "paginas con fallo",
    "detalle": "og:image presente y el archivo existe en todas",
-   "ms": 4
+   "ms": 3
   },
   {
    "id": "cal_enlaces_rotos",
@@ -287,7 +287,7 @@
    "valor": 0,
    "unidad": "enlaces rotos",
    "detalle": "todos los enlaces locales existen",
-   "ms": 6
+   "ms": 4
   },
   {
    "id": "cal_h1_unico",
@@ -297,7 +297,7 @@
    "valor": 0,
    "unidad": "paginas sin h1 unico",
    "detalle": "todas con un solo h1",
-   "ms": 6
+   "ms": 5
   },
   {
    "id": "cal_contenido_fino",
@@ -307,7 +307,7 @@
    "valor": 2,
    "unidad": "paginas finas",
    "detalle": "menos de 150 palabras en: aciertos.html (146), combinaciones.html (125)",
-   "ms": 14
+   "ms": 11
   },
   {
    "id": "cal_i18n_paridad",
@@ -317,7 +317,7 @@
    "valor": 0,
    "unidad": "claves huerfanas",
    "detalle": "10 diccionarios ES/EN con las mismas claves",
-   "ms": 293
+   "ms": 223
   },
   {
    "id": "cal_aviso_azar",
@@ -327,7 +327,7 @@
    "valor": 0,
    "unidad": "paginas sin aviso",
    "detalle": "25 paginas de loteria con aviso +18 y azar",
-   "ms": 23
+   "ms": 16
   },
   {
    "id": "cal_ancho_completo",
@@ -337,7 +337,7 @@
    "valor": 0,
    "unidad": "paginas con ancho limitado",
    "detalle": "ninguna pagina limita el ancho con max-width",
-   "ms": 6
+   "ms": 5
   },
   {
    "id": "seg_secretos",
@@ -347,7 +347,7 @@
    "valor": 0,
    "unidad": "hallazgos",
    "detalle": "sin secretos; apiKey web Firebase en 5 archivo(s)",
-   "ms": 98
+   "ms": 77
   },
   {
    "id": "seg_enlaces_externos",
@@ -357,7 +357,7 @@
    "valor": 0,
    "unidad": "paginas con fallo",
    "detalle": "enlaces externos con noopener y todos https",
-   "ms": 23
+   "ms": 17
   },
   {
    "id": "pre_precio_coherente",
@@ -367,7 +367,7 @@
    "valor": 1,
    "unidad": "precios distintos",
    "detalle": "negocio.json=3.0; chat.js=[3.0]; cuenta.html=[3.0]; index.html=[3.0]; premium.html=[3.0]",
-   "ms": 2
+   "ms": 3
   },
   {
    "id": "cli_cta_paginas",
@@ -377,7 +377,7 @@
    "valor": 100.0,
    "unidad": "% paginas con CTA",
    "detalle": "sin enlace a cuenta/premium: ninguna",
-   "ms": 1
+   "ms": 0
   },
   {
    "id": "cli_embudo_clics",
@@ -397,7 +397,7 @@
    "valor": 38,
    "unidad": "preguntas FAQ",
    "detalle": "ES=19 EN=19 (paridad si)",
-   "ms": 1
+   "ms": 0
   },
   {
    "id": "cli_chat_obligatorias",
@@ -427,17 +427,17 @@
    "valor": 0,
    "unidad": "candidatos a aviso de bote",
    "detalle": "ningun bote supera 100M",
-   "ms": 24
+   "ms": 26
   },
   {
    "id": "rec_antiguedad_datos",
    "area": "recuperacion",
    "nombre": "Archivos de datos atrasados",
-   "ok": true,
-   "valor": 0,
+   "ok": false,
+   "valor": 1,
    "unidad": "archivos atrasados >3 dias",
-   "detalle": "de 28: todos al dia",
-   "ms": 13
+   "detalle": "de 28: pruebas_fuentes.json(4d)",
+   "ms": 10
   },
   {
    "id": "rec_ejecuciones",
@@ -446,7 +446,7 @@
    "ok": true,
    "valor": 0,
    "unidad": "ejecuciones con problema",
-   "detalle": "fallos recientes: 1; ultimas ejecuciones correctas",
+   "detalle": "fallos recientes: 0; ultimas ejecuciones correctas",
    "ms": 0
   },
   {
@@ -456,17 +456,17 @@
    "ok": true,
    "valor": 23,
    "unidad": "archivos cambiados",
-   "detalle": "26 archivos, 618.8 KB; perdidos: ninguno; comparado con copia anterior",
+   "detalle": "26 archivos, 619.8 KB; perdidos: ninguno; comparado con copia anterior",
    "ms": 1
   },
   {
    "id": "rec_fuentes",
    "area": "recuperacion",
    "nombre": "Estado de las fuentes de datos",
-   "ok": true,
+   "ok": false,
    "valor": 0,
    "unidad": "fuentes caidas",
-   "detalle": "5 fuentes, no 200: ninguna; prueba de hace 3 dias",
+   "detalle": "5 fuentes, no 200: ninguna; prueba de hace 4 dias",
    "ms": 0
   },
   {
@@ -476,7 +476,7 @@
    "ok": true,
    "valor": 0,
    "unidad": "huecos frente a competencia",
-   "detalle": "competidores leidos: 3; huecos: ninguno; ventajas: datos_google_faq, oferta_de_pago",
+   "detalle": "competidores leidos: 1; huecos: ninguno; ventajas: parejas, atrasados, datos_google_faq, version_espanol, oferta_de_pago, ultimos_20",
    "ms": 0
   },
   {
@@ -497,7 +497,7 @@
    "valor": 0,
    "unidad": "problemas legales/contacto",
    "detalle": "privacidad, terminos y contacto coherentes",
-   "ms": 41
+   "ms": 32
   },
   {
    "id": "con_promesas",
@@ -506,8 +506,8 @@
    "ok": true,
    "valor": 0,
    "unidad": "promesas prohibidas",
-   "detalle": "52 textos/paginas limpios",
-   "ms": 37
+   "detalle": "58 textos/paginas limpios",
+   "ms": 29
   },
   {
    "id": "red_aviso18",
@@ -526,7 +526,7 @@
    "ok": false,
    "valor": 305,
    "unidad": "caracteres max",
-   "detalle": "24 textos; pasan del limite: {'X': 12} (X 280, Threads 500)",
+   "detalle": "30 textos; pasan del limite: {'X': 16} (X 280, Threads 500)",
    "ms": 0
   },
   {
@@ -536,7 +536,7 @@
    "ok": true,
    "valor": 2.0,
    "unidad": "hashtags por post",
-   "detalle": "24 posts; problemas: ninguno",
+   "detalle": "30 posts; problemas: ninguno",
    "ms": 0
   },
   {
@@ -556,7 +556,7 @@
    "ok": true,
    "valor": 100.0,
    "unidad": "% noticias de ultimas 48h",
-   "detalle": "60 de 60 frescas; actualizado 2026-12-11T07:40:30Z",
+   "detalle": "60 de 60 frescas; actualizado 2026-12-12T18:32:39Z",
    "ms": 1
   },
   {
@@ -564,7 +564,7 @@
    "area": "contenidos",
    "nombre": "Borrador del correo diario",
    "ok": true,
-   "valor": 363,
+   "valor": 364,
    "unidad": "caracteres del borrador",
    "detalle": "3 sorteos, resumen de hace 1 dia(s), ok_resumen=True",
    "ms": 0
@@ -586,7 +586,7 @@
    "ok": true,
    "valor": 50.0,
    "unidad": "% del idioma minoritario",
-   "detalle": "ES 12, EN 12, otros/sin idioma 0",
+   "detalle": "ES 15, EN 15, otros/sin idioma 0",
    "ms": 0
   },
   {
@@ -614,9 +614,9 @@
    "area": "redes",
    "nombre": "Estado de la cola de redes",
    "ok": false,
-   "valor": 3,
+   "valor": 4,
    "unidad": "dias vencidos en cola",
-   "detalle": "publicables 1, vetadas 0, vencidas 3, otras 0 (vencida = en espera >24h tras su hora)",
+   "detalle": "publicables 0, vetadas 0, vencidas 4, otras 0 (vencida = en espera >24h tras su hora)",
    "ms": 0
   },
   {
@@ -626,7 +626,7 @@
    "ok": true,
    "valor": 0,
    "unidad": "enlaces con dominio incorrecto",
-   "detalle": "24 enlaces revisados; todos apuntan a lotopulse.com",
+   "detalle": "30 enlaces revisados; todos apuntan a lotopulse.com",
    "ms": 0
   },
   {
@@ -636,7 +636,7 @@
    "ok": true,
    "valor": 6.1,
    "unidad": "palabras por frase",
-   "detalle": "168 frases en 24 textos (objetivo <= 22)",
+   "detalle": "210 frases en 30 textos (objetivo <= 22)",
    "ms": 0
   },
   {
@@ -644,19 +644,19 @@
    "area": "investigacion",
    "nombre": "Numeros fuera de 2 sigma en 20, 50 y 200 sorteos",
    "ok": true,
-   "valor": 39,
+   "valor": 42,
    "unidad": "numeros fuera de 2 sigma en 20/50/200 sorteos",
    "detalle": "bonoloto: W20 1 (azar ~2.2), W50 3 (azar ~2.2), W200 1 (azar ~2.2); elgordo: W20 2 (azar ~2.5), W50 2 (azar ~2.5), W200 5 (azar ~2.5); eurodreams: W20 0 (azar ~1.8), W50 0 (azar ~1.8), W200 0 (azar ~1.8); euromillones: W20 1 (azar (con 2 si",
-   "ms": 5
+   "ms": 4
   },
   {
    "id": "est_intervalos_bote",
    "area": "investigacion",
    "nombre": "Dias entre registros con bote en subida",
    "ok": true,
-   "valor": 3.5,
+   "valor": 3.6,
    "unidad": "dias medios entre registros con bote en subida",
-   "detalle": "megamillions: 6 subidas; 3 d (x3), 4 d (x3)",
+   "detalle": "megamillions: 7 subidas; 3 d (x3), 4 d (x4)",
    "ms": 0
   },
   {
@@ -706,8 +706,8 @@
    "ok": true,
    "valor": 0.301,
    "unidad": "|rho| maximo entre mitades antigua y nueva (cerca de 0 = sin persistencia)",
-   "detalle": "bonoloto rho 0.149 (azar +-0.29); elgordo rho 0.229 (azar +-0.27); eurodreams rho 0.301 (azar +-0.32); euromillones rho 0.182 (azar +-0.29); lototurf rho -0.159 (azar +-0.37); primitiva rho -0.036 (azar +-0.29); megamillions rho 0",
-   "ms": 6
+   "detalle": "bonoloto rho 0.171 (azar +-0.29); elgordo rho 0.229 (azar +-0.27); eurodreams rho 0.301 (azar +-0.32); euromillones rho 0.161 (azar +-0.29); lototurf rho -0.159 (azar +-0.37); primitiva rho -0.036 (azar +-0.29); megamillions rho 0",
+   "ms": 4
   },
   {
    "id": "est_premium_formato",
@@ -726,7 +726,7 @@
    "ok": true,
    "valor": 100.0,
    "unidad": "% de combinaciones Premium dentro del 95% aleatorio (esperado ~95)",
-   "detalle": "megamillions suma 118-219, azar media 178 (95%: 92-263); millionaire suma 110-190, azar media 148 (95%: 77-218); powerball suma 124-231, azar media 175 (95%: 90-260)",
+   "detalle": "megamillions suma 118-219, azar media 178 (95%: 92-263); millionaire suma 106-186, azar media 148 (95%: 77-218); powerball suma 124-231, azar media 175 (95%: 90-260)",
    "ms": 0
   },
   {
@@ -737,16 +737,16 @@
    "valor": 57.2,
    "unidad": "% de sorteos en sus dias oficiales (la peor loteria)",
    "detalle": "bonoloto: lun,mar,mie,jue,vie,sab,dom; sin dias oficiales en reglas; elgordo: dom; en dias oficiales 100.0%; eurodreams: lun,jue; en dias oficiales 100.0%; euromillones: mar,vie; en dias oficiales 100.0%; lototurf: lun,mar,mie,jue",
-   "ms": 2
+   "ms": 1
   },
   {
    "id": "est_historico_loteria",
    "area": "investigacion",
    "nombre": "Tamano del historico y edad de cada loteria",
    "ok": true,
-   "valor": 7213,
+   "valor": 7215,
    "unidad": "sorteos guardados (todas las loterias)",
-   "detalle": "bonoloto 400 sorteos desde 2025-11-06 (1.1 anos); elgordo 400 sorteos desde 2019-02-03 (7.9 anos); eurodreams 321 sorteos desde 2023-11-06 (3.1 anos); euromillones 400 sorteos desde 2023-02-10 (3.8 anos); lototurf 400 sorteos desd",
+   "detalle": "bonoloto 400 sorteos desde 2025-11-07 (1.1 anos); elgordo 400 sorteos desde 2019-02-03 (7.9 anos); eurodreams 321 sorteos desde 2023-11-06 (3.1 anos); euromillones 400 sorteos desde 2023-02-14 (3.8 anos); lototurf 400 sorteos desd",
    "ms": 0
   },
   {
@@ -754,9 +754,9 @@
    "area": "investigacion",
    "nombre": "Mayor serie de sorteos sin ganador de bote",
    "ok": true,
-   "valor": 7,
+   "valor": 8,
    "unidad": "sorteos seguidos sin ganador de bote (max)",
-   "detalle": "megamillions: serie max 7, actual 7 (7 registros)",
+   "detalle": "megamillions: serie max 8, actual 8 (8 registros)",
    "ms": 0
   }
  ]
