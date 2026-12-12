@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T23:18:12+00:00",
+ "actualizado": "2026-12-12T14:42:40+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -67,9 +67,39 @@
   ]
  },
  "ejecuciones": {
+  "loteria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T10:10:02Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T03:19:07Z",
+   "fallos_recientes": 0
+  },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-11T23:03:49Z",
+   "fecha": "2026-12-12T02:36:37Z",
+   "fallos_recientes": 0
+  },
+  "suscriptores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-12T00:50:10Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T23:55:30Z",
+   "fallos_recientes": 0
+  },
+  "publicar-redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T23:29:09Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T23:18:19Z",
    "fallos_recientes": 0
   },
   "viralidad.yml": {
@@ -80,36 +110,6 @@
   "motores.yml": {
    "resultado": "success",
    "fecha": "2026-12-11T22:05:01Z",
-   "fallos_recientes": 0
-  },
-  "loteria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T16:27:55Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T05:48:03Z",
-   "fallos_recientes": 0
-  },
-  "publicar-redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T03:26:49Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T03:22:22Z",
-   "fallos_recientes": 0
-  },
-  "suscriptores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T00:41:32Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T23:29:53Z",
    "fallos_recientes": 0
   }
  },
