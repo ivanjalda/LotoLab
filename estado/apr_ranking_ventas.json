@@ -1,9 +1,16 @@
 {
  "motor": "apr_ranking_ventas",
  "firma": "— Rueda, Aprendizaje y evolucion de LotoPulse",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "motores_de_ventas": 75,
-  "mudos": []
+  "mudos": [
+   "seo_faq_schema",
+   "cro_embudo_pasos",
+   "soc_calidad_filtro",
+   "loto_botes_contenido",
+   "datos_kpi",
+   "datos_cambios_dia"
+  ]
  }
 }
