@@ -1,12 +1,12 @@
 # Informe diario al Director — LotoPulse
 
-**Fecha:** 2026-12-13 · **De:** equipo Bombo · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-14 · **De:** equipo Bombo · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 **Motores:** 184 reales (87 existentes + 49 de la ola 80 + 48 de la ola 150; 75 de los nuevos son de ventas) · detalle en `MOTORES.md`
 
 ## 1. Ventas y clientes nuevos
-- noticias ultimo dia: **404** (-2 vs ayer)
+- noticias ultimo dia: **404**
 - loterias con numeros: **3**
-- motores existentes ok: **63** (-2 vs ayer)
+- motores existentes ok: **63**
 - paginas publicadas: **29**
 - Premium: producto creado en Stripe (3 USD/mes) pero sin enlace de pago activo; nadie puede pagar todavia. Solo tu puedes aprobarlo.
 

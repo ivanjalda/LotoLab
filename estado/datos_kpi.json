@@ -1,7 +1,7 @@
 {
  "motor": "datos_kpi",
  "firma": "— Azar, Datos y fiabilidad de LotoPulse",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
   "hoy": {
    "noticias_ultimo_dia": 404,
@@ -10,9 +10,9 @@
    "paginas_publicadas": 29
   },
   "cambio_vs_ultimo": {
-   "noticias_ultimo_dia": -2,
+   "noticias_ultimo_dia": 0,
    "loterias_con_numeros": 0,
-   "motores_existentes_ok": -2,
+   "motores_existentes_ok": 0,
    "paginas_publicadas": 0
   }
  }

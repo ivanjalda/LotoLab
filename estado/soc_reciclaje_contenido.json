@@ -1,9 +1,9 @@
 {
  "motor": "soc_reciclaje_contenido",
  "firma": "— Sorteo, Redes sociales de LotoPulse",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "resultado": {
-  "piezas_en_colas": 30,
+  "piezas_en_colas": 36,
   "elegibles": 0,
   "primera_pieza": "2026-12-07"
  }

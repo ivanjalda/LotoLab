@@ -1,6 +1,6 @@
 # Imagenes sin ancho y alto
 
-> Motor `calidad_imagenes_dimensiones` · LotoPulse · 2026-12-10
+> Motor `calidad_imagenes_dimensiones` · LotoPulse · 2026-12-14
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Anadir `width` y `height` (o `aspect-ratio` en CSS) reduce el salto de diseno (CLS), una de las tres medidas de velocidad de Google.

@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-13",
- "segundos": 6.1,
+ "fecha": "2026-12-14",
+ "segundos": 5.9,
  "motores_ejecutados": 65,
  "fallos": [],
  "aplicados_total": 3,
@@ -12,7 +12,7 @@
    "h": 6,
    "a": 1,
    "ap": 0,
-   "s": 0.24
+   "s": 0.26
   },
   "aprendizaje": {
    "ok": true,
@@ -20,7 +20,7 @@
    "h": 17,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "calidad_contraste": {
    "ok": true,
@@ -28,7 +28,15 @@
    "h": 5,
    "a": 1,
    "ap": 0,
-   "s": 0.24
+   "s": 0.26
+  },
+  "calidad_imagenes_dimensiones": {
+   "ok": true,
+   "resumen": "7 de 31 imagenes sin ancho y alto",
+   "h": 7,
+   "a": 1,
+   "ap": 0,
+   "s": 0.04
   },
   "calidad_schema_valido": {
    "ok": true,
@@ -36,7 +44,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.11
+   "s": 0.2
   },
   "calidad_velocidad_real": {
    "ok": true,
@@ -44,15 +52,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.4
-  },
-  "com_respuestas_resenas": {
-   "ok": true,
-   "resumen": "respuestas tipo a resenas en 2 idiomas",
-   "h": 0,
-   "a": 4,
-   "ap": 0,
-   "s": 0.01
+   "s": 0.39
   },
   "contenido_actualizacion": {
    "ok": true,
@@ -60,7 +60,7 @@
    "h": 20,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "cro_autoridad_enlaces": {
    "ok": true,
@@ -84,7 +84,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.07
   },
   "cro_confianza_bloque": {
    "ok": true,
@@ -92,7 +92,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.05
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -110,29 +110,13 @@
    "ap": 0,
    "s": 0.01
   },
-  "cro_faq_objeciones": {
-   "ok": true,
-   "resumen": "4 objeciones preparadas (plantilla)",
-   "h": 0,
-   "a": 4,
-   "ap": 0,
-   "s": 0.0
-  },
-  "cro_imanes": {
-   "ok": true,
-   "resumen": "5 imanes de captacion propuestos (plantilla)",
-   "h": 0,
-   "a": 5,
-   "ap": 0,
-   "s": 0.0
-  },
   "cro_prueba_social": {
    "ok": true,
    "resumen": "1 cifras reales disponibles para la web y las redes",
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.04
   },
   "cumplimiento_cambios_normativa": {
    "ok": true,
@@ -140,7 +124,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.25
+   "s": 0.21
   },
   "datos_cambios_dia": {
    "ok": true,
@@ -148,7 +132,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -156,7 +140,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 5.88
+   "s": 5.76
   },
   "datos_embudo_real": {
    "ok": true,
@@ -172,15 +156,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.1
   },
   "datos_presupuesto_minutos": {
    "ok": true,
-   "resumen": "8.0 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "resumen": "7.7 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 5.87
+   "s": 5.75
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -188,13 +172,13 @@
    "h": 9,
    "a": 1,
    "ap": 0,
-   "s": 0.07
+   "s": 0.15
   },
   "evolucion": {
    "ok": true,
-   "resumen": "17 sustituciones y 4 motores nuevos propuestos (confianza baja)",
+   "resumen": "17 sustituciones y 6 motores nuevos propuestos (confianza baja)",
    "h": 17,
-   "a": 21,
+   "a": 23,
    "ap": 0,
    "s": 0.0
   },
@@ -228,7 +212,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.14
+   "s": 0.03
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -236,7 +220,7 @@
    "h": 1,
    "a": 0,
    "ap": 1,
-   "s": 0.08
+   "s": 0.06
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -260,7 +244,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.06
   },
   "leg_privacidad_contenido": {
    "ok": true,
@@ -268,7 +252,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.01
   },
   "leg_terminos_cancelacion": {
    "ok": true,
@@ -276,7 +260,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "loto_ayuda_juego_enlaces": {
    "ok": true,
@@ -284,7 +268,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.29
+   "s": 0.24
   },
   "loto_botes_contenido": {
    "ok": true,
@@ -292,7 +276,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.04
   },
   "loto_calendario_sorteos": {
    "ok": true,
@@ -300,7 +284,7 @@
    "h": 9,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.04
   },
   "loto_cobertura_idiomas_loteria": {
    "ok": true,
@@ -308,15 +292,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.09
+   "s": 0.07
   },
   "loto_cola_aviso_18": {
    "ok": true,
-   "resumen": "42 piezas en colas; 0 sin +18 y 0 sin frase de no-prediccion",
+   "resumen": "48 piezas en colas; 0 sin +18 y 0 sin frase de no-prediccion",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.1
   },
   "loto_comprobador_cobertura": {
    "ok": true,
@@ -324,7 +308,7 @@
    "h": 6,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.02
   },
   "loto_falacia_jugador_contenido": {
    "ok": true,
@@ -332,7 +316,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.08
   },
   "loto_juego_responsable": {
    "ok": true,
@@ -340,7 +324,7 @@
    "h": 9,
    "a": 1,
    "ap": 0,
-   "s": 0.22
+   "s": 0.17
   },
   "loto_lenguaje_urgencia": {
    "ok": true,
@@ -348,7 +332,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.08
+   "s": 0.09
   },
   "loto_loterias_sin_pagina": {
    "ok": true,
@@ -356,7 +340,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.06
   },
   "loto_no_prediccion": {
    "ok": true,
@@ -364,7 +348,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.61
+   "s": 0.67
   },
   "loto_probabilidades_oficiales": {
    "ok": true,
@@ -372,7 +356,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.13
+   "s": 0.22
   },
   "mail_asuntos": {
    "ok": true,
@@ -382,13 +366,13 @@
    "ap": 0,
    "s": 0.0
   },
-  "mail_reactivacion": {
+  "mail_boletin_semanal": {
    "ok": true,
-   "resumen": "3 correos de reactivacion (plantilla)",
+   "resumen": "boletin semanal (plantilla); 12 paginas nuevas esta semana",
    "h": 0,
-   "a": 3,
+   "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "seo_faq_schema": {
    "ok": true,
@@ -404,7 +388,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.04
   },
   "seo_meta_descripcion": {
    "ok": true,
@@ -462,14 +446,6 @@
    "ap": 0,
    "s": 0.0
   },
-  "soc_backlinks": {
-   "ok": true,
-   "resumen": "4 tipos de objetivo de enlaces (plantilla)",
-   "h": 0,
-   "a": 1,
-   "ap": 0,
-   "s": 0.01
-  },
   "soc_calendario": {
    "ok": true,
    "resumen": "30 publicaciones planificadas a 30 dias",
@@ -484,7 +460,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "soc_hashtags": {
    "ok": true,
@@ -492,7 +468,15 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
+  },
+  "soc_instagram": {
+   "ok": true,
+   "resumen": "16 ideas para Instagram/Facebook (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.0
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -500,11 +484,19 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
+  },
+  "soc_pinterest": {
+   "ok": true,
+   "resumen": "16 ideas para Pinterest (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 0.01
   },
   "soc_reciclaje_contenido": {
    "ok": true,
-   "resumen": "30 piezas en las colas, 0 con mas de 60 dias (primera: 2026-12-07)",
+   "resumen": "36 piezas en las colas, 0 con mas de 60 dias (primera: 2026-12-07)",
    "h": 0,
    "a": 0,
    "ap": 0,
@@ -515,6 +507,14 @@
    "resumen": "60 enlaces con UTM listos",
    "h": 0,
    "a": 1,
+   "ap": 0,
+   "s": 0.02
+  },
+  "soc_videos_cortos_guion_largo": {
+   "ok": true,
+   "resumen": "3 guiones de video (plantilla)",
+   "h": 3,
+   "a": 3,
    "ap": 0,
    "s": 0.0
   },
