@@ -1,6 +1,6 @@
 # Plan de pruebas A/B
 
-> Motor `cro_prueba_ab_real` · LotoPulse · 2026-12-10
+> Motor `cro_prueba_ab_real` · LotoPulse · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Estado de la medicion: **sin datos todavia (la analitica propia no esta activa)**.

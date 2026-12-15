@@ -1,6 +1,6 @@
 # Angulos de prensa con datos propios
 
-> Motor `captacion_digital_pr_datos` · LotoPulse · 2026-12-10
+> Motor `captacion_digital_pr_datos` · LotoPulse · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Cifras que se pueden comprobar en el repositorio hoy:

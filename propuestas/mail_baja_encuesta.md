@@ -1,6 +1,6 @@
 # Encuesta de baja y recuperacion
 
-> Motor `mail_baja_encuesta` · LotoPulse · 2026-12-10
+> Motor `mail_baja_encuesta` · LotoPulse · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Encuesta de baja (una pantalla)**

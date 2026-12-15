@@ -1,6 +1,6 @@
 # Preguntas largas para responder en la web
 
-> Motor `kw_preguntas` · LotoPulse · 2026-12-14
+> Motor `kw_preguntas` · LotoPulse · 2026-12-15
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 - [es] ¿Como funciona crea tu cuenta gratis · lotopulse? → anadir a https://lotopulse.com/cuenta.html
@@ -11,8 +11,8 @@
 - [es] ¿Que errores evitar con términos de uso? → anadir a https://lotopulse.com/terminos.html
 - [es] ¿Como funciona lotopulse premium? → anadir a https://lotopulse.com/premium.html
 - [es] ¿Que errores evitar con lotopulse premium? → anadir a https://lotopulse.com/premium.html
-- [es] ¿Como funciona números de hoy domingo, 13 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
-- [es] ¿Que errores evitar con números de hoy domingo, 13 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
+- [es] ¿Como funciona números de hoy martes, 15 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
+- [es] ¿Que errores evitar con números de hoy martes, 15 de diciembre de 2026? → anadir a https://lotopulse.com/hoy.html
 - [es] ¿Como funciona estadísticas de el gordo de la primitiva? → anadir a https://lotopulse.com/estadisticas-el-gordo.html
 - [es] ¿Que errores evitar con estadísticas de el gordo de la primitiva? → anadir a https://lotopulse.com/estadisticas-el-gordo.html
 - [es] ¿Como funciona estadísticas de la primitiva? → anadir a https://lotopulse.com/estadisticas-primitiva.html

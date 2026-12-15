@@ -1,16 +1,25 @@
 {
  "motor": "apr_ranking_ventas",
  "firma": "— Rueda, Aprendizaje y evolucion de LotoPulse",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
   "motores_de_ventas": 75,
   "mudos": [
    "seo_faq_schema",
    "cro_embudo_pasos",
+   "soc_reciclaje_contenido",
    "soc_calidad_filtro",
+   "loto_probabilidades_oficiales",
+   "loto_lenguaje_urgencia",
+   "loto_cola_aviso_18",
+   "loto_cobertura_idiomas_loteria",
    "loto_botes_contenido",
+   "leg_afirmaciones_absolutas",
    "datos_kpi",
-   "datos_cambios_dia"
+   "datos_embudo_real",
+   "datos_cambios_dia",
+   "cumplimiento_cambios_normativa",
+   "cro_checkout_friccion"
   ]
  }
 }
