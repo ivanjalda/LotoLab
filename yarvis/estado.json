@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T05:52:51+00:00",
+ "actualizado": "2026-12-16T17:03:27+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -70,6 +70,31 @@
   ]
  },
  "ejecuciones": {
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:53:15Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:09:13Z",
+   "fallos_recientes": 0
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:04:47Z",
+   "fallos_recientes": 0
+  },
+  "loteria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T14:31:36Z",
+   "fallos_recientes": 1
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T05:52:57Z",
+   "fallos_recientes": 0
+  },
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T04:44:09Z",
@@ -90,34 +115,9 @@
    "fecha": "2026-12-16T02:19:34Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T02:03:46Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:23:52Z",
-   "fallos_recientes": 0
-  },
-  "motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:20:08Z",
-   "fallos_recientes": 0
-  },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T15:34:20Z",
-   "fallos_recientes": 0
-  },
-  "loteria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T14:43:44Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T11:59:16Z",
    "fallos_recientes": 0
   },
   "prediccion-semanal.yml": {
