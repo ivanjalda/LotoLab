@@ -21,6 +21,8 @@ jobs:
           python-version: "3.12"
 
       - name: Descargar datos y calcular estadisticas
+        # si la fuente de EE. UU. falla, los datos de España y los botes se siguen actualizando
+        continue-on-error: true
         run: python scripts/loteria_engine.py
 
       - name: Calcular combinaciones sugeridas y historial

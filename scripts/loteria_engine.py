@@ -15,6 +15,7 @@ Reglas del motor:
 """
 
 import csv
+import re
 import io
 import json
 import os
@@ -115,6 +116,34 @@ def download(url):
             ultimo_error = e
             time.sleep(5 * (intento + 1))
     raise RuntimeError("No se pudo descargar la fuente: %s" % ultimo_error)
+
+
+def urls_de(cfg):
+    """Direcciones de la fuente en orden. data.ny.gov (Socrata) empezó a responder 410 Gone en la descarga antigua
+    (/api/views/ID/rows.csv) el 16/12/2026; se prueban también la API de datos (SODA2 /resource/) y la exportación
+    nueva (SODA3 /api/v3/views/ID/export.csv). Son el mismo conjunto de datos oficial."""
+    urls = [cfg["url"]]
+    m = re.search(r"https://([^/]+)/api/views/([a-z0-9]{4}-[a-z0-9]{4})/", cfg["url"])
+    if m:
+        host, ident = m.group(1), m.group(2)
+        urls += ["https://%s/resource/%s.csv?$limit=50000&$order=draw_date" % (host, ident),
+                 "https://%s/api/v3/views/%s/export.csv" % (host, ident)]
+    return urls
+
+
+def descargar_fuente(cfg):
+    """Prueba cada dirección y se queda con la primera que trae sorteos válidos (los mismos controles de siempre)."""
+    errores = []
+    for url in urls_de(cfg):
+        try:
+            draws, bad = parse_rows(download(url), cfg)
+            check_source(draws, bad)
+            if url != cfg["url"]:
+                print("    %s: usada la dirección alternativa %s" % (cfg["id"], url))
+            return draws, bad
+        except Exception as e:  # noqa: BLE001
+            errores.append("%s → %s" % (url.split("?")[0], e))
+    raise RuntimeError(" | ".join(errores))
 
 
 def norm_key(k):
@@ -348,9 +377,7 @@ def main():
     ok_count = 0
     for cfg in LOTTERIES:
         try:
-            texto = download(cfg["url"])
-            draws, bad = parse_rows(texto, cfg)
-            check_source(draws, bad)
+            draws, bad = descargar_fuente(cfg)
             resultado = build(cfg, draws, bad)
             cambio = save_json_if_changed(os.path.join(DATA_DIR, cfg["id"] + ".json"), resultado)
             status[cfg["id"]] = {"ok": True, "last_draw": draws[-1]["date"],
