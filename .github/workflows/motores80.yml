@@ -52,6 +52,7 @@ jobs:
         run: |
           git config user.name "motores-Bombo"
           git config user.email "motores@users.noreply.github.com"
+          python3 scripts/guardia_js.py
           git add -A
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Motores Bombo: resultados y mejoras del dia"

@@ -46,6 +46,7 @@ jobs:
         run: |
           git config user.name "c16-seo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 scripts/guardia_js.py
           for f in mapa-web.html sitemap-c16.xml robots.txt data/c16_seo_state.json index.html en/index.html; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
