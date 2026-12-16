@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-15T11:59:09+00:00",
+ "actualizado": "2026-12-16T05:52:51+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -33,6 +33,9 @@
   "telegram": true
  },
  "automatizaciones": {
+  "c16-seo-diario.yml": [
+   "32 9 * * *"
+  ],
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
@@ -69,52 +72,57 @@
  "ejecuciones": {
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-15T07:37:03Z",
+   "fecha": "2026-12-16T04:44:09Z",
+   "fallos_recientes": 0
+  },
+  "suscriptores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T03:12:19Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:38:12Z",
+   "fallos_recientes": 0
+  },
+  "publicar-redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:19:34Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T02:03:46Z",
+   "fallos_recientes": 0
+  },
+  "viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:23:52Z",
+   "fallos_recientes": 0
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T01:20:08Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T15:34:20Z",
+   "fallos_recientes": 0
+  },
+  "loteria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T14:43:44Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-15T11:59:16Z",
    "fallos_recientes": 0
   },
   "prediccion-semanal.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T04:58:18Z",
-   "fallos_recientes": 0
-  },
-  "suscriptores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T04:02:57Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T02:38:38Z",
-   "fallos_recientes": 0
-  },
-  "publicar-redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T01:40:32Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T01:02:09Z",
-   "fallos_recientes": 0
-  },
-  "viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:59:01Z",
-   "fallos_recientes": 0
-  },
-  "motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T22:52:38Z",
-   "fallos_recientes": 0
-  },
-  "loteria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T15:42:33Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-14T13:55:19Z",
    "fallos_recientes": 0
   }
  },
