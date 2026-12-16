@@ -70,6 +70,15 @@ def escribir_texto(ruta, txt):
         f.write(txt)
 
 
+
+# Modelos de Gemini en orden (comprobados en la documentación de Google el 16/12/2026).
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
+def modelos_gemini():
+    pref = [(E("GEMINI_MODEL") or "").strip()] + [m.strip() for m in (E("GEMINI_MODELS") or "").split(",")]
+    return list(dict.fromkeys([m for m in pref if m] + MODELOS_GEMINI))
+
 def http(url, datos=None, cab=None, timeout=20, metodo=None, max_bytes=2_000_000):
     req = urllib.request.Request(url, headers=cab or {}, method=metodo)
     if datos is not None:
@@ -423,13 +432,24 @@ class Ctx:
     def _llamar(self, prov, var, sistema, prompt, max_tokens):
         clave = (E(var) or "").strip()
         if prov == "gemini":
-            mod = E("GEMINI_MODEL") or "gemini-2.0-flash"
-            url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (mod, urllib.parse.quote(clave))
-            _, b = http(url, {"systemInstruction": {"parts": [{"text": sistema}]},
-                              "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                              "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.6}}, timeout=60)
-            j = json.loads(b)
-            return j["candidates"][0]["content"]["parts"][0]["text"]
+            # Google retira modelos para cuentas nuevas (404): se prueban en orden; GEMINI_MODELS los cambia.
+            ultimo = None
+            for mod in modelos_gemini():
+                url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (mod, urllib.parse.quote(clave))
+                try:
+                    _, b = http(url, {"systemInstruction": {"parts": [{"text": sistema}]},
+                                      "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                                      "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.6}}, timeout=60)
+                except urllib.error.HTTPError as ex:
+                    if ex.code in (400, 404, 429, 500, 503):
+                        ultimo = ex
+                        continue  # modelo retirado, sin cuota u ocupado: el siguiente
+                    raise
+                j = json.loads(b)
+                return j["candidates"][0]["content"]["parts"][0]["text"]
+            if ultimo:
+                raise ultimo
+            return None
         if prov in ("groq", "openrouter"):
             if prov == "groq":
                 url, mod = "https://api.groq.com/openai/v1/chat/completions", E("GROQ_MODEL") or "openai/gpt-oss-120b"
