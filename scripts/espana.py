@@ -453,7 +453,7 @@ SOURCES = {
 # ---------------------------------------------------------------------------
 # Validacion
 # ---------------------------------------------------------------------------
-def validate(cfg, draws):
+def validate(cfg, draws, minimo=None):
     ok, bad = {}, 0
     for d in draws:
         try:
@@ -470,7 +470,7 @@ def validate(cfg, draws):
         except Exception:  # noqa: BLE001
             bad += 1
     out = [ok[k] for k in sorted(ok)]
-    if len(out) < cfg["min"]:
+    if len(out) < (cfg["min"] if minimo is None else minimo):
         raise RuntimeError("pocos sorteos validos (%d)" % len(out))
     return out, bad
 
@@ -718,6 +718,19 @@ def load_old(path):
         return None
 
 
+def expected_last(cfg, today):
+    """Fecha del ultimo sorteo que ya deberia estar publicado (el de hoy aun no: se celebra por la noche)."""
+    days = cfg.get("days")
+    if not days:
+        return None
+    d = today - timedelta(days=1)
+    for _ in range(8):
+        if d.weekday() in days:
+            return d
+        d -= timedelta(days=1)
+    return None
+
+
 def main(today=None, sources=None):
     today = today or datetime.now(timezone.utc).date()
     sources = sources or SOURCES
@@ -728,24 +741,40 @@ def main(today=None, sources=None):
         old = load_old(path)
         intentos = []
         elegido = None
+        esperado = expected_last(cfg, today)
         for fn in sources[cfg["id"]]:
             try:
                 raw, src = fn(cfg, today)
-                draws, bad = validate(cfg, raw)
-                fresh = (today - date.fromisoformat(draws[-1]["date"])).days <= 14
+                # con una fuente ya elegida, otra solo hace falta que traiga sorteos recientes validos
+                draws, bad = validate(cfg, raw, minimo=1 if elegido else None)
+                ultimo = date.fromisoformat(draws[-1]["date"])
+                # «Al dia» = tiene el ultimo sorteo que ya se ha celebrado. Si una copia va con dias de
+                # retraso se sigue probando las demas fuentes y se queda la que tenga el sorteo mas reciente.
+                fresh = (ultimo >= esperado) if esperado else (today - ultimo).days <= 14
                 intentos.append({"fuente": src["name"], "ok": True, "ultimo": draws[-1]["date"], "sorteos": len(draws)})
-                if elegido is None or (fresh and not elegido[3]):
+                if elegido is None:
                     elegido = (draws, src, bad, fresh)
+                elif draws[-1]["date"] > elegido[0][-1]["date"]:
+                    # se completan los sorteos que le faltan a la primera fuente (sin pisar los suyos)
+                    base, bsrc, bbad, _ = elegido
+                    have = {d["date"] for d in base}
+                    nuevos = [d for d in draws if d["date"] not in have]
+                    unido = sorted(base + nuevos, key=lambda d: d["date"])
+                    src2 = dict(bsrc)
+                    src2["name"] = "%s + %s (sorteos recientes)" % (bsrc["name"], src["name"])
+                    src2["official"] = bool(bsrc.get("official")) and bool(src.get("official"))
+                    elegido = (unido, src2, bbad, fresh)
                 if fresh:
                     break
             except Exception as e:  # noqa: BLE001
                 intentos.append({"fuente": fn.__name__, "ok": False, "error": str(e)[:160]})
-        st = {"intentos": intentos}
+        st = {"intentos": intentos, "esperado": esperado.isoformat() if esperado else None}
         if elegido and not (old and old.get("last_draw", "") > elegido[0][-1]["date"]):
             draws, src, bad, _ = elegido
             res = build(cfg, draws, src, bad, today, old)
             cambio = save_json_if_changed(path, res)
-            st.update({"ok": True, "last_draw": res["last_draw"], "source": src["name"]})
+            st.update({"ok": True, "last_draw": res["last_draw"], "source": src["name"],
+                       "al_dia": (not esperado) or res["last_draw"] >= esperado.isoformat()})
             ok_count += 1
             print("OK    %s: %d sorteos, ultimo %s, fuente: %s%s" % (cfg["id"], len(draws), res["last_draw"], src["name"], "" if cambio else " (sin cambios)"))
             for it in intentos:
