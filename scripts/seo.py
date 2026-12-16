@@ -19,11 +19,33 @@ import os
 import sys
 import urllib.request
 from math import comb
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import escape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from loteria_engine import DATA_DIR, BASE_DIR  # noqa: E402
+from loteria_engine import DATA_DIR, BASE_DIR, LOTTERIES  # noqa: E402
+
+# Dias de sorteo (0 = lunes). EE. UU.: los de loteria_engine.py. Espana: calendario oficial de SELAE.
+DIAS_SORTEO = {c["id"]: c["draw_days"] for c in LOTTERIES if c.get("draw_days")}
+DIAS_SORTEO.update({"es_euromillones": [1, 4], "es_primitiva": [0, 3, 5], "es_eurodreams": [0, 3], "es_elgordo": [6]})
+
+
+def proximo_sorteo(lot_id, hoy=None):
+    """Fecha (AAAA-MM-DD) del proximo sorteo segun su calendario semanal; hoy cuenta (los sorteos son por la noche)."""
+    dias = DIAS_SORTEO.get(lot_id)
+    if not dias:
+        return None
+    hoy = hoy or datetime.now(timezone.utc).date()
+    for i in range(8):
+        f = hoy + timedelta(days=i)
+        if f.weekday() in dias:
+            return f.isoformat()
+    return None
+
+
+def es_fecha_pasada(v, hoy=None):
+    hoy = (hoy or datetime.now(timezone.utc).date()).isoformat()
+    return bool(v) and len(str(v)) == 10 and str(v)[4] == "-" and str(v) < hoy
 
 SITE = "https://lotopulse.com"
 KEY = "0d7e907381486bf174dead38ece66acf"
@@ -217,10 +239,17 @@ def pagina(lot, d, botes, lang, grupo=None, odds=None, odds_p=None):
                          ("Numbers" if lang == "en" else "Números", lambda x: "".join(bola(n) for n in x["main"]) + bolas(x["bonus"]))])
     nb = (botes.get("lotteries", {}).get(lot["id"]) or {}).get("next") or {}
     jack = ("$" + fmt(nb["jackpot"]) if lot["id"].startswith("us_") else fmt(nb["jackpot"]) + " €") if nb.get("jackpot") else "—"
+    c4_sorteo = False
+    if jack != "—" and es_fecha_pasada(nb.get("date")):
+        jack = "—"  # bote de un sorteo que ya paso: no se ensena como si fuera el proximo
+    if jack == "—" and proximo_sorteo(lot["id"]):
+        jack, c4_sorteo = proximo_sorteo(lot["id"]), True
     ult0 = ult[0]
     faq = [(tt("q1"), tt("a1")), (tt("q2"), tt("a2")), (tt("q3"), tt("a3")), (tt("q4"), tt("a4"))]
     c2, c4 = t["c2"], t["c4"]
-    if d.get("proximo"):  # Espana: sin bote estimado en botes.json, se muestra la fecha del proximo sorteo
+    if c4_sorteo:
+        c4 = "Next draw" if lang == "en" else "Próximo sorteo"
+    if d.get("proximo") and not (c4_sorteo and es_fecha_pasada(d["proximo"])):  # Espana: fecha del proximo sorteo
         c4, jack = ("Next draw" if lang == "en" else "Próximo sorteo"), d["proximo"]
     if odds_p:  # Espana: se habla de primera categoria (en La Primitiva el bote va a la categoria especial)
         c2 = "First prize odds" if lang == "en" else "Probabilidad de 1.ª categoría"
