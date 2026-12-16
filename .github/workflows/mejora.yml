@@ -35,6 +35,9 @@ jobs:
       - name: Estudio de la competencia (3 paginas reales)
         run: python scripts/competencia.py
 
+      - name: Loterias de Mexico (Melate, Revancha, Revanchita)
+        run: python scripts/mexico.py
+
       - name: Guardar cambios
         run: |
           git config user.name "lotolab-bot"
