@@ -4,9 +4,9 @@
 **Motores:** 184 reales (87 existentes + 49 de la ola 80 + 48 de la ola 150; 75 de los nuevos son de ventas) · detalle en `MOTORES.md`
 
 ## 1. Ventas y clientes nuevos
-- noticias ultimo dia: **406** (+32 vs ayer)
+- noticias ultimo dia: **404** (+30 vs ayer)
 - loterias con numeros: **3**
-- motores existentes ok: **61** (-2 vs ayer)
+- motores existentes ok: **62** (-1 vs ayer)
 - paginas publicadas: **32** (+3 vs ayer)
 - Premium: producto creado en Stripe (3 USD/mes) pero sin enlace de pago activo; nadie puede pagar todavia. Solo tu puedes aprobarlo.
 
@@ -18,10 +18,10 @@
 5. Crear comprobador para: es_primitiva, es_bonoloto, es_euromillones _(motor loto_comprobador_cobertura)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **3**; revertidos por la puerta de calidad: **0**
+- Archivos cambiados: **2**; revertidos por la puerta de calidad: **0**
   - leg_avisos_pie: 1
-  - seo_migas_schema: 2
-  - seo_titulos_arreglo: 2
+  - seo_migas_schema: 1
+  - seo_titulos_arreglo: 1
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (57)
@@ -36,7 +36,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **62**, con fallo: **0**
-- Tiempo total: 6 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 165 motores puntuados, confianza baja; menos utiles: calidad_og_imagen, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real, leg_afirmaciones_absolutas, leg_enlaces_legales
+- Tiempo total: 7 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 165 motores puntuados, confianza media; menos utiles: calidad_og_imagen, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real, leg_afirmaciones_absolutas, leg_enlaces_legales
 
 — Bombo, equipo de LotoPulse · reporta a ALTAIR

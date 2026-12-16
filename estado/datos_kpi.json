@@ -4,15 +4,15 @@
  "fecha": "2026-12-16",
  "resultado": {
   "hoy": {
-   "noticias_ultimo_dia": 406,
+   "noticias_ultimo_dia": 404,
    "loterias_con_numeros": 3,
-   "motores_existentes_ok": 61,
+   "motores_existentes_ok": 62,
    "paginas_publicadas": 32
   },
   "cambio_vs_ultimo": {
-   "noticias_ultimo_dia": 32,
+   "noticias_ultimo_dia": 30,
    "loterias_con_numeros": 0,
-   "motores_existentes_ok": -2,
+   "motores_existentes_ok": -1,
    "paginas_publicadas": 3
   }
  }

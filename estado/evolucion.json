@@ -4,7 +4,7 @@
  "fecha": "2026-12-16",
  "resultado": {
   "fecha": "2026-12-16",
-  "confianza": "baja",
+  "confianza": "media",
   "reemplazos": [
    {
     "motor": "calidad_og_imagen",
@@ -17,7 +17,7 @@
    {
     "motor": "cro_checkout_friccion",
     "puntos": 30.0,
-    "ejecuciones": 7,
+    "ejecuciones": 8,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -25,7 +25,7 @@
    {
     "motor": "cumplimiento_cambios_normativa",
     "puntos": 30.0,
-    "ejecuciones": 7,
+    "ejecuciones": 8,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -33,7 +33,7 @@
    {
     "motor": "datos_embudo_real",
     "puntos": 30.0,
-    "ejecuciones": 7,
+    "ejecuciones": 8,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -41,7 +41,7 @@
    {
     "motor": "leg_afirmaciones_absolutas",
     "puntos": 30.0,
-    "ejecuciones": 7,
+    "ejecuciones": 8,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -49,7 +49,7 @@
    {
     "motor": "leg_enlaces_legales",
     "puntos": 30.0,
-    "ejecuciones": 9,
+    "ejecuciones": 10,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -57,7 +57,7 @@
    {
     "motor": "leg_formularios_privacidad",
     "puntos": 30.0,
-    "ejecuciones": 7,
+    "ejecuciones": 8,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -65,7 +65,7 @@
    {
     "motor": "leg_frases_prohibidas",
     "puntos": 30.0,
-    "ejecuciones": 9,
+    "ejecuciones": 10,
     "accion": "sustituir o bajar a semanal",
     "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": null
@@ -145,12 +145,21 @@
   ],
   "nuevos": [
    {
-    "hueco": "«leg_privacidad_contenido» encuentra problemas casi todos los dias y nadie los corrige",
+    "hueco": "«aprendizaje» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
-     "id": "leg_privacidad_contenido_arreglo",
-     "rol": "cumplimiento",
+     "id": "aprendizaje_arreglo",
+     "rol": "aprendizaje",
      "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de leg_privacidad_contenido y pasa la puerta de calidad."
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de aprendizaje y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«datos_workflows_audit» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "datos_workflows_audit_arreglo",
+     "rol": "datos",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_workflows_audit y pasa la puerta de calidad."
     }
    },
    {
@@ -163,24 +172,6 @@
     }
    },
    {
-    "hueco": "«loto_juego_responsable» encuentra problemas casi todos los dias y nadie los corrige",
-    "propuesta": {
-     "id": "loto_juego_responsable_arreglo",
-     "rol": "negocio",
-     "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de loto_juego_responsable y pasa la puerta de calidad."
-    }
-   },
-   {
-    "hueco": "«aprendizaje» encuentra problemas casi todos los dias y nadie los corrige",
-    "propuesta": {
-     "id": "aprendizaje_arreglo",
-     "rol": "aprendizaje",
-     "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de aprendizaje y pasa la puerta de calidad."
-    }
-   },
-   {
     "hueco": "«calidad_contraste» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
      "id": "calidad_contraste_arreglo",
@@ -190,12 +181,21 @@
     }
    },
    {
-    "hueco": "«datos_workflows_audit» encuentra problemas casi todos los dias y nadie los corrige",
+    "hueco": "«leg_privacidad_contenido» encuentra problemas casi todos los dias y nadie los corrige",
     "propuesta": {
-     "id": "datos_workflows_audit_arreglo",
-     "rol": "datos",
+     "id": "leg_privacidad_contenido_arreglo",
+     "rol": "cumplimiento",
      "ventas": false,
-     "desc": "Aplica automaticamente la correccion segura del hallazgo de datos_workflows_audit y pasa la puerta de calidad."
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de leg_privacidad_contenido y pasa la puerta de calidad."
+    }
+   },
+   {
+    "hueco": "«loto_juego_responsable» encuentra problemas casi todos los dias y nadie los corrige",
+    "propuesta": {
+     "id": "loto_juego_responsable_arreglo",
+     "rol": "negocio",
+     "ventas": false,
+     "desc": "Aplica automaticamente la correccion segura del hallazgo de loto_juego_responsable y pasa la puerta de calidad."
     }
    }
   ],

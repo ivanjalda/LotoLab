@@ -182,7 +182,7 @@ Todos los motores nuevos corren en una sola vuelta diaria (`motores/ejecutar.py`
 | 51 | Cobertura y paridad ES/EN de las FAQ del chat (clientes) | `scripts/motores_lib` | operativo |
 | 52 | Preguntas obligatorias presentes en el chat (clientes) | `scripts/motores_lib` | operativo |
 | 53 | Enlace de pago de Premium configurado (precios) | `scripts/motores_lib` | avisa de un hallazgo |
-| 54 | Botes candidatos a aviso por correo (retencion) | `scripts/motores_lib` | avisa de un hallazgo |
+| 54 | Botes candidatos a aviso por correo (retencion) | `scripts/motores_lib` | operativo |
 | 55 | Archivos de datos atrasados (recuperacion) | `scripts/motores_lib` | avisa de un hallazgo |
 | 56 | Exito de las ultimas ejecuciones y revision (recuperacion) | `scripts/motores_lib` | operativo |
 | 57 | Copia de seguridad por hash de data/*.json (recuperacion) | `scripts/motores_lib` | operativo |

@@ -10,7 +10,6 @@ Titulos largos (se cortan en Google a unos 60-65 caracteres):
 | el-gordo-statistics.html | 72 | El Gordo de la Primitiva Statistics: Hot and Overdue Numbers / LotoPulse | El Gordo de la Primitiva Statistics: Hot and Overdue Numbers |
 | index.html | 89 | LotoPulse: Powerball, Mega Millions & Spain lottery statistics / Estadísticas… | LotoPulse: Powerball, Mega Millions & Spain lottery statistics |
 | loteria-de-navidad.html | 78 | Lotería de Navidad 2026: premios, probabilidades y cuánto te queda / LotoPulse | Lotería de Navidad 2026: premios, probabilidades y cuánto te… |
-| mexico.html | 76 | Melate, Revancha y Revanchita: estadísticas y últimos resultados / LotoPulse | Melate, Revancha y Revanchita: estadísticas y últimos… |
 | spanish-christmas-lottery.html | 85 | Spanish Christmas Lottery 2026 (El Gordo): prizes, odds and what you keep /… | Spanish Christmas Lottery 2026 (El Gordo): prizes, odds and… |
 
 Titulos muy cortos (pierden palabras clave):

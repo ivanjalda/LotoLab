@@ -45,9 +45,9 @@
 - [en] What mistakes should you avoid with powerball statistics? → anadir a https://lotopulse.com/powerball-statistics.html
 - [en] How does millionaire for life statistics work? → anadir a https://lotopulse.com/millionaire-for-life-statistics.html
 - [en] What mistakes should you avoid with millionaire for life statistics? → anadir a https://lotopulse.com/millionaire-for-life-statistics.html
-- [en] How does did i win? powerball & mega millions number checker work? → anadir a https://lotopulse.com/lottery-number-checker.html
-- [en] What mistakes should you avoid with did i win? powerball & mega millions number checker? → anadir a https://lotopulse.com/lottery-number-checker.html
 - [en] How does spanish christmas lottery 2026 (el gordo) work? → anadir a https://lotopulse.com/spanish-christmas-lottery.html
 - [en] What mistakes should you avoid with spanish christmas lottery 2026 (el gordo)? → anadir a https://lotopulse.com/spanish-christmas-lottery.html
+- [en] How does did i win? powerball & mega millions number checker work? → anadir a https://lotopulse.com/lottery-number-checker.html
+- [en] What mistakes should you avoid with did i win? powerball & mega millions number checker? → anadir a https://lotopulse.com/lottery-number-checker.html
 
 — Cifra, Jefe de SEO de LotoPulse

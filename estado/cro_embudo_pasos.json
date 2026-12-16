@@ -5,8 +5,8 @@
  "resultado": {
   "paginas_con_llamada_al_alta": 31,
   "clics_desde_portada_al_alta": 1,
-  "paginas_alcanzables": 27,
-  "inalcanzables_desde_portada": 5,
+  "paginas_alcanzables": 30,
+  "inalcanzables_desde_portada": 2,
   "paginas_a_4_o_mas_clics": []
  }
 }
