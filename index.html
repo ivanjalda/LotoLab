@@ -1156,7 +1156,7 @@ function specialCardHtml(kind, lang) {
   for (i = 0; i < rows.length; i++) h += '<tr><td>' + rows[i][0] + '</td><td><b>' + rows[i][1] + '</b></td></tr>';
   h += '</table></div>' + (nav ? '' : '<p class="note">' + t.sx_nino_more + '</p>') + '<p class="note">' + fmt(t.sx_note, { src: src }) + '</p></details>';
   h += '<p class="note" style="margin-top:10px">' + t.sx_nopred + '</p>' + specialExtraHtml(kind, lang, Date.now());
-  h += '<p><a class="btn sm" href="https://www.loteriasyapuestas.es/" target="_blank" rel="noopener">' + t.sx_official + '</a> <button class="btn alt sm" data-view="calc">' + t.sx_calc + '</button></p></div>';
+  h += '<p>' + (nav ? '<a class="btn sm" href="/' + (lang === "es" ? 'loteria-de-navidad.html">Guía completa: premios, probabilidades y lo que te queda →' : 'spanish-christmas-lottery.html">Full guide: prizes, odds and what you keep →') + '</a> ' : '') + '<a class="btn sm" href="https://www.loteriasyapuestas.es/" target="_blank" rel="noopener">' + t.sx_official + '</a> <button class="btn alt sm" data-view="calc">' + t.sx_calc + '</button></p></div>';
   return h;
 }
 function renderSpecial() {
