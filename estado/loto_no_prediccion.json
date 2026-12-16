@@ -1,8 +1,13 @@
 {
  "motor": "loto_no_prediccion",
  "firma": "— Bombo, Especialista en loterias de LotoPulse",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "hallazgos": []
+  "hallazgos": [
+   [
+    "data/news.json",
+    "aumenta tus posibilidades de ganar"
+   ]
+  ]
  }
 }

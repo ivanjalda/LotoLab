@@ -1,27 +1,27 @@
 # Informe diario al Director — LotoPulse
 
-**Fecha:** 2026-12-15 · **De:** equipo Bombo · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-16 · **De:** equipo Bombo · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 **Motores:** 184 reales (87 existentes + 49 de la ola 80 + 48 de la ola 150; 75 de los nuevos son de ventas) · detalle en `MOTORES.md`
 
 ## 1. Ventas y clientes nuevos
-- noticias ultimo dia: **374** (-30 vs ayer)
+- noticias ultimo dia: **406** (+32 vs ayer)
 - loterias con numeros: **3**
-- motores existentes ok: **63**
-- paginas publicadas: **29**
+- motores existentes ok: **61** (-2 vs ayer)
+- paginas publicadas: **32** (+3 vs ayer)
 - Premium: producto creado en Stripe (3 USD/mes) pero sin enlace de pago activo; nadie puede pagar todavia. Solo tu puedes aprobarlo.
 
 ## 2. Cinco acciones principales para ALTAIR
-1. Publicar una 404 util (borrador listo) _(motor cro_404_util)_
-2. Poner captura de contactos en 18 guias largas _(motor cro_captura_email_cobertura)_
-3. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
-4. Crear pagina para «estadisticas primitiva» _(motor kw_huecos)_
-5. Completar los terminos de uso: falta Renovacion automatica o no _(motor leg_terminos_cancelacion)_
+1. Poner captura de contactos en 20 guias largas _(motor cro_captura_email_cobertura)_
+2. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
+3. Crear pagina para «estadisticas primitiva» _(motor kw_huecos)_
+4. Completar los terminos de uso: falta Renovacion automatica o no _(motor leg_terminos_cancelacion)_
+5. Crear comprobador para: es_primitiva, es_bonoloto, es_euromillones _(motor loto_comprobador_cobertura)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **2**; revertidos por la puerta de calidad: **0**
+- Archivos cambiados: **3**; revertidos por la puerta de calidad: **0**
   - leg_avisos_pie: 1
-  - seo_migas_schema: 1
-  - seo_titulos_arreglo: 1
+  - seo_migas_schema: 2
+  - seo_titulos_arreglo: 2
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (57)
@@ -35,8 +35,8 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Crear una clave gratuita de PageSpeed (Google Cloud, API «PageSpeed Insights») y guardarla como secreto PSI_API_KEY: sin ella Google rechaza las mediciones de velocidad (error 429).
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **68**, con fallo: **0**
+- Ejecutados hoy: **62**, con fallo: **0**
 - Tiempo total: 6 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 165 motores puntuados, confianza baja; menos utiles: calidad_og_imagen, calidad_schema_valido, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real, leg_afirmaciones_absolutas
+- Aprendizaje: 165 motores puntuados, confianza baja; menos utiles: calidad_og_imagen, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real, leg_afirmaciones_absolutas, leg_enlaces_legales
 
 — Bombo, equipo de LotoPulse · reporta a ALTAIR

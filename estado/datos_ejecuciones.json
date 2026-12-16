@@ -1,28 +1,38 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Azar, Datos y fiabilidad de LotoPulse",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "flujos": {
-   "director-yarvis.yml": {
-    "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 14,
-    "exitos": 14,
+   "c16-seo-diario.yml": {
+    "nombre": "C16 SEO diario (IndexNow + mapa del sitio)",
+    "ejecuciones": 1,
+    "exitos": 1,
     "fiabilidad": 1.0,
-    "seg_medio": 14.7,
+    "seg_medio": 11.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.81
+    "ejec_por_dia": 1.0
+   },
+   "director-yarvis.yml": {
+    "nombre": "Director (informa a YARVIS)",
+    "ejecuciones": 15,
+    "exitos": 15,
+    "fiabilidad": 1.0,
+    "seg_medio": 14.6,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.73
    },
    "loteria.yml": {
     "nombre": "Actualizar datos LotoLab",
     "ejecuciones": 30,
-    "exitos": 28,
-    "fiabilidad": 0.93,
-    "seg_medio": 124.1,
+    "exitos": 29,
+    "fiabilidad": 0.97,
+    "seg_medio": 125.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.6
+    "ejec_por_dia": 1.56
    },
    "mantenimiento.yml": {
     "nombre": "Mantenimiento LotoLab",
@@ -32,12 +42,12 @@
     "seg_medio": 29.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.88
+    "ejec_por_dia": 2.79
    },
    "mejora.yml": {
     "nombre": "Mejora diaria LotoPulse",
-    "ejecuciones": 18,
-    "exitos": 18,
+    "ejecuciones": 19,
+    "exitos": 19,
     "fiabilidad": 1.0,
     "seg_medio": 20.2,
     "racha_fallos": 0,
@@ -46,23 +56,23 @@
    },
    "motores.yml": {
     "nombre": "Motores de LotoPulse (diario)",
-    "ejecuciones": 7,
-    "exitos": 7,
+    "ejecuciones": 8,
+    "exitos": 8,
     "fiabilidad": 1.0,
-    "seg_medio": 12.9,
+    "seg_medio": 12.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.11
+    "ejec_por_dia": 1.08
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 6,
-    "exitos": 6,
+    "ejecuciones": 7,
+    "exitos": 7,
     "fiabilidad": 1.0,
-    "seg_medio": 29.0,
+    "seg_medio": 28.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.41
+    "ejec_por_dia": 1.28
    },
    "prediccion-semanal.yml": {
     "nombre": "Predicción semanal (resumen a Telegram)",
@@ -86,33 +96,33 @@
    },
    "publicar-redes.yml": {
     "nombre": "Publicación en redes con veto de 2 horas (en seco hasta tener token)",
-    "ejecuciones": 11,
-    "exitos": 11,
+    "ejecuciones": 12,
+    "exitos": 12,
     "fiabilidad": 1.0,
-    "seg_medio": 11.8,
+    "seg_medio": 11.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.61
+    "ejec_por_dia": 1.53
    },
    "suscriptores.yml": {
     "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
-    "ejecuciones": 9,
-    "exitos": 8,
-    "fiabilidad": 0.89,
-    "seg_medio": 13.2,
+    "ejecuciones": 10,
+    "exitos": 9,
+    "fiabilidad": 0.9,
+    "seg_medio": 13.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.38
+    "ejec_por_dia": 1.34
    },
    "viralidad.yml": {
     "nombre": "Motor de viralidad (diario)",
-    "ejecuciones": 7,
-    "exitos": 7,
+    "ejecuciones": 8,
+    "exitos": 8,
     "fiabilidad": 1.0,
-    "seg_medio": 11.9,
+    "seg_medio": 11.6,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.12
+    "ejec_por_dia": 1.09
    }
   },
   "con_problemas": []

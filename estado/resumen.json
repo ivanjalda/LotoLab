@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-15",
- "segundos": 5.7,
- "motores_ejecutados": 69,
+ "fecha": "2026-12-16",
+ "segundos": 5.6,
+ "motores_ejecutados": 63,
  "fallos": [],
- "aplicados_total": 3,
+ "aplicados_total": 5,
  "ia_usada": {},
  "motores": {
   "apr_ranking_ventas": {
@@ -12,15 +12,15 @@
    "h": 15,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.28
   },
   "aprendizaje": {
    "ok": true,
-   "resumen": "165 motores puntuados (confianza baja); peores: calidad_og_imagen, calidad_schema_valido, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real",
+   "resumen": "165 motores puntuados (confianza baja); peores: calidad_og_imagen, cro_checkout_friccion, cumplimiento_cambios_normativa, datos_embudo_real, leg_afirmaciones_absolutas",
    "h": 17,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "calidad_contraste": {
    "ok": true,
@@ -28,19 +28,11 @@
    "h": 5,
    "a": 1,
    "ap": 0,
-   "s": 0.17
-  },
-  "calidad_og_imagen": {
-   "ok": true,
-   "resumen": "1 imagenes sociales distintas; 0 con problema",
-   "h": 0,
-   "a": 0,
-   "ap": 0,
-   "s": 0.19
+   "s": 0.26
   },
   "calidad_schema_valido": {
    "ok": true,
-   "resumen": "33 bloques JSON-LD revisados; 0 con error",
+   "resumen": "37 bloques JSON-LD revisados; 0 con error",
    "h": 0,
    "a": 0,
    "ap": 0,
@@ -52,39 +44,31 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.29
+   "s": 0.35
   },
-  "captacion_digital_pr_datos": {
+  "com_nps": {
    "ok": true,
-   "resumen": "2 angulos de prensa con 2 datos reales",
-   "h": 2,
-   "a": 1,
-   "ap": 0,
-   "s": 0.03
-  },
-  "com_resenas": {
-   "ok": true,
-   "resumen": "peticiones de resena (plantilla)",
+   "resumen": "encuesta NPS (plantilla)",
    "h": 0,
-   "a": 2,
+   "a": 1,
    "ap": 0,
    "s": 0.02
   },
   "contenido_actualizacion": {
    "ok": true,
-   "resumen": "20 paginas con fecha; la mas urgente: index.html",
-   "h": 20,
-   "a": 1,
-   "ap": 0,
-   "s": 0.01
-  },
-  "cro_404_util": {
-   "ok": true,
-   "resumen": "no hay 404.html; borrador util en propuestas/landings/404.html",
-   "h": 1,
+   "resumen": "22 paginas con fecha; la mas urgente: index.html",
+   "h": 22,
    "a": 1,
    "ap": 0,
    "s": 0.02
+  },
+  "contenido_glosario": {
+   "ok": true,
+   "resumen": "12 terminos de glosario en borradores por idioma",
+   "h": 12,
+   "a": 1,
+   "ap": 0,
+   "s": 0.04
   },
   "cro_autoridad_enlaces": {
    "ok": true,
@@ -92,15 +76,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "cro_captura_email_cobertura": {
    "ok": true,
-   "resumen": "18 guias largas sin captura de contactos",
-   "h": 18,
+   "resumen": "20 guias largas sin captura de contactos",
+   "h": 20,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.06
   },
   "cro_checkout_friccion": {
    "ok": true,
@@ -108,20 +92,20 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.06
   },
   "cro_confianza_bloque": {
    "ok": true,
-   "resumen": "cifras de confianza: 27 paginas, 1 fuentes oficiales",
+   "resumen": "cifras de confianza: 30 paginas, 1 fuentes oficiales",
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.04
   },
   "cro_embudo_pasos": {
    "ok": true,
-   "resumen": "alta a 1 clic(s) de la portada; 0 paginas a 4+ clics; 2 inalcanzables desde la portada",
-   "h": 2,
+   "resumen": "alta a 1 clic(s) de la portada; 0 paginas a 4+ clics; 5 inalcanzables desde la portada",
+   "h": 5,
    "a": 0,
    "ap": 0,
    "s": 0.0
@@ -132,15 +116,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.02
-  },
-  "cro_prueba_ab_real": {
-   "ok": true,
-   "resumen": "6 experimentos A/B definidos; analitica pendiente",
-   "h": 6,
-   "a": 1,
-   "ap": 0,
-   "s": 0.03
+   "s": 0.01
   },
   "cro_prueba_social": {
    "ok": true,
@@ -150,37 +126,29 @@
    "ap": 0,
    "s": 0.01
   },
-  "cro_titulares": {
-   "ok": true,
-   "resumen": "variantes A/B para las paginas clave (plantilla)",
-   "h": 0,
-   "a": 8,
-   "ap": 0,
-   "s": 0.0
-  },
   "cumplimiento_cambios_normativa": {
    "ok": true,
    "resumen": "0 fuentes oficiales vigiladas (1 hoy, 0 nuevas); 0 con cambios y 0 rotas",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.2
+   "s": 0.21
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "29 paginas: 0 nuevas, 19 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "32 paginas: 3 nuevas, 19 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "datos_ejecuciones": {
    "ok": true,
-   "resumen": "11 flujos leidos, 0 con fiabilidad baja o fallos seguidos ()",
+   "resumen": "12 flujos leidos, 0 con fiabilidad baja o fallos seguidos ()",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 5.51
+   "s": 5.38
   },
   "datos_embudo_real": {
    "ok": true,
@@ -188,7 +156,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.05
   },
   "datos_kpi": {
    "ok": true,
@@ -196,7 +164,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.04
   },
   "datos_presupuesto_minutos": {
    "ok": true,
@@ -204,15 +172,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 5.51
+   "s": 5.38
   },
   "datos_workflows_audit": {
    "ok": true,
-   "resumen": "11 flujos, 9 con avisos",
+   "resumen": "12 flujos, 9 con avisos",
    "h": 9,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.12
   },
   "evolucion": {
    "ok": true,
@@ -220,7 +188,7 @@
    "h": 17,
    "a": 23,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "informe_director": {
    "ok": true,
@@ -236,15 +204,15 @@
    "h": 16,
    "a": 10,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "kw_preguntas": {
    "ok": true,
-   "resumen": "44 preguntas nuevas para anadir como FAQ",
-   "h": 44,
+   "resumen": "46 preguntas nuevas para anadir como FAQ",
+   "h": 46,
    "a": 20,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "leg_afirmaciones_absolutas": {
    "ok": true,
@@ -252,7 +220,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.08
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -260,7 +228,7 @@
    "h": 1,
    "a": 0,
    "ap": 1,
-   "s": 0.14
+   "s": 0.06
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -276,7 +244,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.05
   },
   "leg_frases_prohibidas": {
    "ok": true,
@@ -284,7 +252,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.05
   },
   "leg_privacidad_contenido": {
    "ok": true,
@@ -300,7 +268,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.02
   },
   "loto_ayuda_juego_enlaces": {
    "ok": true,
@@ -308,7 +276,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.11
+   "s": 0.33
   },
   "loto_botes_contenido": {
    "ok": true,
@@ -316,15 +284,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
-  },
-  "loto_calculadora_probabilidad": {
-   "ok": true,
-   "resumen": "calculadora educativa de probabilidad preparada (propuesta)",
-   "h": 1,
-   "a": 1,
-   "ap": 0,
-   "s": 0.0
+   "s": 0.04
   },
   "loto_calendario_sorteos": {
    "ok": true,
@@ -332,7 +292,7 @@
    "h": 9,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.04
   },
   "loto_cobertura_idiomas_loteria": {
    "ok": true,
@@ -340,15 +300,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.09
   },
   "loto_cola_aviso_18": {
    "ok": true,
-   "resumen": "54 piezas en colas; 0 sin +18 y 0 sin frase de no-prediccion",
+   "resumen": "60 piezas en colas; 0 sin +18 y 0 sin frase de no-prediccion",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.0
+   "s": 0.09
   },
   "loto_comprobador_cobertura": {
    "ok": true,
@@ -356,23 +316,23 @@
    "h": 6,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.03
   },
   "loto_falacia_jugador_contenido": {
    "ok": true,
-   "resumen": "0 paginas sin explicar la independencia de sorteos (19 si lo explican)",
+   "resumen": "0 paginas sin explicar la independencia de sorteos (20 si lo explican)",
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.08
   },
   "loto_juego_responsable": {
    "ok": true,
-   "resumen": "9 de 26 paginas de loteria sin algun aviso de juego responsable",
-   "h": 9,
+   "resumen": "10 de 28 paginas de loteria sin algun aviso de juego responsable",
+   "h": 10,
    "a": 1,
    "ap": 0,
-   "s": 0.17
+   "s": 0.23
   },
   "loto_lenguaje_urgencia": {
    "ok": true,
@@ -380,7 +340,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.11
   },
   "loto_loterias_sin_pagina": {
    "ok": true,
@@ -392,11 +352,11 @@
   },
   "loto_no_prediccion": {
    "ok": true,
-   "resumen": "0 textos con posibles promesas de prediccion o garantia",
-   "h": 0,
-   "a": 0,
+   "resumen": "1 textos con posibles promesas de prediccion o garantia",
+   "h": 1,
+   "a": 1,
    "ap": 0,
-   "s": 0.46
+   "s": 0.78
   },
   "loto_probabilidades_oficiales": {
    "ok": true,
@@ -404,7 +364,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.09
+   "s": 0.21
   },
   "mail_asuntos": {
    "ok": true,
@@ -412,23 +372,15 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.0
+   "s": 0.03
   },
-  "mail_baja_encuesta": {
+  "mail_segmentos": {
    "ok": true,
-   "resumen": "encuesta de baja y correo de recuperacion (borrador)",
-   "h": 0,
-   "a": 2,
-   "ap": 0,
-   "s": 0.0
-  },
-  "seo_descripciones_arreglo": {
-   "ok": true,
-   "resumen": "2 descripciones fuera de 90-165 caracteres",
-   "h": 2,
+   "resumen": "13 segmentos de Brevo definidos",
+   "h": 13,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.05
   },
   "seo_faq_schema": {
    "ok": true,
@@ -436,15 +388,15 @@
    "h": 4,
    "a": 0,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "seo_indexnow": {
    "ok": true,
-   "resumen": "sin clave IndexNow o sin paginas cambiadas hoy (0)",
+   "resumen": "IndexNow aceptado (200) para 1 URL",
    "h": 0,
-   "a": 0,
+   "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.52
   },
   "seo_meta_descripcion": {
    "ok": true,
@@ -456,10 +408,10 @@
   },
   "seo_migas_schema": {
    "ok": true,
-   "resumen": "1 paginas con migas de pan; 0 candidatas pendientes",
-   "h": 1,
+   "resumen": "2 paginas con migas de pan; 0 candidatas pendientes",
+   "h": 2,
    "a": 0,
-   "ap": 1,
+   "ap": 2,
    "s": 0.0
   },
   "seo_og": {
@@ -480,19 +432,19 @@
   },
   "seo_titulos_arreglo": {
    "ok": true,
-   "resumen": "1 titulos acortados en vivo; 2 largos y 0 cortos por revisar",
-   "h": 2,
+   "resumen": "2 titulos acortados en vivo; 5 largos y 0 cortos por revisar",
+   "h": 5,
    "a": 1,
-   "ap": 1,
-   "s": 0.0
+   "ap": 2,
+   "s": 0.01
   },
   "seo_twitter_cards": {
    "ok": true,
-   "resumen": "0 paginas con tarjeta de X; 27 con imagen social",
+   "resumen": "0 paginas con tarjeta de X; 30 con imagen social",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "seo_x_default": {
    "ok": true,
@@ -508,7 +460,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -524,7 +476,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -532,15 +484,15 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "soc_reciclaje_contenido": {
    "ok": true,
-   "resumen": "42 piezas en las colas, 0 con mas de 60 dias (primera: 2026-12-07)",
+   "resumen": "48 piezas en las colas, 0 con mas de 60 dias (primera: 2026-12-07)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "soc_utm": {
    "ok": true,
@@ -548,7 +500,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.0
+   "s": 0.03
   },
   "web_correo_marca": {
    "ok": true,

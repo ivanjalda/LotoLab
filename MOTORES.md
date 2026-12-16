@@ -182,7 +182,7 @@ Todos los motores nuevos corren en una sola vuelta diaria (`motores/ejecutar.py`
 | 51 | Cobertura y paridad ES/EN de las FAQ del chat (clientes) | `scripts/motores_lib` | operativo |
 | 52 | Preguntas obligatorias presentes en el chat (clientes) | `scripts/motores_lib` | operativo |
 | 53 | Enlace de pago de Premium configurado (precios) | `scripts/motores_lib` | avisa de un hallazgo |
-| 54 | Botes candidatos a aviso por correo (retencion) | `scripts/motores_lib` | operativo |
+| 54 | Botes candidatos a aviso por correo (retencion) | `scripts/motores_lib` | avisa de un hallazgo |
 | 55 | Archivos de datos atrasados (recuperacion) | `scripts/motores_lib` | avisa de un hallazgo |
 | 56 | Exito de las ultimas ejecuciones y revision (recuperacion) | `scripts/motores_lib` | operativo |
 | 57 | Copia de seguridad por hash de data/*.json (recuperacion) | `scripts/motores_lib` | operativo |
@@ -190,7 +190,7 @@ Todos los motores nuevos corren en una sola vuelta diaria (`motores/ejecutar.py`
 | 59 | Huecos abiertos frente a la competencia (clientes) | `scripts/motores_lib` | operativo |
 | 60 | Salud de la cola de publicaciones en redes (retencion) | `scripts/motores_lib` | avisa de un hallazgo |
 | 61 | Privacidad, terminos y correo de contacto coherentes (clientes) | `scripts/motores_lib` | operativo |
-| 62 | Escaner de promesas prohibidas (textos y paginas) (contenidos) | `scripts/motores_lib` | operativo |
+| 62 | Escaner de promesas prohibidas (textos y paginas) (contenidos) | `scripts/motores_lib` | avisa de un hallazgo |
 | 63 | Aviso +18 y no-prediccion en cada publicacion (redes) | `scripts/motores_lib` | operativo |
 | 64 | Longitud frente a limites de cada red (redes) | `scripts/motores_lib` | avisa de un hallazgo |
 | 65 | Hashtags por publicacion e idioma (redes) | `scripts/motores_lib` | operativo |

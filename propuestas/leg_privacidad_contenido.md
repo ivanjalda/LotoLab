@@ -1,6 +1,6 @@
 # Politica de privacidad: puntos habituales
 
-> Motor `leg_privacidad_contenido` · LotoPulse · 2026-12-15
+> Motor `leg_privacidad_contenido` · LotoPulse · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas revisadas: privacidad.html

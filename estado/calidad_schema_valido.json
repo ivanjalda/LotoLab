@@ -1,9 +1,9 @@
 {
  "motor": "calidad_schema_valido",
  "firma": "— Control, Calidad tecnica de LotoPulse",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "bloques": 33,
+  "bloques": 37,
   "rotos": 0,
   "lista": []
  }

@@ -1,6 +1,6 @@
 # Encuesta NPS
 
-> Motor `com_nps` · LotoPulse · 2026-12-09
+> Motor `com_nps` · LotoPulse · 2026-12-16
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)

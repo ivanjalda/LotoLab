@@ -1,9 +1,9 @@
 # Explicacion de calientes, frios y atrasados
 
-> Motor `loto_falacia_jugador_contenido` · LotoPulse · 2026-12-15
+> Motor `loto_falacia_jugador_contenido` · LotoPulse · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas que muestran estos conceptos sin explicarlos: ninguna. Con explicacion: 19.
+Paginas que muestran estos conceptos sin explicarlos: ninguna. Con explicacion: 20.
 
 Bloque ES:
 > Que significan «calientes», «frios» y «atrasados»: solo cuentan cuantas veces salio cada numero en el pasado. Cada sorteo es independiente: las bolas no recuerdan lo anterior y un numero «atrasado» no tiene mas probabilidad de salir. Es informacion estadistica, no una prediccion.

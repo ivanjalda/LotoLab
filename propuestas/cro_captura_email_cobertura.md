@@ -1,13 +1,13 @@
 # Guias sin captura de contactos
 
-> Motor `cro_captura_email_cobertura` · LotoPulse · 2026-12-15
+> Motor `cro_captura_email_cobertura` · LotoPulse · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Anadir al final de cada guia un bloque de alta gratuita (aviso de cambios oficiales, lista de pasos) con casilla de consentimiento y enlace a privacidad.
 
 | Carpeta | Paginas sin captura |
 |---|---|
-| (raiz) | 18 |
+| (raiz) | 20 |
 
 Ejemplos: bonoloto-statistics.html, el-gordo-statistics.html, estadisticas-bonoloto.html, estadisticas-el-gordo.html, estadisticas-eurodreams.html, estadisticas-euromillones.html, estadisticas-lototurf.html, estadisticas-mega-millions.html
 

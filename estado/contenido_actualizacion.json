@@ -1,129 +1,141 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Bola, Editor de estadisticas de LotoPulse",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "con_fecha": 20,
+  "con_fecha": 22,
   "cola": [
    {
     "ruta": "index.html",
-    "edad_dias": 28,
-    "entrantes": 27,
+    "edad_dias": 29,
+    "entrantes": 30,
     "fecha": "2026-11-17"
    },
    {
     "ruta": "hoy.html",
     "edad_dias": 0,
-    "entrantes": 22,
-    "fecha": "2026-12-15"
+    "entrantes": 25,
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "euromillions-statistics.html",
+    "edad_dias": 0,
+    "entrantes": 8,
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "estadisticas-primitiva.html",
+    "edad_dias": 0,
+    "entrantes": 8,
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "estadisticas-euromillones.html",
+    "edad_dias": 0,
+    "entrantes": 8,
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "estadisticas-el-gordo.html",
+    "edad_dias": 0,
+    "entrantes": 8,
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "lototurf-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "la-primitiva-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
-   },
-   {
-    "ruta": "euromillions-statistics.html",
-    "edad_dias": 0,
-    "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "eurodreams-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
-   },
-   {
-    "ruta": "estadisticas-primitiva.html",
-    "edad_dias": 0,
-    "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "estadisticas-lototurf.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
-   },
-   {
-    "ruta": "estadisticas-euromillones.html",
-    "edad_dias": 0,
-    "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "estadisticas-eurodreams.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
-   },
-   {
-    "ruta": "estadisticas-el-gordo.html",
-    "edad_dias": 0,
-    "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "estadisticas-bonoloto.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "el-gordo-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "bonoloto-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "powerball-statistics.html",
     "edad_dias": 0,
-    "entrantes": 5,
-    "fecha": "2026-12-15"
+    "entrantes": 6,
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "mega-millions-statistics.html",
+    "edad_dias": 0,
+    "entrantes": 6,
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "millionaire-for-life-statistics.html",
     "edad_dias": 0,
     "entrantes": 5,
-    "fecha": "2026-12-15"
-   },
-   {
-    "ruta": "mega-millions-statistics.html",
-    "edad_dias": 0,
-    "entrantes": 5,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "estadisticas-powerball.html",
     "edad_dias": 0,
     "entrantes": 4,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "estadisticas-millionaire-for-life.html",
     "edad_dias": 0,
     "entrantes": 4,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
    },
    {
     "ruta": "estadisticas-mega-millions.html",
     "edad_dias": 0,
     "entrantes": 4,
-    "fecha": "2026-12-15"
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "spanish-christmas-lottery.html",
+    "edad_dias": 0,
+    "entrantes": 1,
+    "fecha": "2026-12-16"
+   },
+   {
+    "ruta": "loteria-de-navidad.html",
+    "edad_dias": 0,
+    "entrantes": 1,
+    "fecha": "2026-12-16"
    }
   ]
  }

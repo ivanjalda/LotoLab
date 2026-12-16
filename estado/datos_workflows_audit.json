@@ -1,9 +1,9 @@
 {
  "motor": "datos_workflows_audit",
  "firma": "— Azar, Datos y fiabilidad de LotoPulse",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
-  "flujos": 11,
+  "flujos": 12,
   "con_avisos": [
    [
     "loteria.yml",

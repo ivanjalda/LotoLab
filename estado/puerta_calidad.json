@@ -1,9 +1,10 @@
 {
- "fecha": "2026-12-15",
- "cambios_aceptados": 2,
+ "fecha": "2026-12-16",
+ "cambios_aceptados": 3,
  "rechazados": [],
  "archivos": [
   "el-gordo-statistics.html",
-  "hoy.html"
+  "hoy.html",
+  "mexico.html"
  ]
 }
