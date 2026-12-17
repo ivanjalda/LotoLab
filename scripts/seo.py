@@ -176,11 +176,12 @@ def cargar(fn):
         return json.load(f)
 
 
-CHK_ES = {"es_primitiva": "primitiva", "es_bonoloto": "bonoloto", "es_euromillones": "euromillones"}
+CHK_ES = {"es_primitiva": "primitiva", "es_bonoloto": "bonoloto", "es_euromillones": "euromillones",
+          "es_elgordo": "elgordo", "es_eurodreams": "eurodreams", "es_lototurf": "lototurf"}
 
 
 def comprobador(lid, lang):
-    """Enlace al comprobador de boletos de cada loteria (si existe): EE. UU. y Primitiva, Bonoloto, Euromillones."""
+    """Enlace al comprobador de boletos de cada loteria: EE. UU. y las 6 de Espana (Primitiva, Bonoloto, Euromillones, El Gordo, EuroDreams, Lototurf)."""
     if lid in CHK_ES:
         return '<a href="/comprobar-primitiva-bonoloto-euromillones.html?g=%s&amp;lang=%s">%s</a>' % (
             CHK_ES[lid], lang, "Check your ticket" if lang == "en" else "Comprobar mi boleto")
