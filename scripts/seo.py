@@ -176,6 +176,19 @@ def cargar(fn):
         return json.load(f)
 
 
+CHK_ES = {"es_primitiva": "primitiva", "es_bonoloto": "bonoloto", "es_euromillones": "euromillones"}
+
+
+def comprobador(lid, lang):
+    """Enlace al comprobador de boletos de cada loteria (si existe): EE. UU. y Primitiva, Bonoloto, Euromillones."""
+    if lid in CHK_ES:
+        return '<a href="/comprobar-primitiva-bonoloto-euromillones.html?g=%s&amp;lang=%s">%s</a>' % (
+            CHK_ES[lid], lang, "Check your ticket" if lang == "en" else "Comprobar mi boleto")
+    if lid.startswith("us_"):
+        return '<a href="/lottery-number-checker.html?lang=%s">%s</a>' % (lang, "Check your ticket" if lang == "en" else "Comprobar mi boleto")
+    return ""
+
+
 def pagina(lot, d, botes, lang, grupo=None, odds=None, odds_p=None):
     global LANG
     LANG = lang
@@ -303,7 +316,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
 <h2>%(h_pat)s</h2><ul class="p"><li>%(pat1)s</li><li>%(pat2)s</li><li>%(pat3)s</li></ul>
 <h2>%(h_odds)s</h2><p>%(odds_p)s</p>
 <h2>%(h_faq)s</h2>%(faq)s
-<section class="cta"><h2>%(cta_t)s</h2><p>%(cta_p)s</p><a href="/cuenta.html?lang=%(lang)s">%(cta1)s</a><a class="g" href="/premium.html?lang=%(lang)s">%(cta2)s</a></section>
+<section class="cta"><h2>%(cta_t)s</h2><p>%(cta_p)s</p><a href="/cuenta.html?lang=%(lang)s">%(cta1)s</a><a class="g" href="/premium.html?lang=%(lang)s">%(cta2)s</a>%(chk)s</section>
 <p class="oth">%(other)s: %(otros)s</p>
 <p class="note">%(disc)s</p>
 %(legal)s
@@ -320,6 +333,7 @@ details{background:#fff;border:1px solid #e3e9e5;border-radius:10px;padding:12px
         "t_pairs": t_pairs, "t_recent": t_recent, "cold_html": cold_html, "h_pairs": t["h_pairs"], "h_recent": t["h_recent"], "recent_hot": t["recent_hot"], "recent_cold": t["recent_cold"], "t_hot": t_hot, "t_over": t_over, "t_bonus": t_bonus, "t_last": t_last, "h_pat": t["h_pat"],
         "pat1": tt("pat1"), "pat2": tt("pat2"), "pat3": tt("pat3"), "h_odds": tt("h_odds"), "odds_p": escape((odds_p % {"o": fmt(odds)}) if odds_p else tt("odds_p")),
         "h_faq": t["h_faq"], "faq": "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in faq),
+        "chk": comprobador(lot["id"], lang),
         "cta_t": t["cta_t"], "cta_p": t["cta_p"], "cta1": t["cta1"], "cta2": t["cta2"], "other": t["other"],
         "otros": otros, "disc": escape(tt("disc")), "legal": LEGAL[lang],
     }, [lot[lang]]
