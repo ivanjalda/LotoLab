@@ -440,13 +440,43 @@ def _lwp_source(page, label, extra=None):
     return fn
 
 
+# ---------------------------------------------------------------------------
+# Lotoideas.com: hojas publicas de Google con el historico completo (copia de los resultados oficiales).
+# Comprobado el 17/12/2026 con el motor «Probar fuentes» desde GitHub: Bonoloto al 16/12, El Gordo al 13/12,
+# EuroDreams al 14/12 y Lototurf al 13/12, cuando La Web de la Primitiva seguia en el 12/12, 06/12, 10/12 y 08/12.
+# Formato: FECHA,combinacion,extras (mismo orden que cfg["groups"]); la primera fila es la cabecera.
+# ---------------------------------------------------------------------------
+LOTOIDEAS = "https://docs.google.com/spreadsheets/d/e/"
+LOTOIDEAS_CSV = {
+    "es_bonoloto": "2PACX-1vQALTRaLDFfhXOAQmeONPqmFKm9yOiQ4W97rhWgR41BZ7czFsjK5YktD6fnETKHGB9YUnyQ4XBSbhZx/pub?gid=0&single=true&output=csv",
+    "es_elgordo": "2PACX-1vRR678qNlN_3p2dAxRG0LULS6EYmBbEmpfVhCEmsYky6eiuEH3o_mCRc4c2_EevPru_3BJfSV0QwpG8/pub?output=csv",
+    "es_eurodreams": "2PACX-1vTZzm-CTUj3li4EdfW1ImthPdc0AGIymq8tbuwPiqjW0OL4F1MWO5G6PfPEtNvLJcY8MpJo4apayTip/pub?output=csv",
+    "es_lototurf": "2PACX-1vSQxwVULcm6WNNgABV5yWBAqb-McS26NFgiEbm5qmWoiDYA4Yk4Yxqa5gS1jnRRUiEFPXb_yf7utD8G/pub?output=csv",
+}
+LOTOIDEAS_PAG = {
+    "es_bonoloto": "https://www.lotoideas.com/bonoloto-resultados-historicos-de-todos-los-sorteos/",
+    "es_elgordo": "https://www.lotoideas.com/el-gordo-de-la-primitiva-resultados-historicos-de-todos-los-sorteos/",
+    "es_eurodreams": "https://www.lotoideas.com/eurodreams-resultados-historicos-de-todos-los-sorteos/",
+    "es_lototurf": "https://www.lotoideas.com/lototurf-resultados-historicos-de-todos-los-sorteos/",
+}
+
+
+def src_lotoideas(cfg, today):
+    txt = fetch(LOTOIDEAS + LOTOIDEAS_CSV[cfg["id"]], ua=UA_BROWSER)
+    draws = parse_generic_csv(cfg, txt)
+    if not draws:
+        raise RuntimeError("CSV sin sorteos legibles; cabecera: %r" % txt[:120])
+    draws.sort(key=lambda d: d["date"])
+    return draws, {"name": "Lotoideas.com (copia diaria de los resultados oficiales)", "page": LOTOIDEAS_PAG[cfg["id"]], "official": False}
+
+
 SOURCES = {
     "es_primitiva": [src_api, _gh_source("primitiva_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
-    "es_bonoloto": [src_api, _lwp_source("Bonoloto", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
+    "es_bonoloto": [src_api, src_lotoideas, _lwp_source("Bonoloto", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
     "es_euromillones": [src_api, _lwp_source("Euromillones", "La Web de la Primitiva (copia diaria de los resultados oficiales)", _gh_source("euro_historico.csv", "historial")), src_uk_euromillions, _gh_source("euro_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
-    "es_elgordo": [src_api, _lwp_source("El%20Gordo%20de%20la%20Primitiva", "La Web de la Primitiva (copia diaria de los resultados oficiales)", _gh_source("gordo_historico.csv", "historial")), _gh_source("gordo_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
-    "es_eurodreams": [src_api, _lwp_source("Euro%20Dreams", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
-    "es_lototurf": [src_api, _lwp_source("Lototurf", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
+    "es_elgordo": [src_api, src_lotoideas, _lwp_source("El%20Gordo%20de%20la%20Primitiva", "La Web de la Primitiva (copia diaria de los resultados oficiales)", _gh_source("gordo_historico.csv", "historial")), _gh_source("gordo_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
+    "es_eurodreams": [src_api, src_lotoideas, _lwp_source("Euro%20Dreams", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
+    "es_lototurf": [src_api, src_lotoideas, _lwp_source("Lototurf", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
 }
 
 
