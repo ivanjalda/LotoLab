@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T12:52:24+00:00",
+ "actualizado": "2026-12-17T19:42:12+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -70,9 +70,44 @@
   ]
  },
  "ejecuciones": {
+  "loteria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T18:30:22Z",
+   "fallos_recientes": 1
+  },
+  "publicar-redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T18:26:24Z",
+   "fallos_recientes": 0
+  },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T12:40:11Z",
+   "fecha": "2026-12-17T17:57:47Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:29:57Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:56:07Z",
+   "fallos_recientes": 0
+  },
+  "suscriptores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T14:37:01Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T13:44:36Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T12:52:30Z",
    "fallos_recientes": 0
   },
   "viralidad.yml": {
@@ -85,49 +120,9 @@
    "fecha": "2026-12-17T11:45:18Z",
    "fallos_recientes": 0
   },
-  "loteria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T07:22:32Z",
-   "fallos_recientes": 1
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:41:08Z",
-   "fallos_recientes": 0
-  },
   "probar_fuentes.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T05:17:21Z",
-   "fallos_recientes": 0
-  },
-  "publicar-redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T23:26:30Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:54:43Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:33:12Z",
-   "fallos_recientes": 0
-  },
-  "suscriptores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T18:23:06Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:34:34Z",
-   "fallos_recientes": 0
-  },
-  "prediccion-semanal.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T04:58:18Z",
    "fallos_recientes": 0
   }
  },
