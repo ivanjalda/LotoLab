@@ -23,6 +23,7 @@ YA_TENIAMOS = {
 
 
 def test_formato_y_orden(monkeypatch):
+    monkeypatch.setattr(espana, "LOTOIDEAS_HIST", {})
     for lid, txt in MUESTRAS.items():
         monkeypatch.setattr(espana, "fetch", lambda url, **kw: txt)
         draws, src = espana.src_lotoideas(CFG[lid], None)
@@ -38,6 +39,7 @@ def test_formato_y_orden(monkeypatch):
 
 
 def test_fila_incompleta_se_descarta(monkeypatch):
+    monkeypatch.setattr(espana, "LOTOIDEAS_HIST", {})
     monkeypatch.setattr(espana, "fetch", lambda url, **kw: MUESTRAS["es_lototurf"])
     fechas = [d["date"] for d in espana.src_lotoideas(CFG["es_lototurf"], None)[0]]
     assert "2006-01-01" not in fechas  # sin reintegro: no se inventa
@@ -50,3 +52,22 @@ def test_va_antes_que_la_web_de_la_primitiva():
 
 
 LOTOIDEAS_IDS = ["es_bonoloto", "es_elgordo", "es_eurodreams", "es_lototurf"]
+
+
+def test_historial_antiguo_se_completa_sin_pisar(monkeypatch):
+    monkeypatch.setattr(espana, "fetch", lambda url, **kw: MUESTRAS["es_lototurf"])
+    viejo = [{"date": "2013-05-05", "main": [1, 2, 3, 4, 5, 6], "extras": [1, 1]},
+             {"date": "2026-12-08", "main": [9, 9, 9, 9, 9, 9], "extras": [9, 9]}]
+    monkeypatch.setattr(espana, "LOTOIDEAS_HIST", {"es_lototurf": lambda cfg, today: (viejo, {})})
+    d = {x["date"]: x for x in espana.src_lotoideas(CFG["es_lototurf"], None)[0]}
+    assert "2013-05-05" in d  # se añade lo que Lotoideas no trae
+    assert d["2026-12-08"]["main"] == [2, 5, 9, 13, 19, 24]  # en fechas comunes manda Lotoideas
+
+
+def test_si_falla_el_historial_sigue_con_lotoideas(monkeypatch):
+    monkeypatch.setattr(espana, "fetch", lambda url, **kw: MUESTRAS["es_bonoloto"])
+
+    def caida(cfg, today):
+        raise RuntimeError("HTTP Error 403")
+    monkeypatch.setattr(espana, "LOTOIDEAS_HIST", {"es_bonoloto": caida})
+    assert espana.src_lotoideas(CFG["es_bonoloto"], None)[0][-1]["date"] == "2026-12-16"

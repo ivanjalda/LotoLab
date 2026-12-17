@@ -466,17 +466,34 @@ def src_lotoideas(cfg, today):
     draws = parse_generic_csv(cfg, txt)
     if not draws:
         raise RuntimeError("CSV sin sorteos legibles; cabecera: %r" % txt[:120])
+    # el historial antiguo se completa con La Web de la Primitiva (Lotoideas no trae, por ejemplo, el reintegro
+    # de Lototurf antes de 2014); en las fechas comunes manda Lotoideas (las dos copias coinciden)
+    hist = LOTOIDEAS_HIST.get(cfg["id"])
+    if hist:
+        try:
+            have = {d["date"] for d in draws}
+            viejos, _ = hist(cfg, today)
+            draws += [d for d in viejos if d["date"] not in have]
+        except Exception:  # noqa: BLE001
+            pass
     draws.sort(key=lambda d: d["date"])
     return draws, {"name": "Lotoideas.com (copia diaria de los resultados oficiales)", "page": LOTOIDEAS_PAG[cfg["id"]], "official": False}
 
 
+LWP_FUENTE = "La Web de la Primitiva (copia diaria de los resultados oficiales)"
+LWP_BONO = _lwp_source("Bonoloto", LWP_FUENTE)
+LWP_GORDO = _lwp_source("El%20Gordo%20de%20la%20Primitiva", LWP_FUENTE, _gh_source("gordo_historico.csv", "historial"))
+LWP_DREAMS = _lwp_source("Euro%20Dreams", LWP_FUENTE)
+LWP_TURF = _lwp_source("Lototurf", LWP_FUENTE)
+LOTOIDEAS_HIST = {"es_bonoloto": LWP_BONO, "es_elgordo": LWP_GORDO, "es_eurodreams": LWP_DREAMS, "es_lototurf": LWP_TURF}
+
 SOURCES = {
     "es_primitiva": [src_api, _gh_source("primitiva_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
-    "es_bonoloto": [src_api, src_lotoideas, _lwp_source("Bonoloto", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
+    "es_bonoloto": [src_api, src_lotoideas, LWP_BONO],
     "es_euromillones": [src_api, _lwp_source("Euromillones", "La Web de la Primitiva (copia diaria de los resultados oficiales)", _gh_source("euro_historico.csv", "historial")), src_uk_euromillions, _gh_source("euro_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
-    "es_elgordo": [src_api, src_lotoideas, _lwp_source("El%20Gordo%20de%20la%20Primitiva", "La Web de la Primitiva (copia diaria de los resultados oficiales)", _gh_source("gordo_historico.csv", "historial")), _gh_source("gordo_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
-    "es_eurodreams": [src_api, src_lotoideas, _lwp_source("Euro%20Dreams", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
-    "es_lototurf": [src_api, src_lotoideas, _lwp_source("Lototurf", "La Web de la Primitiva (copia diaria de los resultados oficiales)")],
+    "es_elgordo": [src_api, src_lotoideas, LWP_GORDO, _gh_source("gordo_historico.csv", "Archivo público en GitHub (copia de los resultados oficiales)")],
+    "es_eurodreams": [src_api, src_lotoideas, LWP_DREAMS],
+    "es_lototurf": [src_api, src_lotoideas, LWP_TURF],
 }
 
 
