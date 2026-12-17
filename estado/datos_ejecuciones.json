@@ -1,78 +1,78 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Azar, Datos y fiabilidad de LotoPulse",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "flujos": {
    "c16-seo-diario.yml": {
     "nombre": "C16 SEO diario (IndexNow + mapa del sitio)",
-    "ejecuciones": 2,
-    "exitos": 2,
+    "ejecuciones": 3,
+    "exitos": 3,
     "fiabilidad": 1.0,
-    "seg_medio": 11.5,
+    "seg_medio": 13.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.72
+    "ejec_por_dia": 1.49
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 17,
-    "exitos": 17,
+    "ejecuciones": 20,
+    "exitos": 20,
     "fiabilidad": 1.0,
     "seg_medio": 14.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.72
+    "ejec_por_dia": 1.87
    },
    "loteria.yml": {
     "nombre": "Actualizar datos LotoLab",
     "ejecuciones": 30,
     "exitos": 28,
     "fiabilidad": 0.93,
-    "seg_medio": 128.0,
+    "seg_medio": 146.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.56
+    "ejec_por_dia": 1.78
    },
    "mantenimiento.yml": {
     "nombre": "Mantenimiento LotoLab",
     "ejecuciones": 30,
     "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 29.4,
+    "seg_medio": 29.7,
     "racha_fallos": 0,
     "ultima": "success",
     "ejec_por_dia": 2.78
    },
    "mejora.yml": {
     "nombre": "Mejora diaria LotoPulse",
-    "ejecuciones": 20,
-    "exitos": 20,
+    "ejecuciones": 21,
+    "exitos": 21,
     "fiabilidad": 1.0,
-    "seg_medio": 23.2,
+    "seg_medio": 23.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.14
+   },
+   "motores.yml": {
+    "nombre": "Motores de LotoPulse (diario)",
+    "ejecuciones": 10,
+    "exitos": 10,
+    "fiabilidad": 1.0,
+    "seg_medio": 12.8,
     "racha_fallos": 0,
     "ultima": "success",
     "ejec_por_dia": 1.13
    },
-   "motores.yml": {
-    "nombre": "Motores de LotoPulse (diario)",
+   "motores80.yml": {
+    "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
     "ejecuciones": 9,
     "exitos": 9,
     "fiabilidad": 1.0,
-    "seg_medio": 13.2,
+    "seg_medio": 27.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.12
-   },
-   "motores80.yml": {
-    "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 8,
-    "exitos": 8,
-    "fiabilidad": 1.0,
-    "seg_medio": 26.8,
-    "racha_fallos": 0,
-    "ultima": "success",
-    "ejec_por_dia": 1.26
+    "ejec_por_dia": 1.29
    },
    "prediccion-semanal.yml": {
     "nombre": "Predicción semanal (resumen a Telegram)",
@@ -86,43 +86,43 @@
    },
    "probar_fuentes.yml": {
     "nombre": "Probar fuentes oficiales",
-    "ejecuciones": 6,
-    "exitos": 6,
+    "ejecuciones": 7,
+    "exitos": 7,
     "fiabilidad": 1.0,
-    "seg_medio": 12.8,
+    "seg_medio": 13.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 0.29
+    "ejec_por_dia": 0.24
    },
    "publicar-redes.yml": {
     "nombre": "Publicación en redes con veto de 2 horas (en seco hasta tener token)",
-    "ejecuciones": 13,
-    "exitos": 13,
+    "ejecuciones": 15,
+    "exitos": 15,
     "fiabilidad": 1.0,
-    "seg_medio": 11.8,
+    "seg_medio": 11.5,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.54
+    "ejec_por_dia": 1.61
    },
    "suscriptores.yml": {
     "nombre": "Motor de suscriptores (diario, en seco hasta tener almacén)",
-    "ejecuciones": 11,
-    "exitos": 10,
-    "fiabilidad": 0.91,
-    "seg_medio": 13.4,
+    "ejecuciones": 12,
+    "exitos": 11,
+    "fiabilidad": 0.92,
+    "seg_medio": 12.9,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.36
+    "ejec_por_dia": 1.34
    },
    "viralidad.yml": {
     "nombre": "Motor de viralidad (diario)",
-    "ejecuciones": 9,
-    "exitos": 9,
+    "ejecuciones": 10,
+    "exitos": 10,
     "fiabilidad": 1.0,
     "seg_medio": 11.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.13
+    "ejec_por_dia": 1.14
    }
   },
   "con_problemas": []

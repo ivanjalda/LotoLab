@@ -1,7 +1,7 @@
 {
  "motor": "mail_asuntos",
  "firma": "— Resultado, Email y retencion de LotoPulse",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "asuntos": [
    {
@@ -22,15 +22,7 @@
    },
    {
     "idioma": "es",
-    "asunto": "Números de hoy miércoles, 16 de diciembre de 2026: lo que…"
-   },
-   {
-    "idioma": "es",
-    "asunto": "Estadísticas de El Gordo de la Primitiva: lo que debes saber"
-   },
-   {
-    "idioma": "es",
-    "asunto": "Estadísticas de La Primitiva: lo que debes saber"
+    "asunto": "Números de hoy jueves, 17 de diciembre de 2026: lo que…"
    },
    {
     "idioma": "es",
@@ -38,11 +30,23 @@
    },
    {
     "idioma": "es",
-    "asunto": "Estadísticas de EuroDreams: lo que debes saber"
+    "asunto": "Estadísticas de La Primitiva: lo que debes saber"
    },
    {
     "idioma": "es",
-    "asunto": "Estadísticas de Lototurf: lo que debes saber"
+    "asunto": "Estadísticas de El Gordo de la Primitiva: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Estadísticas de Bonoloto: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Comprobar Primitiva, Bonoloto y Euromillones: lo que debes…"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Did I Win? Powerball & Mega Millions Number Checker: what…"
    },
    {
     "idioma": "en",
@@ -50,11 +54,11 @@
    },
    {
     "idioma": "en",
-    "asunto": "El Gordo de la Primitiva Statistics: what you need to know"
+    "asunto": "La Primitiva Statistics: what you need to know"
    },
    {
     "idioma": "en",
-    "asunto": "La Primitiva Statistics: what you need to know"
+    "asunto": "El Gordo de la Primitiva Statistics: what you need to know"
    },
    {
     "idioma": "en",
@@ -79,10 +83,6 @@
    {
     "idioma": "en",
     "asunto": "Millionaire for Life Statistics: what you need to know"
-   },
-   {
-    "idioma": "en",
-    "asunto": "Spanish Christmas Lottery 2026 (El Gordo): what you need…"
    }
   ]
  }

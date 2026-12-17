@@ -1,6 +1,6 @@
 # Aviso de salida con recurso gratuito
 
-> Motor `cro_popup_salida` · LotoPulse · 2026-12-10
+> Motor `cro_popup_salida` · LotoPulse · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Sin cuenta atras, sin «ultima oportunidad» y sin descuentos: solo un recurso util. Obligatorio por la regla de juego responsable de la marca.
@@ -13,10 +13,10 @@ Oferta por pagina:
 | privacidad.html | es | Lista de pasos de «Política de privacidad» para guardar (gratis) |
 | terminos.html | es | Lista de pasos de «Términos de uso» para guardar (gratis) |
 | premium.html | es | Lista de pasos de «LotoPulse Premium» para guardar (gratis) |
-| el-gordo-statistics.html | en | Step-by-step checklist for “El Gordo de la Primitiva Statistics” (free) |
-| la-primitiva-statistics.html | en | Step-by-step checklist for “La Primitiva Statistics” (free) |
+| lottery-number-checker.html | en | Step-by-step checklist for “Did I Win? Powerball & Mega Millions Number Checker” (free) |
 | euromillions-statistics.html | en | Step-by-step checklist for “EuroMillions Statistics” (free) |
-| eurodreams-statistics.html | en | Step-by-step checklist for “EuroDreams Statistics” (free) |
+| la-primitiva-statistics.html | en | Step-by-step checklist for “La Primitiva Statistics” (free) |
+| el-gordo-statistics.html | en | Step-by-step checklist for “El Gordo de la Primitiva Statistics” (free) |
 
 Codigo base (sustituir {OFERTA} por el texto de la pagina):
 

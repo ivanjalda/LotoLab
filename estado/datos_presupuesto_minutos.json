@@ -1,14 +1,14 @@
 {
  "motor": "datos_presupuesto_minutos",
  "firma": "— Azar, Datos y fiabilidad de LotoPulse",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "minutos_dia_estimados": 7.8,
+  "minutos_dia_estimados": 8.8,
   "tope": 20,
   "mas_caros": [
    [
     "loteria.yml",
-    3.3
+    4.3
    ],
    [
     "mantenimiento.yml",
@@ -20,7 +20,7 @@
    ],
    [
     "director-yarvis.yml",
-    0.4
+    0.5
    ],
    [
     "mejora.yml",
