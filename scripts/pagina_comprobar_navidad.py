@@ -32,9 +32,9 @@ PREMIOS = [  # clave, es, en, por décimo, cuántos números por serie (programa
 T = {
     "es": dict(
         lang="es", url=ES, alt=EN, altlang="en", altname="English",
-        title="Comprobar Lotería de Navidad 2026: ¿ha tocado mi décimo? | LotoPulse",
+        title="Comprobar Lotería de Navidad 2026: ¿ha tocado? | LotoPulse",
         h1="Comprobar la Lotería de Navidad 2026",
-        desc="Guarda tus décimos y participaciones de la Lotería de Navidad 2026 y comprueba el 22 de diciembre si tienen premio: Gordo, segundo, tercero, cuartos, quintos, aproximaciones, centenas, terminaciones y reintegro, con lo que te queda tras Hacienda.",
+        desc="Guarda tus décimos de la Lotería de Navidad 2026 y comprueba el 22 de diciembre si tienen premio, con lo que te queda tras Hacienda.",
         lead="Escribe tu número y cuánto juegas (20 € un décimo, o lo que diga tu participación). Guárdalo ahora y vuelve el martes 22 de diciembre: esta página te dice si tiene premio y cuánto te queda tras Hacienda. Tus números se guardan solo en tu móvil u ordenador, no se envían a ningún sitio.",
         lnum="Tu número (5 cifras)", limp="Cuánto juegas de ese número (€)",
         hint="Un décimo = 20 €. En una participación, pon lo que dice que juegas («juega 4 €»), no lo que pagaste.",
@@ -64,9 +64,9 @@ T = {
     ),
     "en": dict(
         lang="en", url=EN, alt=ES, altlang="es", altname="Español",
-        title="Spanish Christmas Lottery 2026 number checker (El Gordo) | LotoPulse",
+        title="Spanish Christmas Lottery 2026 Number Checker | LotoPulse",
         h1="Spanish Christmas Lottery 2026 number checker",
-        desc="Save your Spanish Christmas Lottery (El Gordo de Navidad) 2026 numbers and check on December 22 if they won: first to fifth prizes, numbers next to the top prizes, same hundred, last two digits and refund, with what you keep after Spanish tax.",
+        desc="Save your Spanish Christmas Lottery 2026 numbers and check on December 22 if they won, with what you keep after Spanish tax.",
         lead="Type your 5-digit number and how much you play on it (€20 for one décimo, or what your share says). Save it now and come back on Tuesday, December 22: this page tells you if it won and what you keep after Spanish tax. Your numbers stay on your phone or computer only; they are not sent anywhere.",
         lnum="Your number (5 digits)", limp="How much you play on that number (€)",
         hint="One décimo (tenth ticket) = €20. For a shared ticket, type the amount it says you play, not what you paid.",

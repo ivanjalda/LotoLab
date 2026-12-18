@@ -19,7 +19,7 @@ PROMESAS = [
     (r"(100\s?%|cien por cien)\s+(seguro|efectiv|acert)\w*", "100% seguro"),
     (r"(guaranteed?|sure\s+win|surefire|can't\s+lose)", "guaranteed"),
     (r"(increase[sd]?|boost\w*|improve[sd]?)\s+(your|the)\s+(odds|chances|probability)", "increase odds"),
-    (r"winning\s+numbers", "winning numbers"),
+    (r"(?<!the )(?<!Odds: )(?<!check )(?<!keep )(?<!keep  )winning\s+numbers(?! per series| out of| Odds)", "winning numbers"),
     (r"\bwin\s+for\s+sure\b", "win for sure"),
 ]
 PROMESAS = [(re.compile(p, re.I), n) for p, n in PROMESAS]
