@@ -107,7 +107,7 @@ def normalizar_es(lot, d, lang):
 
 TX = {
     "en": {
-        "title": "%(n)s Statistics: Hot and Overdue Numbers",
+        "title": "%(n)s Statistics: Overdue Numbers",
         "desc": "%(n)s statistics from %(k)s real draws: frequent and overdue numbers, exact odds (1 in %(o)s). Updated %(d)s.",
         "h1": "%(n)s statistics: most common and overdue numbers",
         "lead": "Real data from %(k)s official draws (%(a)s to %(b)s). Updated %(d)s. These numbers describe the past: every draw is independent.",
@@ -134,7 +134,7 @@ TX = {
     },
     "es": {
         "title": "Estadísticas de %(n)s: atrasados",
-        "desc": "Estadísticas de %(n)s con %(k)s sorteos reales: números frecuentes y atrasados, probabilidad exacta (1 entre %(o)s). Actualizado %(d)s.",
+        "desc": "Estadísticas de %(n)s con %(k)s sorteos: números frecuentes y atrasados, probabilidad exacta (1 entre %(o)s). Datos al %(d)s.",
         "h1": "Estadísticas de %(n)s: números más repetidos y más atrasados",
         "lead": "Datos reales de %(k)s sorteos oficiales (de %(a)s a %(b)s). Actualizado %(d)s. Estas cifras describen el pasado: cada sorteo es independiente.",
         "c1": "Sorteos analizados", "c2": "Probabilidad del bote", "c3": "Último sorteo", "c4": "Próximo bote (estimado)",
