@@ -65,6 +65,7 @@ footer{padding:16px 24px;font-size:12px;color:#51605a;border-top:1px solid #dfe5
 <div class="box"><h2 id="b1">¿Quieres seguir estas cifras sin entrar a buscarlas?</h2><p id="b2">Crea tu cuenta gratis, sin tarjeta: recibe los números del día. Con Premium ves las 25 combinaciones de cada sorteo y las descargas en CSV.</p><a class="cta" href="/cuenta.html" id="b3">Crear cuenta gratis</a><a class="cta o" href="/premium.html" id="b4">Ver Premium</a></div>
 <h3 id="t3"></h3>
 <div class="tw"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+<p style="margin:12px 0 0"><button class="cta" id="csv" style="border:0;cursor:pointer;font-size:14px"></button></p>
 <div class="note" id="note"></div>
 <a class="cta" href="/" id="c1">Ver estadísticas</a><a class="cta" href="/hoy.html" id="c2">Números de hoy</a><a class="cta" href="/lottery-number-checker.html" id="c3">¿He ganado? Comprobar boleto</a>
 <p class="lp-legal" style="margin:18px 0 0;font-size:12.5px;line-height:1.6;color:#51605a"><a href="/privacidad.html" style="color:inherit">Privacidad / Privacy</a> · <a href="/terminos.html" style="color:inherit">Términos / Terms</a> · +18 · ¿El juego es un problema? / Gambling problem? EE. UU./US: <a href="tel:18006973738" style="color:inherit">1-800-MY-RESET</a> · España/Spain: <a href="tel:900200225" style="color:inherit">900 200 225</a></p>
@@ -78,6 +79,7 @@ bt:"Sorteos pasados (prueba)",lv:"Desde que publicamos (en vivo)",
 draws:"sorteos",ours:"Nuestras combinaciones",rnd:"Al azar",prizes:"premios",avg:"aciertos medios por combinación",
 none:"Todavía no hay sorteos resueltos en vivo.",
 t3:"Últimos sorteos resueltos",
+csv:"Descargar CSV (todos los sorteos resueltos)",
 th:["Sorteo","Lotería","Resultado","Nuestras: premios / aciertos","Al azar: premios / aciertos"],
 note:"Cómo leerlo: cada sorteo generamos 5 combinaciones del análisis y 5 al azar. Las diferencias son pequeñas y pueden deberse al azar: ninguna combinación aumenta la probabilidad de ganar. Es información estadística, no una predicción.",
 c1:"Ver estadísticas",c2:"Números de hoy",c3:"¿He ganado? Comprobar boleto",
@@ -90,6 +92,7 @@ bt:"Past draws (backtest)",lv:"Since we started publishing (live)",
 draws:"draws",ours:"Our combinations",rnd:"Random",prizes:"prizes",avg:"average matches per combination",
 none:"No live draws resolved yet.",
 t3:"Latest resolved draws",
+csv:"Download CSV (all resolved draws)",
 th:["Draw","Lottery","Result","Ours: prizes / matches","Random: prizes / matches"],
 note:"How to read it: for each draw we generate 5 combinations from the analysis and 5 random ones. Differences are small and may be pure chance: no combination increases the probability of winning. This is statistical information, not a prediction.",
 c1:"See statistics",c2:"Today's numbers",c3:"Did I win? Check your ticket",
@@ -102,7 +105,7 @@ var D=null;
 function balls(m,b){var h="";for(var i=0;i<m.length;i++)h+='<span class="ball">'+m[i]+"</span>";if(b!==null&&b!==undefined)h+='<span class="ball b">'+b+"</span>";return h}
 function render(){
 var t=T[L];document.documentElement.lang=L;
-["t1","t2","t3","note","c1","c2","c3","b1","b2","b3","b4","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
+["t1","t2","t3","csv","note","c1","c2","c3","b1","b2","b3","b4","foot"].forEach(function(k){document.getElementById(k).textContent=t[k]});
 document.getElementById("thead").innerHTML="<tr><th>"+t.th.join("</th><th>")+"</th></tr>";
 if(!D){return}
 var c="",k;
@@ -121,6 +124,7 @@ var rows=D.live.filter(function(e){return e.result}).sort(function(a,b){return a
 rows.forEach(function(e){var re=e.result,n=D.summary[e.lottery]?D.summary[e.lottery].name:e.lottery;
 r+="<tr><td>"+e.for_draw+"</td><td>"+n+"</td><td>"+balls(re.main,re.bonus)+"</td><td>"+re.suggested.prizes+" / "+re.suggested.main_matches+"</td><td>"+re.random.prizes+" / "+re.random.main_matches+"</td></tr>"});
 document.getElementById("tbody").innerHTML=r||'<tr><td colspan="5">'+t.none+"</td></tr>"}
+document.getElementById("csv").onclick=function(){if(!D||!D.live)return;var q=function(s){s=String(s===null||s===undefined?"":s);return /[",\n;]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};var o=["loteria,sorteo,numeros,extra,nuestras_premios,nuestras_aciertos,azar_premios,azar_aciertos"];D.live.filter(function(e){return e.result}).sort(function(a,b){return a.for_draw<b.for_draw?1:-1}).forEach(function(e){var re=e.result,n=D.summary[e.lottery]?D.summary[e.lottery].name:e.lottery;o.push([n,e.for_draw,re.main.join(" "),re.bonus,re.suggested.prizes,re.suggested.main_matches,re.random.prizes,re.random.main_matches].map(q).join(","))});var bl=new Blob(["\ufeff"+o.join("\r\n")],{type:"text/csv;charset=utf-8"});var a=document.createElement("a");a.href=URL.createObjectURL(bl);a.download="lotopulse-aciertos.csv";document.body.appendChild(a);a.click();a.remove()};
 document.getElementById("bes").onclick=function(){L="es";try{localStorage.setItem("lp_lang","es")}catch(e){}render()};
 document.getElementById("ben").onclick=function(){L="en";try{localStorage.setItem("lp_lang","en")}catch(e){}render()};
 render();
