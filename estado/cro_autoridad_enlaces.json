@@ -1,108 +1,108 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Premio, Jefe de conversion de LotoPulse",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "top": [
    [
     "index.html",
-    4.68
+    5.43
    ],
    [
     "cuenta.html",
-    3.97
-   ],
-   [
-    "terminos.html",
-    3.7
+    4.6
    ],
    [
     "privacidad.html",
-    3.7
+    4.29
+   ],
+   [
+    "terminos.html",
+    4.29
    ],
    [
     "premium.html",
-    2.37
+    2.74
    ],
    [
     "hoy.html",
-    1.46
-   ],
-   [
-    "aciertos.html",
-    0.65
-   ],
-   [
-    "lottery-number-checker.html",
-    0.62
-   ],
-   [
-    "combinaciones.html",
-    0.57
-   ],
-   [
-    "estadisticas-euromillones.html",
-    0.57
-   ],
-   [
-    "estadisticas-primitiva.html",
-    0.57
-   ],
-   [
-    "estadisticas-bonoloto.html",
-    0.54
+    1.7
    ],
    [
     "comprobar-primitiva-bonoloto-euromillones.html",
-    0.54
+    0.82
+   ],
+   [
+    "aciertos.html",
+    0.72
+   ],
+   [
+    "lottery-number-checker.html",
+    0.7
+   ],
+   [
+    "combinaciones.html",
+    0.63
    ],
    [
     "estadisticas-el-gordo.html",
-    0.52
+    0.63
    ],
    [
-    "euromillions-statistics.html",
-    0.51
+    "estadisticas-euromillones.html",
+    0.6
    ],
    [
-    "estadisticas-lototurf.html",
-    0.5
+    "estadisticas-primitiva.html",
+    0.6
+   ],
+   [
+    "estadisticas-bonoloto.html",
+    0.57
    ],
    [
     "estadisticas-eurodreams.html",
+    0.57
+   ],
+   [
+    "estadisticas-lototurf.html",
+    0.57
+   ],
+   [
+    "euromillions-statistics.html",
+    0.52
+   ],
+   [
+    "powerball-statistics.html",
+    0.52
+   ],
+   [
+    "el-gordo-statistics.html",
     0.5
    ],
    [
     "la-primitiva-statistics.html",
-    0.49
+    0.5
    ],
    [
     "bonoloto-statistics.html",
-    0.49
-   ],
-   [
-    "el-gordo-statistics.html",
-    0.49
-   ],
-   [
-    "lototurf-statistics.html",
-    0.48
+    0.5
    ],
    [
     "eurodreams-statistics.html",
-    0.48
+    0.5
+   ],
+   [
+    "lototurf-statistics.html",
+    0.5
    ],
    [
     "mega-millions-statistics.html",
-    0.47
-   ],
-   [
-    "powerball-statistics.html",
-    0.47
+    0.49
    ],
    [
     "millionaire-for-life-statistics.html",
-    0.44
+    0.47
    ]
   ],
   "con_autoridad_sin_cta": []

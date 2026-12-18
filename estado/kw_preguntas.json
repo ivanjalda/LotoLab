@@ -1,7 +1,7 @@
 {
  "motor": "kw_preguntas",
  "firma": "— Cifra, Jefe de SEO de LotoPulse",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "preguntas": [
    {
@@ -26,12 +26,12 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona términos de uso?",
+    "pregunta": "¿Como funciona términos de uso y condiciones?",
     "pagina": "https://lotopulse.com/terminos.html"
    },
    {
     "idioma": "es",
-    "pregunta": "¿Que errores evitar con términos de uso?",
+    "pregunta": "¿Que errores evitar con términos de uso y condiciones?",
     "pagina": "https://lotopulse.com/terminos.html"
    },
    {
@@ -46,13 +46,33 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona números de hoy jueves, 17 de diciembre de 2026?",
+    "pregunta": "¿Como funciona números de hoy viernes, 18 de diciembre de 2026?",
     "pagina": "https://lotopulse.com/hoy.html"
    },
    {
     "idioma": "es",
-    "pregunta": "¿Que errores evitar con números de hoy jueves, 17 de diciembre de 2026?",
+    "pregunta": "¿Que errores evitar con números de hoy viernes, 18 de diciembre de 2026?",
     "pagina": "https://lotopulse.com/hoy.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona comprobar primitiva, euromillones, el gordo y más?",
+    "pagina": "https://lotopulse.com/comprobar-primitiva-bonoloto-euromillones.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con comprobar primitiva, euromillones, el gordo y más?",
+    "pagina": "https://lotopulse.com/comprobar-primitiva-bonoloto-euromillones.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona estadísticas de el gordo de la primitiva?",
+    "pagina": "https://lotopulse.com/estadisticas-el-gordo.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con estadísticas de el gordo de la primitiva?",
+    "pagina": "https://lotopulse.com/estadisticas-el-gordo.html"
    },
    {
     "idioma": "es",
@@ -76,36 +96,6 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona estadísticas de el gordo de la primitiva?",
-    "pagina": "https://lotopulse.com/estadisticas-el-gordo.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con estadísticas de el gordo de la primitiva?",
-    "pagina": "https://lotopulse.com/estadisticas-el-gordo.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona estadísticas de bonoloto?",
-    "pagina": "https://lotopulse.com/estadisticas-bonoloto.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con estadísticas de bonoloto?",
-    "pagina": "https://lotopulse.com/estadisticas-bonoloto.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona comprobar primitiva, bonoloto y euromillones?",
-    "pagina": "https://lotopulse.com/comprobar-primitiva-bonoloto-euromillones.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con comprobar primitiva, bonoloto y euromillones?",
-    "pagina": "https://lotopulse.com/comprobar-primitiva-bonoloto-euromillones.html"
-   },
-   {
-    "idioma": "es",
     "pregunta": "¿Como funciona estadísticas de eurodreams?",
     "pagina": "https://lotopulse.com/estadisticas-eurodreams.html"
    },
@@ -123,6 +113,16 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con estadísticas de lototurf?",
     "pagina": "https://lotopulse.com/estadisticas-lototurf.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona estadísticas de bonoloto?",
+    "pagina": "https://lotopulse.com/estadisticas-bonoloto.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con estadísticas de bonoloto?",
+    "pagina": "https://lotopulse.com/estadisticas-bonoloto.html"
    },
    {
     "idioma": "en",
@@ -146,16 +146,6 @@
    },
    {
     "idioma": "en",
-    "pregunta": "How does la primitiva statistics work?",
-    "pagina": "https://lotopulse.com/la-primitiva-statistics.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with la primitiva statistics?",
-    "pagina": "https://lotopulse.com/la-primitiva-statistics.html"
-   },
-   {
-    "idioma": "en",
     "pregunta": "How does el gordo de la primitiva statistics work?",
     "pagina": "https://lotopulse.com/el-gordo-statistics.html"
    },
@@ -163,6 +153,16 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with el gordo de la primitiva statistics?",
     "pagina": "https://lotopulse.com/el-gordo-statistics.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does la primitiva statistics work?",
+    "pagina": "https://lotopulse.com/la-primitiva-statistics.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with la primitiva statistics?",
+    "pagina": "https://lotopulse.com/la-primitiva-statistics.html"
    },
    {
     "idioma": "en",
@@ -196,6 +196,16 @@
    },
    {
     "idioma": "en",
+    "pregunta": "How does powerball statistics work?",
+    "pagina": "https://lotopulse.com/powerball-statistics.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with powerball statistics?",
+    "pagina": "https://lotopulse.com/powerball-statistics.html"
+   },
+   {
+    "idioma": "en",
     "pregunta": "How does mega millions statistics work?",
     "pagina": "https://lotopulse.com/mega-millions-statistics.html"
    },
@@ -206,13 +216,13 @@
    },
    {
     "idioma": "en",
-    "pregunta": "How does powerball statistics work?",
-    "pagina": "https://lotopulse.com/powerball-statistics.html"
+    "pregunta": "How does spanish christmas lottery 2026 work?",
+    "pagina": "https://lotopulse.com/spanish-christmas-lottery.html"
    },
    {
     "idioma": "en",
-    "pregunta": "What mistakes should you avoid with powerball statistics?",
-    "pagina": "https://lotopulse.com/powerball-statistics.html"
+    "pregunta": "What mistakes should you avoid with spanish christmas lottery 2026?",
+    "pagina": "https://lotopulse.com/spanish-christmas-lottery.html"
    },
    {
     "idioma": "en",
@@ -226,13 +236,13 @@
    },
    {
     "idioma": "en",
-    "pregunta": "How does spanish christmas lottery 2026 (el gordo) work?",
-    "pagina": "https://lotopulse.com/spanish-christmas-lottery.html"
+    "pregunta": "How does spanish christmas lottery 2026 number checker work?",
+    "pagina": "https://lotopulse.com/check-spanish-christmas-lottery-numbers.html"
    },
    {
     "idioma": "en",
-    "pregunta": "What mistakes should you avoid with spanish christmas lottery 2026 (el gordo)?",
-    "pagina": "https://lotopulse.com/spanish-christmas-lottery.html"
+    "pregunta": "What mistakes should you avoid with spanish christmas lottery 2026 number checker?",
+    "pagina": "https://lotopulse.com/check-spanish-christmas-lottery-numbers.html"
    }
   ]
  }

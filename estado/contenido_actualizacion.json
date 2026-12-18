@@ -1,141 +1,153 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Bola, Editor de estadisticas de LotoPulse",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "con_fecha": 22,
+  "con_fecha": 24,
   "cola": [
    {
     "ruta": "index.html",
-    "edad_dias": 30,
-    "entrantes": 31,
+    "edad_dias": 31,
+    "entrantes": 37,
     "fecha": "2026-11-17"
    },
    {
     "ruta": "spanish-christmas-lottery.html",
-    "edad_dias": 1,
-    "entrantes": 2,
+    "edad_dias": 2,
+    "entrantes": 5,
     "fecha": "2026-12-16"
    },
    {
     "ruta": "loteria-de-navidad.html",
-    "edad_dias": 1,
-    "entrantes": 2,
+    "edad_dias": 2,
+    "entrantes": 5,
     "fecha": "2026-12-16"
    },
    {
     "ruta": "hoy.html",
     "edad_dias": 0,
-    "entrantes": 26,
-    "fecha": "2026-12-17"
+    "entrantes": 32,
+    "fecha": "2026-12-18"
+   },
+   {
+    "ruta": "estadisticas-el-gordo.html",
+    "edad_dias": 0,
+    "entrantes": 10,
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "estadisticas-primitiva.html",
     "edad_dias": 0,
     "entrantes": 9,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "estadisticas-euromillones.html",
     "edad_dias": 0,
     "entrantes": 9,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "euromillions-statistics.html",
     "edad_dias": 0,
     "entrantes": 8,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
-    "ruta": "estadisticas-el-gordo.html",
+    "ruta": "estadisticas-lototurf.html",
     "edad_dias": 0,
     "entrantes": 8,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
+   },
+   {
+    "ruta": "estadisticas-eurodreams.html",
+    "edad_dias": 0,
+    "entrantes": 8,
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "estadisticas-bonoloto.html",
     "edad_dias": 0,
     "entrantes": 8,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
+   },
+   {
+    "ruta": "powerball-statistics.html",
+    "edad_dias": 0,
+    "entrantes": 7,
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "lototurf-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "la-primitiva-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "eurodreams-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-17"
-   },
-   {
-    "ruta": "estadisticas-lototurf.html",
-    "edad_dias": 0,
-    "entrantes": 7,
-    "fecha": "2026-12-17"
-   },
-   {
-    "ruta": "estadisticas-eurodreams.html",
-    "edad_dias": 0,
-    "entrantes": 7,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "el-gordo-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "bonoloto-statistics.html",
     "edad_dias": 0,
     "entrantes": 7,
-    "fecha": "2026-12-17"
-   },
-   {
-    "ruta": "powerball-statistics.html",
-    "edad_dias": 0,
-    "entrantes": 6,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "mega-millions-statistics.html",
     "edad_dias": 0,
     "entrantes": 6,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "millionaire-for-life-statistics.html",
     "edad_dias": 0,
     "entrantes": 5,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "estadisticas-powerball.html",
     "edad_dias": 0,
     "entrantes": 4,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "estadisticas-millionaire-for-life.html",
     "edad_dias": 0,
     "entrantes": 4,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
    },
    {
     "ruta": "estadisticas-mega-millions.html",
     "edad_dias": 0,
     "entrantes": 4,
-    "fecha": "2026-12-17"
+    "fecha": "2026-12-18"
+   },
+   {
+    "ruta": "spanish-el-nino-lottery.html",
+    "edad_dias": 0,
+    "entrantes": 3,
+    "fecha": "2026-12-18"
+   },
+   {
+    "ruta": "loteria-del-nino.html",
+    "edad_dias": 0,
+    "entrantes": 3,
+    "fecha": "2026-12-18"
    }
   ]
  }

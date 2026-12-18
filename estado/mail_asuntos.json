@@ -1,7 +1,7 @@
 {
  "motor": "mail_asuntos",
  "firma": "— Resultado, Email y retencion de LotoPulse",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "asuntos": [
    {
@@ -14,7 +14,7 @@
    },
    {
     "idioma": "es",
-    "asunto": "Términos de uso: lo que debes saber"
+    "asunto": "Términos de uso y condiciones: lo que debes saber"
    },
    {
     "idioma": "es",
@@ -22,7 +22,15 @@
    },
    {
     "idioma": "es",
-    "asunto": "Números de hoy jueves, 17 de diciembre de 2026: lo que…"
+    "asunto": "Números de hoy viernes, 18 de diciembre de 2026: lo que…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Comprobar Primitiva, Euromillones, El Gordo y más: lo que…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Estadísticas de El Gordo de la Primitiva: lo que debes saber"
    },
    {
     "idioma": "es",
@@ -34,15 +42,7 @@
    },
    {
     "idioma": "es",
-    "asunto": "Estadísticas de El Gordo de la Primitiva: lo que debes saber"
-   },
-   {
-    "idioma": "es",
-    "asunto": "Estadísticas de Bonoloto: lo que debes saber"
-   },
-   {
-    "idioma": "es",
-    "asunto": "Comprobar Primitiva, Bonoloto y Euromillones: lo que debes…"
+    "asunto": "Estadísticas de EuroDreams: lo que debes saber"
    },
    {
     "idioma": "en",
@@ -54,11 +54,11 @@
    },
    {
     "idioma": "en",
-    "asunto": "La Primitiva Statistics: what you need to know"
+    "asunto": "El Gordo de la Primitiva Statistics: what you need to know"
    },
    {
     "idioma": "en",
-    "asunto": "El Gordo de la Primitiva Statistics: what you need to know"
+    "asunto": "La Primitiva Statistics: what you need to know"
    },
    {
     "idioma": "en",
@@ -74,15 +74,15 @@
    },
    {
     "idioma": "en",
-    "asunto": "Mega Millions Statistics: what you need to know"
-   },
-   {
-    "idioma": "en",
     "asunto": "Powerball Statistics: what you need to know"
    },
    {
     "idioma": "en",
-    "asunto": "Millionaire for Life Statistics: what you need to know"
+    "asunto": "Mega Millions Statistics: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Spanish Christmas Lottery 2026: what you need to know"
    }
   ]
  }

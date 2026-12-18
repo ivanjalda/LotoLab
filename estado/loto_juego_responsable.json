@@ -1,11 +1,17 @@
 {
  "motor": "loto_juego_responsable",
  "firma": "— Bombo, Especialista en loterias de LotoPulse",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "paginas_con_loteria": 30,
-  "con_faltas": 10,
+  "paginas_con_loteria": 36,
+  "con_faltas": 12,
   "ejemplos": [
+   [
+    "calculadora-loteria-navidad.html",
+    [
+     "no_prediccion"
+    ]
+   ],
    [
     "estadisticas-bonoloto.html",
     [
@@ -62,6 +68,12 @@
    ],
    [
     "loteria-de-navidad.html",
+    [
+     "no_prediccion"
+    ]
+   ],
+   [
+    "loteria-del-nino.html",
     [
      "no_prediccion"
     ]

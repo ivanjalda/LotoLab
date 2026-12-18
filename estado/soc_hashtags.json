@@ -1,25 +1,25 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Sorteo, Redes sociales de LotoPulse",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "hashtags": {
    "es": [
     "#estadísticas",
     "#atrasados",
     "#números",
+    "#datos",
     "#sorteos",
-    "#reales",
-    "#probabilidad",
     "#lotopulse",
     "#frecuentes",
+    "#probabilidad",
     "#exacta",
-    "#actualizado",
+    "#lotería",
     "#gratis",
     "#premium",
     "#primitiva",
-    "#millions",
-    "#combinaciones"
+    "#navidad",
+    "#queda"
    ],
    "en": [
     "#numbers",
@@ -29,14 +29,14 @@
     "#frequent",
     "#exact",
     "#updated",
+    "#spanish",
+    "#lottery",
+    "#christmas",
     "#powerball",
     "#millions",
     "#primitiva",
-    "#millionaire",
-    "#gordo",
-    "#number",
-    "#prize",
-    "#euromillions"
+    "#prizes",
+    "#millionaire"
    ]
   }
  }
