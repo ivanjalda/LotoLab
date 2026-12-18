@@ -3,7 +3,7 @@
  "repo": "LotoLab",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T09:26:58+00:00",
+ "actualizado": "2026-12-18T17:39:57+00:00",
  "dominio": "lotopulse.com",
  "web": {
   "responde": true,
@@ -70,54 +70,54 @@
   ]
  },
  "ejecuciones": {
-  "loteria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T06:40:57Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:37:21Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T00:27:56Z",
-   "fallos_recientes": 0
-  },
-  "publicar-redes.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T22:48:34Z",
-   "fallos_recientes": 0
-  },
   "motores80.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T16:29:57Z",
+   "fecha": "2026-12-18T16:13:16Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T15:56:07Z",
+   "fecha": "2026-12-18T15:53:27Z",
    "fallos_recientes": 0
   },
   "suscriptores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T14:37:01Z",
+   "fecha": "2026-12-18T14:24:29Z",
+   "fallos_recientes": 0
+  },
+  "loteria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:57:41Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T13:44:36Z",
+   "fecha": "2026-12-18T13:21:10Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T12:59:48Z",
+   "fallos_recientes": 0
+  },
+  "publicar-redes.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T12:43:43Z",
    "fallos_recientes": 0
   },
   "viralidad.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:47:44Z",
+   "fecha": "2026-12-18T11:28:46Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:45:18Z",
+   "fecha": "2026-12-18T11:26:42Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T09:27:06Z",
    "fallos_recientes": 0
   },
   "probar_fuentes.yml": {
